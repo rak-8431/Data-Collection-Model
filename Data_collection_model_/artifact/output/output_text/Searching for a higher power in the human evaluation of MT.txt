@@ -1,0 +1,419 @@
+Searching for higher power in the human evaluation of MT Johnny Tian Zheng Wei University of Southern California jtweiusc.
+edu Tom Kocmi and Christian Federmann Microsoft tom.
+com Abstract In MT evaluation pairwise comparisons are conducted to identify the better system.
+In conducting the comparison the experimenter must allocate budget to collect Direct Assessment DA judgments.
+We provide cost effective way to spend the budget but show that typical budget sizes often do not allow for solid comparison.
+Taking the perspective that the basis of solid comparison is in achieving statistical significance we study the power rate of achieving significance on large collection of pairwise DA comparisons.
+Due to the nature of statistical estimation power is low for differentiating less than DA points and to achieve notable increase in power requires at least more samples.
+Applying variance reduction alone will not yield these gains so we must face the reality of undetectable differences and spending increases.
+In this context we propose interim testing an early stopping collection procedure that yields more power per judgment collected which adaptively focuses the budget on pairs that are borderline significant.
+Interim testing can achieve up to efficiency gain when spending the current budget or savings at the current evaluation power.
+Introduction In machine translation MT pairwise evaluations are conducted to identify the better system over test domain.
+MT has long taken intrinsic quality as an object of interest and assumes it can be determined directly from the output Gatt and Krahmer .
+Most practitioners accept that human judgments reflect such quality and take human evaluation as the gold standard Bojar et al.
+In conducting an evaluation the experimenter must allocate budget to collect human judgments and so evaluation can be an expensive endeavor.
+No one in the history of MT research has ever been Work done at Microsoft.
+Figure graphical representation of evaluation with different testing procedures.
+Currently our evaluation uses fixed testing and our current budgets depicted often result in underpowered comparison .
+To get notable increase in power we will need to spend more and interim testing is way to spend efficiently.
+Interim testing allows for early stopping by trading off power for additional peeks.
+In MT such tradeoff is favorable and can yield more power per judgment .
+satisfied with the cost or reliability of human evaluation Graham et al.
+Chaganty et al.
+Likewise we were keen to find savings upon the foundation of statistically rigorous inference.
+Evaluation is noisy process and we may not expect repeat experiment to declare the same winners.
+For one we may want holistic answer of the best system over the entire test domain but we can only evaluate on small and finite set of input source sentences Koehn Dror et al.
+This introduces sample bias that our conclusion must be wary of.
+For another human judgments on the same output may diverge so we assume that humans are only noisy reflection of the true intrinsic quality Graham et al.
+This introduces additional noise when drawing conclusion from our observations.
+Intuitively using larger test set or averaging over more human judgments should yield more consistency in pairwise comparison.
+Inferential statistics is necessary in MT evaluation to declare winning MT systems under uncertainty.
+Basic usage of statistical testing covers the use case of pairwise MT system comparison Mathur et al.
+After data collection is complete we can declare significance by computing value statistical primer in .
+When the pvalue is low real effect is likely to exist.
+When the value is high repeat experiments will be inconsistent effectively tossing coin and no good decisions can be made even if you used the gold standard Direct Assessment DA Graham et al.
+Significance is the meta analysis that guards against falsely declaring winners due to noise with some level of guarantee.
+Our work takes the perspective that the basis of solid comparison is in achieving significance.
+The rate likelihood an experiment will observe significance is the power and we would like it to be high.
+At the same time we would like to minimize human effort and keep costs low.
+This paper investigates several aspects of the relationship between power and cost in human evaluation How can we reason about the power of an evaluation We recommend sensitivity perspective to evaluation where we characterize an evaluation by its minimum detectable effect MDE or the smallest pairwise difference the evaluation will reliably yield significance on.
+By retrospectively analyzing significance in pairwise comparisons we can derive an empirical MDE.
+Our evaluations can reliably detect up to point of DA difference but comparisons often exhibit even smaller dif ferences.
+How can we notably increase the sensitivity of an evaluation With the appropriate power analysis we can get rough estimate of the number of samples required to achieve an acceptable sensitivity.
+To increase the sensitivity to the desired level we might hope variance reduction techniques can give us the necessary sample efficiency.
+If we wanted half of the past comparisons to reliably achieve signif icance we needed at least more samples far beyond the .
+sample efficiency vari ance reduction offers.
+How can we spend more money efficiently If we are not satisfied with the power of our current evaluation increasing the budget and collecting more judgments is necessary.
+Crucially if we accept that small differences can be known our evaluation can be more efficient by focusing the budget elsewhere.
+We verify that an early stopping procedure interim testing can achieve up to efficiency gain when spending our current budget or savings at our cur rent evaluation power.
+Related work There is tradition of using test sets to estimate system performance over the general domain in machine learning Hastie et al.
+There have been calls for statistically rigorous evaluation in natural language processing using significance testing Dror et al.
+however its adoption in reporting has been mixed.
+For classic task such as part of speech tagging evaluation is generally significant consistent even for small gains Gorman and Bedrick .
+DA MQM may not be consistent so there is stronger need for significance testing.
+Historically MT evaluation has been heavily based on statistical significance Koehn .
+MDEs have been used to describe the power of experiments in contexts such as education which program results in increased test scores and sociology Bloom .
+This threshold is exactly an evaluation MDE.
+They find that threshold has strong empirical backing but few experimental parameters affect this threshold.
+In our work we propose taking sensitivity perspective to evaluation and reporting the expected MDE of an experiment instead of the other experimental parameters.
+Any statistical technique that reduces the cost of human evaluation is in another view improving the power offered by some fixed budget.
+Chaganty et al.
+first proposed applying control variates to human evaluation.
+Control variates increase the sensitivity of an evaluation by leveraging information from metric.
+This formulation con veniently allows us to analytically understand its performance based on the experimental conditions.
+In realistic experimental conditions they found that the sample efficiency gain is at most which is in line with results reported in MT Saldas Fuentes et al.
+propose using online learning to adaptively spend the evaluation budget on determining the best MT systems.
+However their technique lacks in statistical rigor for decision making.
+Knowing when to early stop an evaluation allows us to adaptively spend the budget on difficult pairs and save on easily distinguished pairs.
+It is known that peeking at the value while data collection is ongoing is problematic.
+Peeking inflates the chance of observing significance and the chance that such significant observation is incorrect Albers .
+While always valid values can be calculated that adjust for this error and can be reported at any time they are mathematically difficult to apply Johari et al.
+Interim testing has been used in medical trials where experimenters have an ethical consideration in stopping the experiment early Brien and Fleming .
+By planning the number of peeks in advance interim testing can offer rigorous statistical inference while potentially saving time and effort packaged in an easy to understand technique Lakens et al.
+Our work investigates whether the tradeoff between power and savings is favorable for MT evaluation.
+primer on inferential statistics We consider pairwise comparisons as the basic unit of evaluation echoing calls from Mathur et al.
+Pairwise comparisons are more interpretable than correlations and more practical for production deployment scenarios.
+In pairwise comparison we test the difference between two systems and .
+If you were just to collect number of DA judgments for each system and declare winner repeat experiment could yield different results due to experimental noise.
+statistical test guards against making an incorrect conclusion due to experimental noise.
+To do this we assume null hypothesis that is better than and examine how likely we could have made observed our data under this assumption.
+There are two outcomes of conducting test there is evidence of significant difference which rejects the null hypothesis or ii the evidence is insufficient and we are unable to reject the null hypothesis.
+In the case of significance test usually guarantees false detection rate of at most where usually .
+Therefore the best outcome of statistical testing is the presence of significance where our inferences enjoy low false detection rate.
+The rate at which we can declare significance is called an experiment power typically denoted as where is the false negative rate.
+In pairwise comparison our evaluation should have an accuracy against the true pairwise judgment.
+Intuitively statistical testing can be loosely thought of as reducing the width of two confidence intervals spaced by the true system difference of and Krzywinski and Altman .
+The power of an experiment is then function of these three aspects First the true system difference plays role in the power.
+When the distance between the true scores is large relative to the noise is unlikely to obfuscate the true pairwise ranking of the systems.
+Second the variance of human judgment.
+The larger the variance in single judgment the more judgments that will be needed in an average to get consistent estimate.
+Finally the sample size or the budget.
+The number of judgments you collect shrinks the confidence intervals by factor of from the single judgment variance.
+The more judgements you can collect the smaller these confidence intervals will be.
+When the confidence intervals don overlap the comparison is likely to achieve significance.
+These three factors all play role in whether the intervals will be narrow enough.
+If we know two of or we can use the appropriate power analysis to deduce the third.
+Typically we will observe the human judgment variance and make guess at what the true difference would be to compute what the budget we would have to spend is.
+When providing estimates for the budget we would provide estimates under range of guesses at what the true difference is Card et al.
+Alternatively we may also ask what the minimum detectable effect is for some fixed budget.
+Wei and Jia conducted power This pairwise accuracy holds if you assume that different MT systems always have different quality.
+By randomizing the systems the null hypothesis will be true exactly half of the time.
+Figure The minimum detectable effect MDE is illustrated in the ENU FRA language pair.
+Each point represents pairwise comparison conducted for this language pair.
+When evaluating pairs exhibiting differences larger than the MDE of pairs will achieve significance at the .
+level which totals to pairwise accuracy of .
+Unfortunately most pairs are on the left hand side of this line.
+This is also the case for many other language pairs in the ShipData.
+analysis in MT and found that small differences require an infeasible amount of budget.
+This gives hint that most of our MT evaluation is under powered.
+Consistently conducting underpowered experiments run the risk of inflating the error rate in significant observations Ioannidis .
+Dataset MT evaluation has an established tradition of con ducting human evaluation and releasing public datasets.
+At the time of writing the current annotation method of choice in MT is Direct Assess ment DA Graham et al.
+Direct Assessment asks annotators to rate translation quality on sliding point scale from .
+We study the ShipData presented in Kocmi et al.
+which is the largest human evaluation dataset of pairwise comparisons accumulated over two years from internal evaluation campaigns at Microsoft Translator.
+source references or outputs but the raw DA scores are sufficient for our purposes.
+We focus on this dataset because it is large and often contain comparisons between state of the art systems.
+It contains pairwise comparisons between two systems where each system pair contains about human judgments per system for both systems.
+The sensitivity approach to evaluation The basis of solid comparison is significance.
+Therefore we need way to reason about the power Significant Obs.
+Median insignificant MDE difference ENU FRA ENU DEU FRA ENU DEU ENU JPN ENU JPN ITA ENU CHS ENU PTB ENU SVE Table Significance and MDE results in the top language pairs by number of comparisons.
+Significance is calculated at the .
+Observed MDEs are calculated for pairwise accuracy.
+The median system difference is observed from the data.
+For most language pairs less than half of the pairs had significant observation.
+MDEs are small but most of the system differences appear to be even smaller.
+of an experiment.
+In this section we recommend sensitivity approach to evaluation and retrospectively deduce the power of previous evaluations.
+By looking at the observed effect sizes we can also set meaningful target power.
+Minimum detectable effects MDEs The pairwise evaluation of two MT systems is not one size fits all procedure even though the MT literature uses consistent annotation method Federmann .
+Rather an evaluation is our best attempt to answer which MT system is better with the evaluation annotation budget at hand.
+How much budget to allocate should depend on the circumstantial factors.
+Statistical inference can give us probabilistic answer to this question with whatever evidence we are able to collect.
+In the best case scenario significant result is observed and winner is declared after the data is collected.
+However significance depends on the conditions of the experiment see where the size of the pairwise difference annotation variance and number of samples all play role.
+The pairwise difference and annotation variance are determined by the annotation method.
+Since most prefer to use widely accepted annotation such as Direct Assessment DA Graham et al.
+these are factors we may not be able to change.
+However we can increase the budget and the larger the budget the more likely we will be able to achieve significance Table Total annotation variance and the reducible proportion of that variance.
+pSQM scores are provided by Freitag et al.
+and are collected from professional annotators.
+WMT scores are provided by Akhbardeh et al.
+and are collected from crowdworkers.
+pSQM scores are normalized from for ease of interpretation.
+At least half of the variance is irreducible.
+Table Data efficiencies for the control variates estimator under different conditions.
+Each column represents different condition of reducible variance instantiated from observed statistics from Table .
+is the correlation of the metric that would be used in the control variates estimator.
+With the exception in pSQM en de variance reduction is far from giving us the xx multiplier we need.
+at level of .
+by the Mann Whitney MWU test.
+This ensures that at least .
+of the pairs should be accurate Wei and Jia .
+We can interpret this as the threshold at which our experiments will stop being accurate at the level.
+The minimum detectable effects MDE are small but differences between systems are even smaller.
+Refer to Table .
+Our evaluations have been able to detect up or points of system level DA difference but often third of the comparisons are still not significant.
+Looking at the density of the differences see the axis in Figure we see that most of the pairs exhibit small differences.
+An immediate consequence is that most of the budget is being spent to declare ties.
+Most of our comparisons are underpowered and where the value is high the experiments are not much better than coin toss.
+The median difference provides target MDE if we want half of our evaluations to show significance alternatively declaring ties in half of the evaluations is acceptable.
+Figure Power analysis for the total number of judgments required to achieve an MDE with inference accuracy.
+These figures are calculated through simulation with distributional assumptions on the human scoring function see .
+Compared to the observed MDEs figures here serve as lower bound.
+As the differences decrease linearly the number of samples required increases exponentially.
+for some fixed difference.
+We recommend to think about an MT eval uation in terms of its sensitivity.
+With fixed budget and annotation method there is some deducible minimum detectable effect MDE Bloom where evaluating differences larger than the MDE will enjoy comfortable level of power rate of significance.
+Alternatively if we did not observe significance for some experiment we may suspect that the true difference is likely to be lower than the experiment MDE.
+With sensitivity perspective our consideration is now to conduct DA evaluations with budget large enough to exhibit an appropriate MDE.
+Ideally our evaluation exhibits an MDE small enough where we believe any smaller differences are not practically meaningful more in .
+Realistically we would set up an evaluation with MDEs as small as our budgets allow.
+Observed MDEs In this section we attempt to retrospectively understand the MDEs sensitivity of our past evaluations.
+Refer to Figure for graphical intuition.
+We can empirically estimate as opposed to making assumptions and simulating see Card et al.
+an observed minimum detectable effect by sorting all the pairs by their observed absolute system difference and choosing the difference where comparisons with larger system difference effect size will have at least of experiments showing significance corresponding to experimental power Known unknowns Now that we have established way to reason about experimental power we conduct power analysis to understand how much more gain we need to improve our power to desired sensitivity.
+We investigate whether variance reduction techniques are sufficient and conclude that the only way forward is to increase the annotation budget.
+Power analysis for the desired sensitivity As suggested in Card et al.
+we can roughly determine the number of samples for fixed power using simulation.
+As with any power analysis we must make some assumptions to estimate the number of samples needed.
+Here we assume that the judgments for given system translation is distributed as Gamma where and are fit to match the average mean and variance of system for that language pair.
+We choose the use of the Gamma distribution because the resulting scoring distribution is such that most of the scores are high and the more severe the translation error the more rare it is which matches what we observe in Kocmi et al.
+We then use the bisection method to determine the integer whose power has the closest match to our desired value.
+We find that the simulation reasonably matches empirically observed MDEs.
+Power analysis shows that most pairs needs not little but lot more judgments.
+Refer to Figure .
+Comparing to the observed MDEs the power analysis is optimistic where the figures we provide can be seen as lower bound.
+Even reduction of our MDE to point can require up to times more judgments than originally used in the ShipData.
+We highlight the fact that as differences get linearly smaller the number of samples is an exponential growth.
+The nature of statistical estimation is that smaller differences are increasingly elusive.
+In the search for higher power we must also keep in mind that arbitrarily small differences require arbitrarily large budgets.
+Therefore for modern state of the art comparisons some differences will be left unknown.
+We can not fantasize about de tecting every single small difference out there just by spending more budget or applying some strong statistical technique see .
+Perhaps this may be taken in stride as mathematicians learned to accept the existence of unprovable theorems nearly century ago Gdel .
+Many other important fields such as domain adaption also grapple with their unknowns Ben David et al.
+Variance reduction is inadequate Generally we assume that human evaluator scores segment with the true segment level quality score plus some noise.
+If is the human scoring function on system translations there are parts to the scoring variance.
+We can decompose the variance of to Var by the law of total variance.
+The first part is the variance of the true translation quality scores capturing the real difference in quality across output translations and the second part is the rest of the variance.
+The second term which we broadly term annotator noise can include annotator biases preferences and even mood.
+Using repeat judgments we can estimate the second term annotator noise which is similar to an inter annotator agreement Wei and Jia .
+Since the ShipData doesn contain any repeat judgments we provide estimate of the second term from few similar datasets Akhbardeh et al.
+Refer to Table .
+In designing variance reduction techniques we usually leverage metric scores to reduce the first term but not annotator information to reduce the annotator noise second term as it is too difficult Saldas Fuentes et al.
+With variance reduction VR techniques we can achieve higher power with the current budget by leveraging side information Owen .
+However VR is not arbitrarily powerful and its effectiveness is constrained by the amount of reducible variance present and how much of the reducible variance you can actually reduce.
+Here we look at the control variates technique which leverages the linear information in metric for the estimation of system quality.
+The data efficiency in Chaganty et al.
+describes how many times control variates estimator improves over the regular sample mean estimate and is characterized by DE Var mean Var cv Equal proportion stratified sampling is special case of control variates so these results also apply Owen .
+Any technique which uses metric to bin outputs where the same number of outputs are sampled for scoring within each bin are constrained by these results as well.
+Figure The average power of each pairwise comparison for fixed testing at against interim futility testing at .
+When planning for judgments with interimfutility the actual amount of judgments collected in our simulation is about .
+For the same budget we see that interim futility testing boosts the power of moderate to high powered pairs but drops that of the lower powered pairs.
+where is the sentence level Pearson correlation of the metric and Var Figure The average number of judgments collected by each sampling method.
+For interim and interimfutility judgments were planned and the actual judgments collected are strictly less.
+As the system differences grow larger both methods have the potential to stop early.
+For interim futility pairs with small differences also incurred less judgments.
+data collection is on going the final process will have false detection far higher than the intended Albers .
+There are class of sequential sampling techniques which allow you to test after every single sample while maintaining the false detection rate constant but are mathematically difficult to apply Johari et al.
+simpler solution is to use interim sampling and apply correction for multiple testing Lakens et al.
+For instance the Pocock correction Pocock et al.
+is appropriate when multiple comparisons are made but we want false detection to be maintained at desired .
+Refer to Figure .
+For interim testing we can plan in advance to collect batches of data and test between each batch.
+To maintain final false detection rate to the fixed procedure your interim tests must have an appropriately adjusted with the Pocock correction.
+The downside is that this correction is conservative and each test has less power.
+At each interim point we can also stop for futility or when we see that even in completion of the data collection we are unable to achieve significance.
+Practically there are many ways to set up this stopping rule Lakens et al.
+but in our simulation we find that simple heuristic checking if the .
+works well for our purposes.
+An alternative view of futility stopping is that we are unwilling to conduct the analysis of the original Here why we need correction imagine comparisons made at .
+where the null hypothesis is true then the probability of getting at least significant result is actually .
+Refer to Table .
+With the optimistic assumption of perfect metric we often only get .
+ef ficiency gain from VR far from the multi plier we need to obtain significant comparisons.
+The gains we predict for VR is consistent with the practical results presented in Saldias et al.
+These reduction techniques work but is far from achieving what we need echoing the narrative of Chaganty et al.
+Spending effectively To have notable gain in sensitivity variance reduction alone is inadequate.
+Therefore spending is necessary in the search for higher power.
+This section describes simple yet statistically rigorous way of early stopping in human evaluation campaign.
+Interim testing adaptively allocates the budget to borderline significant pairs and can be seen as an efficient way to spend.
+Peek boo Planning interim peeks Savings can be achieved if we can stop data collection as soon as result can be concluded.
+If the experimenter runs the preferred statistical test at false detection rate .
+periodically while experiment with the corresponding MDE.
+Experimental setup We compare three different kinds of testing methods.
+Refer to Figure .
+Fixed testing is most commonly used in evaluation.
+In fixed testing the annotation budget is spent all at once and the statistical test is performed at the end.
+Interim testing plans to spend the budget in equal sized steps with an interim analysis between each step.
+If significance is observed at any point the data collection is terminated.
+at each peek.
+While the testing threshold is lower more conservative the savings obtained from some pairs can be used on others by planning more judgments for all pairs.
+Interim futility is the same as interim testing but also applies futility stopping rule at each analysis.
+If .
+then the experiment is terminated early.
+Futility stopping does not affect the false detection rate so it does not need to be adjusted.
+Futility stopping results in strictly less power but the savings can be used elsewhere by planning more judgments.
+To benchmark these testing procedures against each other we simulate data collection from the pairs in the ShipData by sampling with replacement.
+For each pair we simulate each testing procedure times and record the number of times the procedure is able to achieve significance.
+For all tests we use the Mann Whitney test standard to machine translation Akhbardeh et al.
+with testing threshold of .
+Within the ShipData each pair only has about judgments from which we often oversample.
+We note that this is our best faith attempt to study these testing methods in the large budget regime and actual benchmarking would require infeasible cost so the simulation can serve as our best synthetic testbed.
+Results Refer to Figure .
+For fixed sampling procedure the number of samples collected is constant for every effect size.
+This can be inefficient as pairs with large differences do not need as many judgments to declare significance.
+Interim testing is adaptive as the differences get larger interim testing can declare significance at an early step.
+For interim futility less judgments are also collected for the pairs with the smallest differences where early steps may declare futility.
+We will later see that the interim futility behavior is most favorable.
+Refer to Figure .
+When comparing fixed and interim futility we compare two procedures that spend the same budget.
+Since interim sampling spends more on borderline pairs the power for pairs with moderate to high differences increases.
+Savings are made on pairs with both large and small differences with small difference pairs having decrease in power.
+We highlight that interim futility is different kind of testing.
+While the use of fixed testing seeks to best detect every differ ence no matter how small the use of interim futility prioritizes the pairs that have border line significant differences.
+Refer to Figure .
+The main metric we benchmark these methods is by the average power or the number of significant comparisons over all the ShipData.
+When comparing over all pairs interim testing has slightly better performance but interimfutility gives considerable gains even at current budget sizes.
+Our results show that to attain the fixed testing power at interim testing only needed to spend judgments per comparison which is an saving .
+The advantage of interim sampling over fixed sampling is even more pronounced when we are spending large budget sizes where we can gain savings at judgments .
+Refer to Figure .
+When testing small differences interim sampling is worse than fixed sampling as it has stricter significance threshold.
+However interim futility is able to stop on pairs with little hope and prioritize the borderline significant pairs.
+Refer to Figure .
+On pairs with large differences interim sampling is best with interimfutility achieving similar performance.
+For large differences futility stopping should rarely trigger so the two methods should be similar.
+We want to highlight that the distribution of the differences is key to the success of the interim futility testing procedure.
+Since most of the pairs are concentrated either in the dense All the results in this paragraph are derived using linear interpolation akin to using ruler on Figure .
+Figure Top The average power of each testing procedure across the ShipData for different sized budgets.
+Shows the average power across all data and shows it over pairs with large differences and shows it for small differences.
+Bottom The histogram of the true differences in each pairwise comparison.
+These are true differences due to the simulation we used to test these procedures.
+Interim futility is most favorable by average power in and .
+Interim testing is weaker in due to its stricter significance threshold.
+region of small differences or in the long tail of large differences these are areas where interimfutility can early stop.
+Compared to fixed testing interim futility will be able to make savings here to spend elsewhere.
+Crucially the application of futility stopping also requires change in our evaluation mindset as we must be willing to accept that some small differences are not worth detecting.
+If we can make this change then interim futility is most favorable in terms of average power.
+Limitations The most important assumption of our work is in the use of Direct Assessment DA.
+While our methods can generalize to any real valued judgment we analyzed DA because of its widely recognized gold standard status in MT evaluation.
+DA is particularly noisy judgment and so the power and variance reduction results are pessimistic.
+However we believe that the study of annotation will be the most important direction in MT evaluation.
+where one of the first claims of MT human parity was made.
+By their evaluation which was conducted according to the community standard no significant difference was found between human and machine translations with reasonable budget and so tie was declared.
+reassesses this claim and essentially presents series of alternative evaluations and observe significant differences that contradict with Hassan et al.
+This is just one of many studies which compels an alternative evaluation with qualitative insight overriding quantitative evidence Lubli et al.
+Our perspective is that significance is only one pillar of MT evaluation.
+It is our hope that the analyses in this work will further our understanding of significance and evaluation power.
+However the second pillar of MT evaluation is in the annotation method.
+While power is quantitative the study of annotation methods will be qualitative.
+Going forward understanding how we can change the annotation method to increase the power will be crucial.
+We will need good qualitative understanding to be able to move away from DA and establish new gold standards.
+In addition we showed that interim testing is only effective for pairwise comparison.
+Future work should look to make savings in the leaderboard styled evaluation of WMT.
+This may come in the form of generalizing interim sampling for multiple comparisons or formalizing the bandit results from Mendona et al.
+in terms of statistical inference.
+Conclusion Our work is motivated by the cost of human evaluation in machine translation.
+Before searching for higher power from our current budget we determined how much more power was necessary.
+In doing so we recommend taking sensitivity approach to evaluation.
+From here we came to the conclusion that to achieve the power sensitivity necessary variance reduction alone would be insufficient and spending is our only option.
+If we decide to allocate larger budgets interim testing is more effective way to spend which can yield savings at the current evaluation power or savings at the original budget.
+Acknowledgments The first author completed this work during the remote internship program at Microsoft Research.
+Feedback from Arul Menezes Matt Post Huda Khayrallah Roman Grundkiewicz Hitokazu Matsushita and other members of the Translator team helped shaped this work.
+Robin Jia advised the first author on related prior work.
+Sojhal Bloach graciously provided free housing to the first author in Seattle.
+Thanks to all who have made this work possible.
+Finally left part of me in Missoula Montana.
+Let promise to hold onto each other until it loses its meaning.
+Findings of the conference on machine translation wmt.
+In Proceedings of the Sixth Conference on Machine Translation pages Online.
+Association for Computational Linguistics.
+The problem with unadjusted multiple and sequential statistical testing.
+Impossibility theorems for domain adapta tion.
+In Proceedings of the Thirteenth International Conference on Artificial Intelligence and Statistics AISTATS Chia Laguna Resort Sardinia Italy May volume of JMLR Proceedings pages .
+An empirical investigation of statis tical significance in NLP.
+In Proceedings of the Joint Conference on Empirical Methods in Nat ural Language Processing and Computational Nat ural Language Learning pages Jeju Island Korea.
+Association for Computational Linguistics.
+Minimum detectable effects simple way to report the statistical power of ex perimental designs.
+Evaluation Review .
+Ondrej Bojar Christian Federmann Barry Haddow Philipp Koehn Matt Post and Lucia Specia.
+Ten years of wmt evaluation campaigns Lessons learnt.
+In Proceedings of the LREC Work shop Translation EvaluationFrom Fragmented Tools and Data Sets to an Integrated Ecosystem pages .
+Dallas Card Peter Henderson Urvashi Khandelwal Robin Jia Kyle Mahowald and Dan Jurafsky.
+With little power comes great responsibility.
+In Proceedings of the Conference on Empirical Methods in Natural Language Processing EMNLP pages Online.
+Association for Computational Linguistics.
+Arun Tejasvi Chaganty Stephen Mussmann and Percy Liang.
+The price of debiasing automatic met rics in natural language evalaution.
+In Proceedings of the th Annual Meeting of the Association for Computational Linguistics ACL Melbourne Australia July Volume Long Papers pages .
+Association for Computational Linguistics.
+The hitchhiker guide to testing statis tical significance in natural language processing.
+In Proceedings of the th Annual Meeting of the As sociation for Computational Linguistics Volume Long Papers pages Melbourne Australia.
+Association for Computational Linguistics.
+Appraise evaluation framework for machine translation.
+In Proceedings of the th International Conference on Computa tional Linguistics System Demonstrations pages Santa Fe New Mexico.
+Association for Computational Linguistics.
+Foster David Grangier Viresh Ratnakar Qijun Tan and Wolfgang Macherey.
+Experts errors and context large scale study of human evaluation for machine translation.
+CoRR abs .
+Survey of the state of the art in natural language generation Core tasks applications and evaluation.
+Kyle Gorman and Steven Bedrick.
+We need to talk about standard splits.
+In Proceedings of the th Annual Meeting of the Association for Com putational Linguistics pages Florence Italy.
+Association for Computational Linguistics.
+Yvette Graham Timothy Baldwin and Nitika Mathur.
+Accurate evaluation of segment level ma chine translation metrics.
+In NAACL HLT The Conference of the North American Chap ter of the Association for Computational Linguistics Human Language Technologies Denver Colorado USA May June pages .
+The Association for Computational Linguistics.
+Yvette Graham Timothy Baldwin Alistair Moffat and Justin Zobel.
+Can machine translation sys tems be evaluated by the crowd alone.
+Natural Lan guage Engineering .
+On undecidable propositions of formal mathematical systems.
+Hany Hassan Anthony Aue Chang Chen Vishal Chowdhary Jonathan Clark Christian Federmann Xuedong Huang Marcin Junczys Dowmunt William Lewis Mu Li Shujie Liu Tie Yan Liu Renqian Luo Arul Menezes Tao Qin Frank Seide Xu Tan Fei Tian Lijun Wu Shuangzhi Wu Yingce Xia Dongdong Zhang Zhirui Zhang and Ming Zhou.
+Achieving human parity on auto matic chinese to english news translation.
+CoRR abs .
+Friedman and Robert Tibshirani.
+The Elements of Statistical Learning Data Mining Inference and Prediction .
+Springer Series in Statistics.
+Why most published re search findings are false.
+Ramesh Johari Leo Pekelis and David .
+Walsh.
+Always valid inference Bringing sequential analy sis to testing.
+To ship or not to ship An extensive evaluation of automatic metrics for machine translation.
+In Proceedings of the Sixth Conference on Machine Translation pages Online.
+Association for Computational Linguistics.
+Statistical significance tests for machine translation evaluation.
+In Proceed ings of the Conference on Empirical Meth ods in Natural Language Processing pages Barcelona Spain.
+Association for Computational Linguistics.
+Nature Methods .
+Samuel Lubli Sheila Castilho Graham Neubig Rico Sennrich Qinlan Shen and Antonio Toral.
+set of recommendations for assessing human machine parity in language translation.
+Has machine translation achieved human parity case for document level evaluation.
+In Proceed ings of the Conference on Empirical Methods in Natural Language Processing Brussels Belgium October November pages .
+Association for Computational Linguistics.
+Nitika Mathur Timothy Baldwin and Trevor Cohn.
+Tangled up in BLEU Reevaluating the eval uation of automatic machine translation evaluation metrics.
+In Proceedings of the th Annual Meet ing of the Association for Computational Linguistics pages Online.
+Association for Computational Linguistics.
+On line Learning meets Machine Translation evaluation Finding the best systems with the least human effort.
+In Proceedings of the th Annual Meeting of the Association for Computational Linguistics and the th International Joint Conference on Natural Lan guage Processing Volume Long Papers pages Online.
+Association for Computational Linguistics.
+Brien and Thomas .
+multiple testing procedure for clinical trials.
+Biomet rics .
+Monte Carlo theory methods and examples .
+Stuart Pocock Nancy Geller and Anastasios Tsiatis.
+The analysis of multiple endpoints in clinical trials.
+Biometrics pages .
+Toward more effective hu man evaluation for machine translation.
+CoRR abs .
+Toward more effective human evaluation for machine translation.
+In Proceedings of the nd Workshop on Human Evaluation of NLP Systems HumEval pages Dublin Ireland.
+Association for Computational Linguistics.
+Antonio Toral Sheila Castilho Ke Hu and Andy Way.
+Attaining the unattainable reassessing claims of human parity in neural machine translation.
+In Proceedings of the Third Conference on Machine Translation Research Papers pages Brussels Belgium.
+Association for Computational Linguistics.
+The statistical advan tage of automatic NLG metrics at the system level.
+In Proceedings of the th Annual Meeting of the Association for Computational Linguistics and the th International Joint Conference on Natural Lan guage Processing Volume Long Papers pages Online.
+Association for Computational Linguistics.

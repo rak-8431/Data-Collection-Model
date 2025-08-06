@@ -1,0 +1,523 @@
+Nonlinear Multi Resonant Cavity Quantum Photonics Gyroscopes for Quantum Light Navigation Mengdi Sun and Vassilios Kovanis Bradley Department of Electrical and Computer Engineering Virginia Tech Arlington VA USA Marko Loncar John .
+Paulson School of Engineering and Applied Sciences Harvard University Cambridge MA USA Zin Lin Bradley Department of Electrical and Computer Engineering Virginia Tech Blacksburg VA USA Dated October We propose an on chip all optical gyroscope based on nonlinear multi resonant cavity quantum photonics in thin film resonatorsQuantum Optic Nonlinear Gyro or QONG in short.
+The key feature of our gyroscope is co arisal and co accumulation of quantum correlations nonlinear wave mixing and non inertial signals all inside the same sensor resonator.
+We theoretically analyze the Fisher Information of our QONGs under fundamental quantum noise conditions.
+Using Bayesian optimization we maximize the Fisher Information and show that improvement is possible over the shot noise limited linear gyroscope with the same footprint intrinsic quality factors and power budget.
+INTRODUCTION Gyroscopes are critical components of an inertial navigation system for augmenting the GPS guidance or salvaging GPS denied operational environments .
+In an optical gyroscope the rotation rate is measured through the phase shift between two counter propagating beams in an optical loop.
+This approach was first proposed by Sagnac in and soon different types of optical gyroscopes were developed .
+Careful studies have been performed on the sensitivity and the quantum noise of these gyroscopes and remarkable levels of sensitivity .
+have been achieved in stateof the art discrete component optical gyroscopes including fiber optic gyroscopes FOG ring laser gyroscopes RLG atom laser gyroscope and optical cavity gyroscopes .
+However bulky components and relatively high power consumption remain major roadblocks to further exploiting discrete component optical gyroscopes.
+On the other hand on chip optical gyroscopes exhibit great potential for fully integrated inertial navigation platforms free of fragile moving parts and can outperform their discrete component counterparts in size weight power consumption maneuverability manufacturing scalability robustness and the ability to operate in harsh environments.
+However onchip gyros are yet to reach sensitivity levels smaller than .
+This is due to fundamentally limited optical path lengths even in ultra high quality factor resonantors leaving dubious prospects for further improvements via increasing resonator size or quality factors.
+To address the challenge of this seemingly intrinsic trade off between sensitivity and compactness novel physics and designs mengdisvt.
+edu have been investigated including exceptional point sensing slow light dispersive enhancements dynamic thermal drift cancellation and nuclear magnetic resonance .
+Meanwhile driven by the emerging trend of quantum technologies quantum light sensors have been identified as promising option that can extend the fundamental sensitivity limits beyond the shot noise regime .
+These ideas were reinforced by decades of development and analysis that lead to the construction of very large laser interferometers with extreme sensitivity that is capable of detecting gravitational waves from remote cosmological events.
+Recently squeezed light was used in the LIGO in the US and the VIRGO in Italy to substantially improve the sensitivity of the observing runs that happened late in April .
+On the other hand recent advances in nanofabrication integration and packaging of ultra coherent laser sources low loss photonic circuits and highly efficient photo detectors have opened up exciting opportunities for realizing fully on chip quantum devices.
+Along this trend we identify on chip quantum light gyroscopes which combine high sensitivities low power consumption and small form factors as promising candidates for nextgeneration rotation sensing.
+In this paper we theoretically introduce new type of on chip quantum light gyroscope that exploits nonlinear multi resonant cavity quantum photonics in integrated thin film resonators with strong quadratic nonlinearities.
+We call our gyroscope Quantum Optic Nonlinear Gyro or QONG in short.
+Instead of externally injecting quantum states of light into the gyroscope one of the distinguishing features of our gyroscope is that it fuses quantum coherent nonlinear interactions quantum light generation and non inertial signal accumulation inside the same sensor resonator enabling im provements in gyroscopic sensitivity over the linear shot noise limit.
+In our scheme classical laser light coherent state is injected into doubly resonant cavity and output light is measured at the fundamental and second harmonic frequencies .
+The sensitivity of the gyroscope is evaluated by Fisher information FI and the latter is maximized by Bayesian optimization .
+Various parameter regimes associated with both fundamental and second harmonic injection schemes were investigated which reveal correlated noise suppression and sensitivity enhancements via parametric oscillations and critically sensitive three wave mixing dynamics.
+We predict that under quantum noise conditions minimum detectable rotation rate MDR of .
+can be achieved using thin film lithium niobate TFLN ring resonator with diameter of mm intrinsic quality factors at the second harmonic wavelength nm at the fundamental wavelength nm.
+We discuss the scope validity and implications of our approach and results while the key sensitivity enhancement factors are summarized in Table of Section III .
+Linear resonant gyroscope as baseline We first review basic interferometric scheme probing the gyroscopic shift of linear resonant cavity as outlined in Fig.
+We perform quantum noise analysis similar to Ref.
+or Section of Ref.
+Two identical counterpropagating probes seeded from the same on chip laser are injected into the clockwise CW and the counterclockwise CCW modes of ring resonator at the exit the two probe fields are set to interfere via balanced homodyne detection .
+In the absence of rotation the CW and the CCW modes are degenerate and the exiting fields register vanishing differential photocurrent signal at the detection setup .
+Rotational motion induces frequency splitting proportional to the rotation rate which in turn induces phase difference between the outgoing CW and CCW probes.
+Subsequently interference of the two probe fields gives rise to non zero differential signal and the underlying can be measured.
+For conceptual simplicity we assume that the frequency of the probe laser is always locked to the degenerate frequency of the unperturbed gyro .
+In principle this can be achieved by self injection locking the laser to an independent rotation insensitive cavity such as high spiral resonator having the exact same frequency as the unperturbed gyro ring.
+It has been demonstrated that self injection locking to high cavity can produce an ultra coherent integrated laser with subHertz linewidth therefore we can readily approximate the laser state as quantum mechanical coherent state.
+In the Heisenberg picture the ring resonator gyro obeys the Heisenberg Langevin equations da cw ia ccw in cw in cw dt da ccw cw dt ccw dt ccw ia cw in ccw in ccw where cw and ccw are the annihilation operators for the cavity CW and CCW modes excited by the injections in cw and in ccw respectively.
+in cw and in ccw represent intrinsic loss channels such as radiative losses.
+and are the decay rates for the coupling and the intrinsic losses.
+We approximate Rayleigh type back scattering as linear conservative coupling between CW and CCW modes inside the cavity .
+is the rotation induced resonant frequency shift due to the Sagnac effect.
+Here we have assumed single photon normalization for each eigenmode so that for example represents the photon number operator inside the cavity.
+We denote as the usual notation for computing the expectation value of physical observable with respect to the quantum state .
+In the linear problem we will consider coherent states of the same amplitude in the input waveguides and vacuum states in the intrinsic loss channels for both CW and CCW light .
+The input quantum state of the gyro is then given by in cw in ccw cw ccw .
+The classical counterpart of the input operator in is the input amplitude of coherent state in the feeder waveguide and can be related to the input power by the formula in The output operators in the waveguides are given by out cw in cw out ccw in ccw The clockwise and counterclockwise signals are set to interfere through directional coupler beam splitter with controllable phase shift followed by photodetection.
+The signal incident on the photodetectors and the photocurrent operators are then given by out cw out ccw out cw out ccw We measure the differential current signal As figure of merit we will investigate the minimum detectable frequency shift by calculating the ratio between the standard variation of the measured differential current and the derivative of the mean value of the current over the rotation induced frequency shift as reported by Dowling in MDR LG min NQ recovers the familiar shot noise limit or the standard quantum limit .
+In addition the dependence in Equation indicates that larger ring radius offers better sensitivity which is one of the common control knobs of classical linear optical gyroscope.
+min Since the resonant frequency shift due to the Sagnac effect is given by the minimum detectable rotation rate MDR is given by min where and are the radius and the refractive index of the micro ring.
+is the wavelength of the input light.
+We emphasize that min is holistic measure that considers the deterministic sensitivity of the noise averaged photocurrent with respect to as well as the variance of the measured current signals due to noise Both are critical to correctly characterizing the overall sensitivity of the gyro it has been pointed out that an analysis only of the deterministic sensitivity could often lead to misleading conclusions.
+If we ignore Rayleigh back scattering we can derive simple closed form expression for MDR in the linear gyroscope LG min FIG.
+The schematic of the linear micro ring gyroscope.
+The input and output light of the micro ring cavity is injected at two waveguide ports in CW in CCW and out CW out CCW.
+The radiation losses are expressed by the ficticious radiation channel in CW in CCW.
+The output light is measured by homodyne detection.
+Nonlinear Multi Resonant Cavity Quantum Photonics Gyro We now consider the gyroscopic operation of doubly resonant ring resonator with quadratic nonlinearities Fig.
+Quadratic nonlinearities are well known generators of quantum coherent correlations such as squeezing and entanglement .
+Our Nonlinear Multiresonant Cavity Quantum Photonics Gyro or QuantumOptic Nonlinear Gyro QONG in short fuses nonlinear dynamics quantum correlations and non inertial Sagnac effects in the same sensor resonator to maximally leverage any possible nonlinear quantum optical effects for gyroscopic sensitivity.
+Specifically we investigate the following Heisenberg Langevin equations where is the incident number of photons per unit time.
+LG min is minimized at yielding MDR LG min cnNQ where the intrinsic quality factor is defined by .
+Note that this is only an example to illustrate the sensitivity dependence of the simplest linear gyroscope without considering Rayleigh back scattering which will be taken into account in the following discussions.
+We note that in our analysis we only consider fundamental quantum noise without loss of generality we have assumed perfect beam splitters and detectors external to the resonator while we do consider realistic losses inside the resonator.
+This linear quantum result will serve as baseline comparison for our later analysis of new mode of gyroscope that relies on nonlinear quantum optical effects.
+Note that the scaling da cw ccw cw dt drdz It is important to realize that the nonlinear Langevin equations encode the time evolution of four cou pled infinite dimensional quantum operators as such it is very challenging to obtain an exact solution either analytically or numerically we note that straightforward numerical methods using truncated Fock basis are not feasible because our system typically involves milliwatts of optical power amounting to photons.
+The details of calculating steady state solutions are included in Appendix .
+The classical amplitude represents steady state solution to the mean field averaged Langevin equations at the classical large photon number limit while the smallsignal fluctuation operator approximately obeys the linearized Langevin equations in the vicinity of the steadystate mean field solution.
+Linearizing nonlinear steady state to study the fluctuations in its vicinity is commonly known as small signal modeling in electronics engineering .
+In similar spirit the small signal treatment of quantum fluctuation operators in the HeisenbergLangevin picture is simple but effective approach widely accepted for steady state noise analysis in laser and nonlinear quantum optics literature with experimental support .
+Theoretically it is important to note that such an approach is justified as long as the steady state we consider is hyperbolic fixed point whose neighborhood is topologically stable manifold that ensures small fluctuations Hartman Grobman theorem .
+On the other hand more sophisticated phase space formalism which employs quasi probability distributions FokkerPlanck equations and stochastic calculus can be used to study more complicated dynamics such as large fluctuations at non hyperbolic critical points and self pulsing limit cycle solutions .
+Using the small signal approximation we can compute the differential photocurrent signals at both the fundamental and the second harmonic resonances see also Fig.
+iA out cw ccw out ccw cw out iA out cw ccw out ccw cw out Here and are constant factors determined by the frequencies of the light and the responsivity of the cw in cw in cw da ccw cw ccw dt ccw in ccw in ccw da cw dt cw ccw cw in cw in cw da ccw cw ccw dt ccw in ccw in ccw In these equations the index in the field operators stands for the fundamental and second harmonic resonances.
+and are the decay rates of the coupling and the intrinsic loss channels.
+Rayleigh scattering rate between CW and CCW modes at each resonance is again characterized by terms indicate multi photon process in which one incident photon with breaks down into two photons of half the frequency parametric down conversion or its reverse indicating that two photons with combine into one photon with the double frequency second harmonic generation .
+These are quantum coherent energy conserving threewave mixing processes which preserve the fundamental commutation relations .
+The rotation induced frequency shifts are different for each resonance have opposite polarity between CW and CCW modes and can be approximated by since improve the accuracy of the model however the dispersion effect should be taken into account in future exploration.
+The key parameter in this model is the nonlinear modal coupling strength rdrddz where and are the electric field profiles in polar coordinates of the fundamental and the second harmonic eigenmodes of the gyroscopic resonator.
+Given that our sensor is ring resonator of radius it is instructive to decompose into cross sectional modal overlap and the remaining contributions.
+Following we approximate photodetectors.
+and are the propagation phase maximal information out of the nonlinear wave mixing gyro.
+The output of our quantum optic nonlinear gyro QONG is now characterized by mean vector and covariance matrix examine the quantum fluctuations around stable hyperbolic fixed point.
+On the other hand non hyperbolic fixed points and non steady state attractors such as limit cycles require more sophisticated non perturbative treatment while their implications for quantum correlations and sensing remain unexplored.
+One such treatment involves expanding the density operator in non diagonal coherent state basis so called positive representation deriving Fokker Planck equivalent of the Lindblad Master equation and simulating the associated stochastic dynamics .
+However to the best of our knowledge Fokker Planck equations corresponding to more than two bosonic operators have not been well studied our nonlinear multi resonant cavity quantum photonic gyro is described by coupled Langevin equations and will lead to an dimensional Fokker Planck equation which requires substantial computational resources and will be the subject of future investigations.
+In our approach we have assumed idealized sources and detectors in order to simplify our gyroscopic model to physically most crucial components and thereby to unveil the fundamental informationtheoretic limits in the same spirit as the analysis presented in Ref.
+or Section of Ref.
+Future works will develop more detailed models that can compute commonly accepted experimental metrics such as the integration time dependent Allan deviation curve for example by incorporating the quantum theory of photodetection which can explicitly take into account photo electron generation rates and detector integration times.
+Last but not least we note that our present model focuses on processes to delineate their effects on the gyroscopic sensitivity.
+more thorough gyro model may also consider Kerr type self modulation nonlinearities which may come into effect at ultra high quality factors and are found to limit the sensitivity of the otherwise linear gyroscope .
+While we shall take into account processes in detailed comprehensive models in the future see Section IV we note that Eqs.
+are fully applicable to material platforms such as thin film lithium niobate which possess prominent .
+Furthermore unlike their linear counterparts resonators with can be engineered to exhibit negative Kerr shifts via cascaded secondorder effects which can mitigate the intrinsic positive Kerr shift we shall investigate such cancellation schemes in our future works.
+On the other hand we would like to emphasize that processes including even the Kerr shift need not be treated as nuisance but as extra complexities and additional degrees of freedom that can be optimized Assuming that the joint probability distribution of the measured photocurrents follow bi variate Gaussian we can express the Fisher information of our QONG The details of the statistial analysis of the differential currents are included in Appendix .
+Then the sensitivity is determined by Cramer Rao bound min Similar to the linear gyroscope here MDR is given by min Before we provide further estimation for particular QONG implementation we want to offer few remarks of our modeling approach In this paper we have stuck to Langevin description of our quantum gyro which takes into account quantum noise through the Langevin fluctuation operator or in each coupling or dissipation channel with the rates determined by the fluctuationdissipation theorem preserving the fundamental commutation relations .
+We note that while the Langevin form is widely utilized in many experimental situations more sophisticated theoretical analysis delineating the open system quantum dynamics can be performed using the density operator formalism and the Master equation which will be the subject of future investigations.
+In particular our simple perturbative approach restricts our solution to our advantage see Section IV.
+For example it has been recently reported that the bistability effects associated with the Kerr shift self modulation can even enhance sensitivities under appropriate sensing schemes .
+weak nonlinear coupling Hz in Eqs.
+Only recently high quality wafer scale TFLN becomes widely available for realizing integrated photonic circuits with nonlinear and electro optic functionalities .
+Associated with large low optical loss and strong nanophotonic confinement TFLN devices offer orders of magnitude enhancements in nonlinear coupling Hz .
+shows the design of TFLN ring resonator which can used as an QONG.
+Note that feeder waveguides of different dimensions frequency cutoffs and dispersion characteristics can be designed to selectively couple to the fundamental nm and the second harmonic nm modes and their coupling rates can be further tuned by TFLN electro optics .
+To realize strong nonlinear coupling between the two resonances two zeroth order transverse electric eigenmodes TE can be quasi phase matched via periodic poling that achieves crystal domain inversion leading to periodically varying nonlinear susceptibility which compensates wave vector mismatch between the fundamental and the second harmonic modes .
+Apart from the phase matched resonator itself fully integrated QONG can be implemented in TFLN incorporating flip chip bonded semiconductor lasers and heterogeneously integrated uni travelling carrier photodetectors .
+Furthermore we note that TFLN comes with unique electro optic control capabilities which can be used for tuning resonator parameters such as the coupling rates to the waveguides managing long term temperature stability cancelling thermal drifts and electronic noise and performing signal processing .
+The schematic not drawn to scale of quasi phasematching QPM achieved by periodic poling.
+Poled rings are used to form quasi phase matched structures.
+Semiconductor lasers and photodetectors are also integrated on the chip.
+The numerically simulated field profiles of both the fundamental frequency nm and the second harmonic nm cavity modes are shown in the inset.
+In our gyroscopic model intrinsic losses and backscattering rates should be treated as fixed parameters which depend on the experimentally feasible characteristics of particular implementation platform such as residual material losses and surface roughness due to fabrication imperfections.
+In thin film lithium niobate intrinsic quality factors reaching have been demonstrated and we expect proportionate back scattering rates with the same order of magnitude.
+It is important to realize that apart from and almost all other FIG.
+The schematic of the nonlinear micro ring gyroscope.
+The input light is injected at four waveguide ports in CW in CCW and in CW in CCW.
+The input output and loss channels for the second harmonic light are expressed by blue arrows.
+The output light is measured by joint measurement using the differential currents at both output ports out and out .
+The accuracy of the measurement is determined by evaluating the quantum Fisher information of the output light.
+Thin film lithium niobate as an implementation platform Our nonlinear multi resonant cavity quantum photonic gyro or quantum optic nonlinear gyro QONG in short can be implemented in any thin film material platform including LiNbO AlN SiC GaAs etc which has prominent .
+In this work we consider thin film lithium niobate TFLN as particularly promising platform as it has gained widespread popularity for realizing quantum grade ultra low loss photonic integrated circuits .
+Indeed lithium niobate has been traditionally employed in quantum optics applications as nonlinear medium for generating squeezed light and entangled photon states .
+However traditional LN crystals are bulky and suffer from relatively limited strength of light matter interactions leading to very parameters can be designed engineered and optimized including injection powers coupling rates resonator radius resonator waveguide cross section and dispersion as well as quasi phase matching processes.
+We will utilize these parameters as degrees of freedom DoF in optimizing the Fisher Information and hence the minimum detectable rotation MDR of our QONG as compared to the linear gyro.
+While any optimization algorithm can be employed gradient free global optimization methods are most suitable for relatively low dimensional problem like our two resonance gyro where about DoFs can be optimized.
+We will use Bayesian optimization simple but powerful machine learning based optimization algorithm which requires relatively few function evaluations as compared to other heuristic methods such as simulated annealing and evolutionary algorithms and has been observed to be particularly effective for optimizing DoFs .
+RESULTS As noted above the Fisher Information and the Minimum Detectable Rotation MDR of the gyroscope is determined by various parameters and can be optimized by judiciously adjusting their values.
+In our design the operational wavelengths of the input output light are fixed at nm and at nm.
+The material property of TFLN is taken from the literature the refractive index is .
+while the second order nonlinear susceptibility is pm .
+The intrinsic quality factors are fixed at for the nm and for the nm.
+The Rayleigh scattering rates for both cavity modes .
+Hz and .
+Hz are inferred by adjusting the literature reported values to the quality factors of our TFLN platform.
+We have also fixed the radius of the resonator at mm as well as the cross sectional dimensions of the resonator waveguide .
+thickness and the fabrication side wall angle of leading to cross sectional area of .
+The two TE modes have phase mismatch of .
+which can be compensated by poling with period of .
+Based on Eqs.
+the quasi phase matched and the numerically simulated modal overlapping factor .
+the nonlinear coupling strength is .
+Hz which is independent of the injection schemes.
+The rest of the parameters remain to be determined including the injection power at the fundamental and the second harmonics and the quality factors due to coupling to the waveguides for each cavity mode and .
+These four parameters will be determined by Bayesian optimization.
+We will investigate gyroscopic performance under different injection schemes including coherent state input at the second harmonic coherent state input at the sub harmonic and coherent state inputs at both second and sub harmonics and .
+Optical parametric oscillator gyro coherent injection at second harmonic First we study the performance of an optical parametric oscillator gyroscope under the coherent injection at the second harmonic frequency.
+As shown in Fig.
+The care fully phase matched fundamental and second harmonic modes facilitate parametric down conversion in which one photon with higher frequency shorter wavelength breaks down into two photons with half the frequency longer wavelength generating phase squeezed signals .
+First we investigate the mininum detectable rotation MDR as function of the input power and the coupling factor .
+Using Bayesian optimization we identify high sensitivity regime that is low MDR as shown in the density plot of MDR in terms of and eter space where ranges from to and ranges from mW to mW.
+At the second harmonic injection the selection of is determined by the critical power below which the steady state solutions of the system become unstable.
+This phenomenon has been discussed in details by Drummond .
+Here mW such that should be larger than this value.
+Within this region small MDR is observed indicated by rainbow colors showing that high sensitivity is achieved for sizable parameter range such that the enhanced sensitivity is not an isolated singularity.
+The lowest MDR min .
+appears in the narrow purple band.
+Outside this region MDR gradually increases as the color becomes more greenish and reddish indicating reduced sensitivity.
+In principle as the rotation rate increases the difference between the CW and CCW mode becomes more significant.
+To benchmark the gyroscope performance we compared the sensitivity of our optical parametric oscillator OPO gyro under the second harmonic injection solid blue line with the sensitivity of standard linear gyroscope solid red line in Fig.
+The optimal coupling factors for the OPO gyro are .
+and .
+both discovered by Bayesian optimization.
+Meanwhile the highest sensitivity of the linear gyroscope min .
+is found at .
+Note that in the limit of vanishing the lowest linear gyro MDR is achieved when see Eq.
+Since is fixed at the optimal for the linear gyro is expected to be close but not exactly equal to this value considering the influence of the small but non zero backscattering.
+As the input power is increased from mW to mW the MDR of the OPO gyro drops from down to near zero and rises back to with local minimum at mW corresponding to the optimal sensitivity point.
+We also found that the optimal sensitivity point is associated with dB phase squeezing at an experimentally feasible value on TFLN platform .
+Meanwhile the MDR of the linear gyroscope remains .
+which demonstrates that the OPO gyro is more sensitive than the linear gyro under the same injection power resonator size and intrinsic quality factors.
+In order to visualize this effect we investigated the mean current values as function of the rotation rate at different frequencies in Fig.
+The mean values of the output differential currents at the subharomonic and the second harmonic are expressed by the solid blue and red line respectively while that of the linear gyroscope at the same power consumption is expressed by the solid green line for reference.
+It is shown that as increases from increases from nA increases from nA while the output current of the linear gyroscope increases from nA.
+This result shows that the nonlinear eigenmode dispersion as discussed in Section II produces stronger output signals differential currents at both wavelengths compared to the linear gyroscope.
+min outccw outcw .
+cwout ccwout mW min FIG.
+The schematic of the second harmonic injection scheme.
+The input light is only injected at the second harmonic blue arrow.
+density plot of the sensitivity at second harmonic injection.
+The sensitivity MDR is expressed as function of the input power and the quality factor due to coupling loss of the second harmonic cavity mode .
+plot of the sensitivity of the second harmonic injection scheme blue and the standard linear gyroscope red at optimal in terms of the input power.
+linear plot of the mean differential current of the output light at fundamental frequency blue second harmonic green and the standard linear gyroscope red.
+Coherent injection at the fundamental frequency Aside from injecting light at the second harmonic we also investigated the scheme of the fundamental frequency subharmonic injection.
+As shown in Fig.
+the input light at the wavelength nm is injected from the waveguide ports in cw and in cw while stimulating intra cavity up conversion two photons of lower energy are combined to one photon of higher energy.
+We study the sensitivity MDR in terms of and as indicated by the density plot Fig.
+in which variations in MDR again show up in rainbow colors.
+we mapped over the parameter space where ranges from to and ranges from .
+to .
+Note that much lower power injection is required at this injection scheme compared to coherent injection at the second harmonic related to the fact that the steady state solutions of the cavity modes are stable only when is below the critical power when the second harmonic injection is absent .
+Here the critical power is .
+Only solutions of smaller than this value are stable resulting in orders of magnitude lower power consumption.
+MDR varies from across the entire parameter space.
+The lowest MDR is found in narrow band like region.
+The mean values of the output currents are also studied here.
+To better evaluate the gyroscope performance we compared it with the linear gyroscope at the same power consumption.
+Figure shows the sensitivity of the fundamental frequency injection solid blue line and the linear gyroscope solid red line in terms of the injection power at fixed optimal factors .
+which are determined by Bayesian optimization and optimal .
+in the linear gyro.
+As increases from .
+to MDR drops from down to near zero at .
+then rises back to .
+Meanwhile the sensitivity of the linear gyroscope monotonically but slowly decreases from to .
+The optimal sensitivity min .
+is found at .
+At the optimal point surprisingly high sensitivity improvement of is observed vs .
+Most importantly the fundamental frequency injection scheme merges high sensitivity and low power consumption together in compact form which shows great potential in practical applications.
+Similar to the analysis in Section III the mean differential currents and linear as function of the rotation rate are shown in Fig.
+in solid blue red and green lines.
+As increases from increases from pA increases from pA and the output differential current of the linear gyroscope increases from pA.
+The differential currents are in the pA range not the nA range again because of much weaker input power.
+It is shown that the sensitivity of is almost larger than that of and that of the output current in the linear gyroscope suggesting that even though very little second harmonic power is ultimately extracted the presence of non linearly interacting second harmonic mode critically enhances the sensitivity of the fundamental mode.
+min outccw outcw cwout ccwout min FIG.
+The schematic of the fundamental frequency subharmonic injection scheme.
+The input light is only injected at the fundamental frequency red arrow.
+density plot of the sensitivity at the fundamental frequency injection scheme.
+The sensitivity MDR is expressed as function of the input power and the quality factor due to coupling loss of the cavity mode .
+plot of the sensitivity of the fundamental frequency injection scheme blue and the standard linear gyroscope red at optimal in terms of the input power.
+The inset shows the magnified plot of the critical region.
+linear plot of the mean differential current of the output light at fundamental frequency blue second harmonic green and the standard linear gyroscope red.
+Dual frequency injection For the sake of completeness we also studied the dual injection scheme Fig.
+where coherent light is injected at both fundamental and second harmonics nm and nm.
+Here we optimize four independent parameters and .
+The density plot of the sensitivity MDR in terms of and is shown in Fig.
+Here and are fixed at the optimal values of .
+and .
+again discovered by Bayesian optimization.
+ranges from mW to mW and ranges from mW to mW.
+Similar to the scheme of fundamental frequency injection we found that low input power is also necessary for high sensitivity which is beneficial for integrated optical gyroscopes.
+As shown in the figure MDR ranges from across the entire parameter space.
+The region of the lowest MDR is expressed by narrow purple band in the figure while outside this region MDR gradually increases.
+We also compare the MDR of the dual injection scheme solid blue line with the linear gyro scope solid red line as shown in Fig.
+Note that in the figure the axis denotes the total input power which equals to for the dual frequency injection quency injection drops from .
+down to near zero as increases from mW to mW then rises back to as increases to mW while sensitivity of the linear gyroscope drops from to within the same range of injection power.
+At the optimal power mW high sensitivity of is observed leading to substantial sensitivity improvement of over the linear gyroscope vs .
+To better understand the influence of rotation the mean output currents are shown in Fig.
+As the rotation rate increases from and the mean differential current of the linear gyroscope monotonically increases from to pA and pA respectively.
+Note that here neither the sub nor the second harmonic mode shows stronger output current compared to the linear gyroscope.
+This is because the injection power of the linear gyroscope equals to the summation of both the sub and the second harmonic injection.
+Nonetheless significant sensitivity improvement is still observed in this case due to the combination of the nonlinear coupling and the generation of the phasesqueezed photons.
+min outccw outcw outccw cwout ccwout .
+The schematic of the dual sub second harmonic injection scheme.
+The input light is only injected at both the second blue arrow and the fundamental frequency red arrow.
+density plot of the sensitivity at the dual injection scheme.
+The sensitivity MDR is expressed as function of the input power and .
+plot of the sensitivity of the dual injection scheme blue and the standard linear gyroscope red at optimal in terms of the input power.
+The inset shows the magnified plot of the critical region.
+linear plot of the mean differential current of the output light at the fundamental frequency blue second harmonic green and the standard linear gyroscope red.
+Discussion Table summarizes the maximal sensitivity enhancement factors over the linear baseline that can obtained in multiple operational regimes over wide range of critical power requirements.
+Under the optimal secondharmonic injection at .
+mW dB quadrature squeezing is predicted where our nonlinear multiresonant cavity quantum photonics gyro or quantumoptic nonlinear gyro QONG in short can be nearly .
+more sensitive than an optimized linear gyro with the same radius intrinsic quality factor and power budget allowing for minimum detectable rotation MDR as small as .
+Alternatively even larger enhancement factors can be obtained at lower powers under the fundamental and the dual frequency injection schemes.
+The dual frequency injection scheme achieves near sensitivity improvement over the fundamental frequency injection scheme vs which could be the result of the extra squeezed photons generated by the process of parametric down conversion.
+either of our fundamental or second harmonic injection scheme we measured the output signals at both the fundamental and the second harmonic frequencies in order to fully utilize the input pump power which gets converted into both harmonics setting up fair comparison to linear gyro under the same pump power.
+For more conservative comparison one may argue for using dual inputs and outputs in the linear case.
+Aside from the fact that having to use two different frequency lasers can be disadvantageous simple calculation readily shows that measuring two non interacting resonances in linear gyro can offer only up to improvement under the same power budgetsin fact much less than due to the smaller highlighting that nonlinear effects are indeed indispensable for significant sensitivity enhancements.
+Most importantly the crucial insight we have drawn from our investigations is to realize that multiple resonances in nonlinear resonator can be engineered to reinforce each other through nonlinear wave mixing and can be used as powerful degrees of freedom to optimize sensitivities.
+This critical realization suggests an exciting future direction to generalize our QONG from just two resonances to many more nonlinearly interacting resonances see also Section IV which may lead to even better sensitivities and functionalities approaching the ultimate Heisenberg limit.
+SUMMARY AND OUTLOOK We have introduced new type of quantum light gyroscopes based on nonlinear multi resonant cavity quantum photonics quantum optic nonlinear gyro or QONG TABLE .
+Optimal sensitivities of various injection schemes in short.
+Specifically we analyzed and optimized the quantum enhanced gyroscopic sensitivity of doubly resonant cavity revealing that under quantum noise conditions enhancement is possible over the clas light that our current design which uses two resonances represents only an elementary step and relatively simple example of an QONG.
+In future works we will develop comprehensive QONG inertial sensing paradigm where synergistic amalgamation of both quadratic and cubic nonlinearities along with multiple intermixing resonances mutually reinforced Sagnac shifts co arising quantum correlations electro optics dynamical control and geometry induced anomalous dispersion effects can unleash extraordinary complexities and freedoms which can be fully exploited by state of the art optimization techniques in order to identify unprecedented regimes for gyroscopic operation and sensitivities.
+Here cwccw is the rotation dependent Sagnac shift in the CW or CCW mode at each resonance.
+The functions and are polynomials of the annihilation and creation operators representing all possible quantum coherent three wave mixing and four wave mixing interactions between the selected resonances these processes include sum and difference frequency generations of different orders and combinations as well as Kerr variety self phase and cross phase modulation and even cascaded processes .
+It is important to note that the strengths of different and terms are determined by nonlinear coupling factors which characterize the field concentration and nonlinear overlaps of the modes of the photonic resonator and can be computed from nanophotonic simulations.
+their relative contributions.
+From these multi variable vector valued measurements one can perform deep inferential analysis such as advanced Bayesian computing to deduce the underlying non inertial motion the sensitivity of the entire process can be characterized by an end to end computation of Fisher Information which will serve as an optimization figure of merit.
+We recognize tremendous opportunity in analyzing and optimizing such system with increasing levels of mathematical and computational vigor starting from steady state analysis small signal modeling classical stochastic simulations to the non perturbative quantum phase space apparatus involving positive Prepresentations Fokker Planck equations and stochastic calculus from few parameter deterministic global optimization multi parameter Bayesian optimization and evolutionary algorithms machinelearning assisted hybrid optimization and Monte Carlo gradient computations to billion voxel topology optimization and full end to end inverse design of the entire workflow from the underlying resonator geometry to multi variable inferential processes.
+Experimentally thin film lithium niobate TFLN continues to offer the most suitable platform which features stateof the art on chip frequency combs pulse shaping frequency shifting and ultra fast signal processing capabilities .
+ACKNOWLEDGMENTS We thank Charles Roques Carmes Steven .
+Johnson Kiyoul Yang and Michael Larsen for informative discussions.
+Financial support was provided by generous gifts from the Virginia Tech Foundation.
+VK thanks the late Stavros Katsanevas for pointing out the new runs of VIRGO based on quantum mechanical states in November of .
+Appendix Steady state solutions As discussed in Section II the nonlinear coupled equations are solved by linearization.
+The classical scalar valued amplitudes are obtained from the steady state analysis of Eqs.
+To evaluate the steady state solutions the noise terms containing the quantum operators are omitted.
+The equations are thus simplified as follows Next the steady state solutions are hence obtained by solving the equations .
+Aside from the cavity modes cw ccw the input fields are also expressed as the steady states cw ccw .
+These values are determined by the input power at both waveguide ports as discussed in Equation .
+Here we fix as real values which reduces the phase noise as reported by Dowling .
+At different injection schemes different arrangements of are employed.
+For example at when the input light is injected at the fundamental frequency and at the second harmonic injection.
+Though the steady state solutions of similar system has been studied by Drummond in which the analytical solutions are given at each injection scheme.
+In our system however the rotation induced frequency shift and the Rayleigh back scattering which introduces cross coupling between the CW and the CCW modes make it impossible to calculate the analytical solution hence we calculated the numerical solutions instead.
+Since these equations are nonlinear equations multiple solutions are expected at each set of parameters.
+In order to discover the steady state solutions linear stability analysis is performed .
+By checking the eigen values of the Jacobian matrix associated with each set of solution we can determine the stability of these solutions.
+The Jacobian matrix of Eqs is obtained by taking the gradient over vector of the unknown variables cw ccw cw ccw Note that in Equation the function system and the variables cw ccw are both vectors hence the gradient operator generates matrix instead of vector.
+cw ccw cw in cw ccw cw ccw in ccw cw ccw cw in cw ccw cw ccw in ccw When the real part of the eigen values of the matrix is negative the solution is stable and can be used for further calculation.
+Appendix The algebra of the quantum operators The system is assumed to be quantum limited meaning that the shot noise is considered as the main source of noise.
+To this end it is necessary to investigate the statistical properties of the output light.
+As discussed in Section II the output light are expressed by the operators out cw ccw .
+As shown in Fig.
+the output light is measured by homodyne detection that out cw and out ccw are coupled with each other before being detected by two independent photodetectors operators out cw ccw cw ccw out iY cw ccw out cw ccw cw ccw out iY cw ccw out cw out ccw out cw ccw out cw ccw out cw ccw out cw ccw cw ccw cw ccw out cw ccw cw ccw cw ccw Hence Eqs.
+are converted to out ccw out cwout ccw out cwout cw out ccw cw out ccw out ccw out cwout ccw out cwout cw out ccw cw out ccw Next we need to determine the statistical properties of and .
+Nevertheless the output light is in complex quantum states squeezed vacuum squeezed coherent which are difficult to calculate.
+On the other hand these quadrature operators are nothing but linear combinations of the input light which is in relatively simple quantum states vacuum coherent.
+To this end we calculate the mean values and the variances from the input states.
+Rewrite Eqs.
+and in the form below Here and are the propagation phase shifts of the output light at the sub and the second harmonics which can be arbitrarily selected.
+Here we set them to zero.
+The resultant differential current is given by Here is the responsivity of the photodetectors set as .
+in our analysis.
+Setting and Eqs.
+can be further simplified as iA out cw ccw out ccw cw out iA out cw ccw out ccw cw out Following Maleki approach the output operators are out linearized as out cw ccw out cw ccw cw ccw .
+Here we analyze the perturbation terms such that Eqs.
+are simplified as out iA out ccw cwout out cw ccwout out ccw cw out cw ccw out iA out ccw cwout out cw ccwout out ccw cw out cw ccw Then quadrature basis expansion is performed to separate the real and the imaginary parts and of the cw ccw cw ccw in cw ccw cw ccw in cw ccw cw ccw in cw ccw cw ccw in cw ccw cw ccw in cw ccw cw ccw in cw ccw cw ccw in cw ccw cw ccw in Eqs.
+in cw ccw in cw ccw in cw ccw and in cw ccw are the quadrature operators real and imaginary parts of the injection light in cw ccw and the intrinsic loss channels in cw ccw for sub second harmonic light where in cw ccw in cw ccw are in coherent states and in cw ccw and in cw ccw are in vacuum states.
+cw ccw cw ccw cw ccw and cw ccw are the corresponding coefficients of these op erators at either sub or second harmonic.
+Assume and are the initial phases and the numbers of the injected photons of the input light cw ccw and cw ccw where in and in .
+With all these ingredi ents now we can calculate mean values and the variances of both differential currents.
+For coherent state the mean values of both quadrature operators and their squares are given by correlation between and following the rule of operator calculation defined above cos sin cw ccw cw ccw cos sin and the variances are defined as the mean values of the square minus the square of the mean values of the quadrature operators Note that when two quadrature operators do not share the same eigen vectors the definitions are different.
+For example the inner product of real quadrature operator at the second harmonic and an imaginary quadrature operator at the fundamental frequency injection is given by cos sin Now we can obtain the mean values and the variances of and cw ccw cw ccw cos cw ccw sin cw ccw cw ccw cw ccw cw ccw cw ccw cw ccw With everything discussed in this section particularly Eqs.
+now we can calculate Eqs.
+to determine the Fisher information and the corresponding sensitivity of the system.
+Appendix Further analysis on sensitivity enhancement cw ccw sin cw ccw cw ccw cw ccw cw ccw cw ccw cw ccw cw ccw cw ccw As discussed in Section II in order to determine the covariance matrix it is also necessary to calculate the mW .
+Office Defense navigation capabilities Dod is developing positioning navigation and timing technologies to complement gps .
+Sagnac ether lumineux demontre par effet du vent relatif ether dans un interferometre en rotation uniforme Proceedings of the USSR Academy of Sciences .
+Post Sagnac effect Reviews of Modern Physics .
+Arditty and .
+Lefevre Sagnac effect in fiber gyroscopes Opt.
+Chow .
+Gea Banacloche .
+Scully The ring laser gyro Rev.
+Cresser .
+Meystre .
+Scully Quantum noise in ring laser gyros.
+theoretical formulation of problem Phys.
+Maleki Fundamental limitations of sensitivity of whispering gallery mode gyroscopes Physics Letters Braginsky.
+Li Dual polarization interferometric fiber optic gyroscope with an ultra simple configuration Opt.
+Jin Low noise lowdelay digital signal processor for resonant micro optic gyro IEEE Photonics Technology Letters .
+Ho and .
+Salit Fiber optic gyro development at Honeywell in Fiber Optic Sensors and Applications XIII Vol.
+edited by .
+Du International Society for Optics and Photonics SPIE .
+Korth .
+Gustafson and .
+Adhikari Passive free space heterodyne laser gyroscope Classical and Quantum Grav ity .
+Dowling Correlated input port matter wave interferometer Quantum noise limits to the atom laser gyroscope Phys.
+Li and .
+Jin Single polarization fiber pigtailed high finesse silica waveguide ring resonator for resonant micro optic gyroscope Opt.
+White and .
+Hajimiri Nanophotonic optical gyroscope with reciprocal sensitivity enhancement Nature Photonics .
+Vahala Earth rotation measured by chip scale ring laser gyroscope Nature Photonics .
+Sarma and .
+Cao Rotation induced evolution of far field emission patterns of deformed microdisk cavities Optica .
+Scheuer Direct rotation induced intensity modulation in circular bragg micro lasers Opt.
+Conteduca .
+Smit and .
+Armenise high inp resonant angular velocity sensor for monolithically integrated optical gyroscope IEEE Photonics Journal .
+Digonnet Chip scale gyroscope using silicon nitride waveguide resonator with factor of million in Optical and Quantum Sens ing and Precision Metrology II Vol.
+edited by .
+Shahriar International Society for Optics and Photonics SPIE .
+Chow .
+Christodoulides and .
+Khajavikhan Ultrasensitive micro scale parity time symmetric ring laser gyroscope Opt.
+Thevamaran and .
+Kottos Exceptional point based accelerometers with enhanced signal to noise ratio Nature .
+Yariv Sagnac effect in coupledresonator slow light waveguide structures Phys.
+Guo and .
+Huang Circlecoupled resonator waveguide with enhanced Sagnac phase sensitivity for rotation sensing Applied Physics Letters .
+Smith .
+Arissian and .
+Diels Dispersion enhanced laser gyroscope Phys.
+Messall and .
+Salit Ultrahigh enhancement in absolute and relative rotation sensing using fast and slow light Phys.
+Chamoun Recent developments in laser driven and hollow core fiber optic gyro scopes in Fiber Optic Sensors and Applications XIII Vol.
+edited by .
+Du International Society for Optics and Photonics SPIE .
+Bulatowicz Nuclear magnetic resonance gyroscope For darpa micro technology for positioning navigation and timing program in Inter national Symposium on Inertial Sensors and Systems ISISS pp.
+oth and .
+Apellaniz Quantum metrology from quantum information science perspective Journal of Physics Mathematical and Theoretical .
+Joannopoulos and .
+Soljaci Biasing the quantum vacuum to control macroscopic probability distributions Science .
+Caves Quantum mechanical noise in an interferometer Phys.
+Grace .
+Guha Quantum enhanced fiber optic gyroscopes using quadrature squeezing and continuous variable entanglement Phys.
+Appl.
+Ursin Entanglement enhanced optical gyroscope New Journal of Physics .
+Virgo Collaboration Increasing the astrophysical reach of the advanced virgo detector via the application of squeezed vacuum states of light Phys.
+Quantum enhanced advanced ligo detectors in the era of gravitational wave astronomy Phys.
+Leal .
+Bowers Hertz linewidth semiconductor lasers using cmos ready ultra high microresonators Nature Photonics .
+Li and .
+Peruzzo Ultra low loss photonic circuits in lithium niobate on insulator Opt.
+Nelson .
+Rakich and .
+Blumenthal Ultralow db loss wafer scale integrated photonics realizing million and threshold brillouin lasing Opt.
+Michon .
+Richardson .
+Gu and .
+Hu High performance flexible waveguide integrated photodetectors Optica .
+Stone and .
+Jiang Quantum noise theory of exceptional point amplifying sensors Phys.
+Fan Clarification of the exceptional point contribution to photonic sensing Phys.
+Appl.
+Adams and .
+de Freitas Taking the human out of the loop review of bayesian optimization Proceedings of the IEEE .
+Stone and .
+Jiang Quantum noise theory of exceptional point amplifying sensors Physical review letters .
+Vahala Spiral resonators for on chip laser frequency stabilization Nature Communications .
+DellOlio and .
+Armenise High spiral resonator for optical gyroscope applications Numerical and experimental investigation IEEE Photonics Journal .
+Chermoshentsev .
+Liu and .
+Bilenko Recent advances in laser self injection locking to high microresonators Frontiers of Physics .
+Vahala Petermann factor sensitivity limit near an exceptional point in brillouin ring laser gyroscope Nature Communications .
+Lipson and .
+Furusawa Continuous variable entanglement on chip Nature Photonics .
+Couteau Spontaneous parametric down conversion Contemporary Physics .
+Kleinman Theory of second harmonic generation of light Phys.
+Breunig Three wave mixing in whispering gallery resonators Laser and Photonics Reviews .
+Ge and .
+Cao Optical resonances in rotating dielectric microcavities of deformed shape .
+Xu and .
+Tang Periodically poled thin film lithium niobate microring resonators with second harmonic generation efficiency of Optica .
+Zou and .
+Tang Secondharmonic generation in aluminum nitride microrings with conversion efficiency Optica .
+Drummond .
+Walls Nonequilibrium transitions in sub second harmonic generation Optica Acta International Journal of Optics .
+Nation and .
+Nori Qutip An open source python framework for the dynamics of open quantum systems Computer Physics Communications .
+Lee and .
+Ridley Small signal modeling of average current mode control IEEE Transactions on Power Electronics .
+Yamamoto Quantum noise properties of an injection locked laser oscillator with pump noise suppression and squeezed injection Phys.
+Yamamoto and .
+Itaya Observation of amplitude squeezing in constant currentdriven semiconductor laser Phys.
+Chembo Quantum dynamics of kerr optical frequency combs below and above threshold Spontaneous four wave mixing entanglement and squeezed states of light Physical Review .
+Rivera and .
+Soljacic Strong intensity noise condensation using nonlinear dispersive loss in semiconductor lasers arXiv preprint arXiv .
+Costa The hartmangrobman theorem in Select Ideas in Partial Differential Equations Springer International Publishing Cham pp.
+Drummond and .
+Gardiner Generalised prepresentations in quantum optics Journal of Physics Mathematical and General .
+Caves Statistical distance and the geometry of quantum states Phys.
+Kapral Quantum dynamics in open quantumclassical systems Journal of Physics Condensed Matter .
+Drummond .
+Walls Nonequilibrium transitions in sub second harmonic generation Optica Acta International Journal of Optics .
+Tittel and .
+Spagnolo Allan deviation plot as tool for quartz enhanced photoacoustic sensors noise analysis IEEE Transactions on Ultrasonics Fer roelectrics and Frequency Control .
+Shapiro The quantum theory of optical communications IEEE Journal of Selected Topics in Quantum Electronics .
+Carmichael Dissipation in quantum mechanics The master equation approach in Statistical Methods in Quantum Optics Master Equations and Fokker Planck Equations Springer Berlin Heidelberg Berlin Heidelberg pp.
+Ghosh .
+Sinclair .
+Loncar Integrated photonics on thin film lithium niobate Adv.
+Photon.
+Fan In situ control of effective kerr nonlinearity with pockels integrated photonics Nature Physics .
+Moroney .
+DelHaye Nonlinear enhanced microresonator gyroscope Optica .
+Peters and .
+Rodriguez Exceptional precision of nonlinear optical sensor at square root singularity Physical Review Letters .
+Roskovcov Refraction index measurements on aln single crystals physica status solidi .
+Van Uitert and .
+Wemple Nonlinear Optical Properties of Hexagonal Silicon Carbide Applied Physics Letters .
+Kelso .
+Bhat Optical properties of alxgax as Journal of Applied Physics .
+Roy and .
+Marandi Few cycle vacuum squeezing in nanophotonics Science .
+McCutcheon .
+Lukin and .
+Loncar Broadband frequency conversion and shaping of single photons emitted from nonlinear cavity Opt.
+Hou and .
+Fan Ultrabroadband quadrature squeezing with thin film lithium niobate nanophotonics Opt.
+using and .
+Mookherjea High quality entangled photon pair generation in periodically poled thin film lithium niobate waveguides Phys.
+Shams Ansari and .
+Loncar Monolithic ultra high lithium niobate microring resonator Optica .
+Johnson High efficiency second harmonic generation in doublyresonant microring resonators Opt.
+Loncar Thin film lithiumniobate electro optic platform for spectrally tailored dual comb spectroscopy Communications Physics .
+Fejer Periodic poling of magnesium oxide doped lithium niobate Journal of Applied Physics .
+Okhotnikov Towards high power flip chip long wavelength semiconductor disk lasers in Vertical External Cav ity Surface Emitting Lasers VECSELs Vol.
+edited by .
+Guina International Society for Optics and Photonics SPIE .
+Beling High performance modified uni traveling carrier photodiode integrated on thin film lithium niobate platform Photon.
+unter Electrooptically tunable microring resonators in lithium niobate Nature Photonics .
+Chen Thin film lithium niobate modulator with combined passive bias and thermo optic bias Opt.
+Li and .
+Gong Ghz lowloss acoustic rf couplers in lithium niobate thin film IEEE Transactions on Ultrasonics Ferroelectrics and Frequency Control .
+He .
+Sinclair .
+Loncar Reduced material loss in thin film lithium niobate waveguides APL Photonics .
+Bertsimas and .
+Tsitsiklis Simulated Annealing Statistical Science .
+Hinterding and .
+Michalewicz Parameter control in evolutionary algorithms IEEE Transactions on Evolutionary Computation .
+Boreas gnss ins advanced navigation sydney austratia Product information uRL inertial navigation systems fog gnss ins .
+com us en products and services product hardware and systems sensors .
+Abdulazeez Comparison of optimization techniques based on gradient descent algorithm review PalArch Journal of Archaeology of Egypt Egyptology .
+Floudas Deterministic global optimization the ory methods and applications Vol.
+Springer Science and Business Media .
+Siskind Automatic differentiation in machine learning survey Journal of Marchine Learning Research .
+Mohamed .
+Figurnov and .
+Mnih Monte carlo gradient estimation in machine learning Journal of Machine Learning Research .
+Murnane and .
+Kapteyn Generation of broadband vuv light using third order cascaded processes Phys.
+Rodriguez Inverse design in nanophotonics Nature Photonics .
+Csillery .
+Francois Approximate bayesian computation abc in practice Trends in ecology and evolution .
+Horst and .
+ack and .
+Schwefel An overview of evolutionary algorithms for parameter optimization Evolution ary Computation .
+Hong Machinelearning assisted optimization and its application to antenna designs Opportunities and challenges China Communications .
+Sigmund Giga voxel computational morphogenesis for structural design Nature .
+Johnson End to end metasurface inverse design for single shot multi channel imaging Opt.
+Hu and .
+Loncar Monolithic lithium niobate photonic circuits for kerr frequency comb generation and modulation Na ture Communications .
+Barton III .
+Loncar Integrated femtosecond pulse generator on thin film lithium niobate Nature .
+Tang Twocolour dissipative solitons and breathers in microresonator second harmonic generation Nature Communi cations .
+Glorieux Laser Dynamics Cambridge University Press .
+Erneux Analytical stability boundaries for semiconductor laser subject to optical injection Optics Communications .
+Sayama Introduction to the modeling and analysis of complex systems .
+Scully and .
+Zubairy Quantum Optics Cambridge University Press .
+Smith .
+Arissian and .
+Diels Dispersion enhanced laser gyroscope Phys.
+Lam and .
+McClelland Balanced homodyne detection of optical quantum states at audio band frequencies and below Classical and Quantum Gravity .

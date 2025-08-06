@@ -1,0 +1,453 @@
+Millimeter wave interconnects for microwave frequency quantum machines Marek Pechal and Amir .
+Safavi Naeini Ginzton Laboratory Stanford University Stanford California USA Dated June Superconducting microwave circuits form versatile platform for storing and manipulating quantum information.
+major challenge to further scalability is to find approaches for connecting these systems over long distances and at high rates.
+One approach is to convert the quantum state of microwave circuit to optical photons that can be transmitted over kilometers at room temperature with little loss.
+Many proposals for electro optic conversion between microwave and optics use optical driving of weak three wave mixing nonlinearity to convert the frequency of an excitation.
+Residual absorption of this optical pump leads to heating which is problematic at cryogenic temperatures.
+Here we propose an alternative approach where nonlinear superconducting circuit is driven to interconvert between microwave frequency hertz and millimeter wave frequency photons hertz.
+To understand the potential for quantum state conversion between microwave and millimeter wave photons we consider the driven four wave mixing quantum dynamics of nonlinear circuits.
+In contrast to the linear dynamics of the driven three wave mixing converters the proposed four wave mixing converter has nonlinear decoherence channels that lead to more complex parameter space of couplings and pump powers that we map out.
+We consider physical realizations of such converter circuits by deriving theoretically the upper bound on the maximum obtainable nonlinear coupling between any two modes in lossless circuit and synthesizing an optimal circuit based on realistic materials that saturates this bound.
+Our proposed circuit dissipates less than times the energy of current electro optic converters per qubit.
+Finally we outline the quantum link budget for optical microwave and millimeter wave connections showing that our approach is viable for realizing interconnected quantum processors for intracity or quantum datacenter environments.
+INTRODUCTION As engineered quantum systems of ever greater complexity are realized in labs across the world it is important to address the practical challenges facing largescale machines.
+One vision of scaling involves the construction of quantum internet enabled by nodes connected via links that distribute entanglement at high rate.
+High bandwidth quantum interconnects able to faithfully transmit quantum information may facilitate implementation of large scale quantum systems composed in modular way of specialized subsystems .
+In the superconducting circuits architecture one of the most promising platforms for engineered quantum systems short distance connections use on chip coplanar stripline or machined hollow waveguides.
+But options for connecting qubits across longer distances are limited.
+Losses in long superconducting waveguides and the difficulty of cooling them to millikelvin temperatures pose challenge in distributing entanglement across network.
+Estimates of losses in hollow metallic waveguides at dilution cryostat temperatures indicate that direct links longer than tens of meters are impractical.
+Moreover the low electromagnetic carrier frequency used to transmit the quantum information means that these wavelengthscale waveguides are physically large and are affected by noise due to the significant thermal photon occupation at higher temperatures.
+mpechalstanford.
+edu commonly suggested approach to circumvent the three serious limitations of microwave frequency interconnects high loss large size and excess thermal noise is to convert the quantum information processed in the microwave frequency quantum machine into optical photons for transmission.
+Optical fibers provide medium that has losses below .
+dB km over several terahertz of bandwidth with essentially no background thermal photon occupation.
+There is now wide ranging effort to realize quantum microwave to optical converters.
+Often such converters use strong optical pumping of weak electromagnetic nonlinearity to shift signals across the five orders of magnitude disparity in energy.
+The high optical pump power introduces significant heat dissipation per converted qubit which ultimately limits transmission rates.
+conversion of the microwave signals to millimeter wave mm wave frequencies in the range of hundreds of gigahertz.
+As we will show an advantage in comparison with microwave connections is that links useful for quantum information transfer can be realized at much more modest cryogenic temperatures and with smaller footprint.
+Compared to optical links it avoids the need for strong optical pumping of the electro optic converters and associated issues with heating and optical absorption in superconductors that may limit scaling.
+We start in section II by describing the merits and limitations of current approaches.
+We are particularly interested in conversion rate limitation due to the energy consumption of existing methods based on three wave mixing.
+We present theoretical description of mm wave systems that use four wave mixing to convert information between mm wave and microwave frequencies in section III.
+To understand how such converter circuit can make orders of magnitude higher transmission rates possible we place bounds on the energy consumption.
+We do this by deriving general theorem in section IV that sets an upper bound on the effective interaction rate achievable between any two modes in an arbitrary lossless quantum circuit incorporating nonlinear elements.
+In section we use this sum rule to arrive at estimates of circuit parameters and propose circuits that saturate this bound and enable significant interaction rates with current state of the art materials.
+We calculate the energy dissipated per converted qubit in section VI.
+Note that unlike the three wave mixing processes which become linear at large pump powers nonlinear effects become more important with increasing pump power in conversion schemes based on four wave mixing.
+This means that there is trade off between high conversion rates and linearity.
+To understand the resulting upper limits of achievable conversion rates we need to carefully consider the nonlinear effective Hamiltonian and account for shot noise decoherence channels which result from treating the pump as quantized mode rather than classical drive.
+The more complex nonlinear dynamics leads to rich parameter space that we explore in section VI.
+We note that these nonlinear effects were not considered in the analysis of four wave mixing conversion experiments demonstrated to date as they operated in regime where fully classical treatment of the pump was satisfactory.
+Finally in sections VII and VIII we compare the mm wave approach to the pure microwave and optical methods by taking into account the expected end to end losses and the physical space required by the link.
+OPTICAL TO MICROWAVE CONVERSION ENERGY AND MOTIVATION FOR MM WAVES Parametric processes can be used for quantum conversion of excitations with vastly different energies .
+For conversion between optical and microwave frequency excitations the three wave mixing process provided by optomechanics electro optics and magneto optics can be used.
+We describe these processes using an interaction Hamiltonian where and are the annihilation operators for the optical mode and the microwave frequency resonance.
+The basic requirement in all cases is that the parametrically enhanced interaction rate where is the mean optical pump photon occupation equals the geometric mean of the losses into the microwave and optical channels.
+This condition is captured by the requirement of unity cooperativity opt see appendix .
+Here is the loaded microwave bandwidth which is the bandwidth of conversion.
+pump photon occupation of leads to heating rate of heating opt where opt is the part of the op tical linewidth due to absorption and scattering into the cryogenic environment.
+From here we can calculate an energy per bit or temporal mode that is converted qbit opt where the efficiency is defined by the relation opt .
+qbit is an important figure of merit as it sets bound on the achievable conversion rate due to the maximum allowed heat load max in the cryostat.
+This upper bound is given by max qbit so we should aim to minimize qbit .
+Note that since we can in principle have large number of converters operating in parallel it is the energy per bit which determines the throughput rather than just the bandwidth of the converter.
+As the time required to convert one qubit is given by the inverse of the converter bandwidth we can estimate qbit in terms of the power heating dissipated by the device operating in continuous mode as qbit heating .
+To outline the technical challenges in optimizing qbit we note an interesting relation between the quantum converters and classical electro optic modulators.
+In classical electro optic modulators where an electrical signal is used to modulate an optical field the important figure of merit is the electrical energy required to switch the optical beam.
+This is approximately equal to the charging energy of the capacitor surrounding an electro optic medium cbit .
+The voltage needed to switch the state is determined by the geometry and the material nonlinear properties.
+We can estimate for the optically resonant systems typically considered for quantum conversion by noting that shift in frequency on the order of the optical linewidth opt is needed to switch the beam from an on to an off state and so we set opt where is the shift in the optical cavity frequency per volt.
+This parameter is related simply to the modal coupling rate as zp where zp is the zero point voltage fluctuation amplitude leading to relation qbit cbit .
+surprising aspect of this relation is that qbit and cbit correspond to different types of loss.
+qbit accounts for the heating when optical energy is dissipated in the modulator while cbit is the microwave energy required to switch classical modulator.
+The energy consumption of classical electro optic modulators cbit has been subject to intense optimization by industry and academia in the last decade for interconnect and data center applications.
+Current world records are on the order of femtojoules .
+quantum converter leveraging the best available classical technology would therefore be limited to qbit nanojoules due to the quantum conversion prefactor opt in equation .
+Similar and slightly lower numbers are obtained for recent experimental efforts utilizing mechanical resonators as intermediaries.
+From here we conclude that reducing qbit can be accomplished either by improving the magnitude of the nonlinearity opt or by reducing the carrier frequency opt .
+As we will see below moving the carrier from optical hertz to mm wave frequencies hertz achieves both.
+MICROWAVE TO MM WAVE CONVERSION THEORY The envisaged method for efficiently converting the quantum state of photons between gigahertz and hundreds of gigahertz with small added noise is an extension of the impedance matched three wave mixing scheme proposed in .
+Variants of this technique have been used for interconverting microwave frequency photons optical frequency photons and there are on going experiments to demonstrate conversion between optical and microwave frequencies .
+In superconducting circuits the more natural nonlinearity is nonlinear kinetic inductance which leads to four wave mixing.
+Conversion between modes by four wave mixing was initially considered by Louisell et al.
+and quantum converters at microwave and optical frequencies have been experimentally demonstrated.
+The key idea is that pumping at an intermediate frequency couples microwave and mm wave resonant modes and induces an effective beam splitter interaction .
+The two modes are coupled to open transmission lines with rates and mm .
+fraction of the power sent through the microwave line is up converted by the pumped system and emitted into the mm wave line.
+An input output theory analysis see Appendix shows that the theoretical efficiency of this conversion process reaches unity when the cooperativity parameter mm is equal to one.
+The beam splitter coupling strength required for perfect conversion is therefore given by mm .
+kinetic inductor typically thin wire made of suitable material such niobium nitride NbN or niobium titanium nitride NbTiN is weakly nonlinear element approximately described by the Hamiltonian KI where is the difference of the flux variable across the inductor is the cross over current and the wire low current inductance.
+The term quadratic in corresponds to linear inductor and we can include it into the free Hamiltonian of the circuit together with terms due to the other linear circuit elements.
+Diagonalization of then yields the normal modes of the circuit two of which will be the microwave mode and the mm wave mode .
+The quartic term can then be treated as mm FIG.
+Spectrum of the system showing the three relevant modes and diagram representing their mutual interaction via the nonlinearity of the kinetic inductor and coupling to their respective continuum input output fields.
+The effective coupled system of modes and when is coherently displaced by strong pump signal.
+Model of heat dissipation due to the pump tone at the base stage of the cryostat.
+The terms shown in red are from top left to bottom right the internal dissipation in the pump mode and the pump line losses of the incoming and reflected field.
+perturbation inducing four wave mixing.
+In particular it enables two photons of strong pump at frequency mm to combine with microwave photon at and produce mm wave photon at mm .
+We assume that to couple the pump signal into the system it is designed to have third normal mode at the pump frequency as shown schematically in Figs.
+We will write the operator as combination of the ladder operators of the three relevant modes .
+We perform the rotating wave approximation RWA retaining only energy conserving terms in .
+After putting the result in normal order we get terms which are second and fourth order in the ladder operators.
+The resulting form of the Hamiltonian is shown in full detail in appendix .
+The quadratic terms describe dressing of the normal mode frequencies by the nonlinearity and we will absorb them into .
+We are then left with Hamiltonian containing terms such as describing anharmonicities of the modes cross Kerr coupling terms of the form and an energy exchange term cc .
+If the mode is driven resonantly by coherent pump tone this results in constant displacement of to in the reference frame co rotating with the pump.
+Here is the mean number of photons induced in the mode by the pump.
+As in other four wave mixing conversion schemes we assume that and to first approximation we only keep the largest coupling terms proportional to in the Hamiltonian.
+In our initial analysis of the system we neglect the lower order terms.
+Later in section VI and appendix we analyze the effects of the higher order terms in which cause nonlinear behavior of the pump mode and the cross terms such as which induce shot noise dephasing of the converted photons.
+This allows us to identify operating regimes in which the linear approximation is justified.
+Assuming for now that nonlinearities in the Hamiltonian can indeed be neglected displacement of the cou pling term cc .
+yields the desired beam splitter interaction of the form where the coupling strength is .
+The system can then be effectively described by two directly coupled modes as shown in Fig.
+If the system parameters are chosen such that the dressed modes and are resonant in the reference frame co rotating with the pump tone and the matching condition mm is satisfied the incoming fields in and in resonant with the modes are perfectly converted into out and out respectively.
+To further evaluate the coupling we need to know the product of vacuum fluctuation amplitudes of for the three modes.
+Instead of calculating it for any specific circuit configuration we will derive very general result about vacuum fluctuation amplitudes in an arbitrary linear circuit and use it to find the maximum achievable value of .
+We believe this result may be very useful in the process of designing quantum circuits and we therefore show its derivation in some detail in the following section.
+SUM RULE FOR VACUUM FLUCTUATION AMPLITUDES The process of electrical circuit quantization is usually presented in the context of Lagrangian and Hamiltonian dynamics .
+Although the procedure to arrive at the quantized model is straightforward it is not immediately obvious if there is connection between its parameters such as the vacuum fluctuation amplitudes and classical parameters of the circuits such as the impedance matrix.
+The answer to this question turns out to be positive and provides convenient shortcut from the circuit diagram to the quantum Hamiltonian.
+It can be derived either from considering specific canonical form of the circuit as for example in or more generally as follows An arbitrary lossless linear circuit can be represented as network of capacitors and inductors described by capacitance matrix and an inductance matrix .
+The impedance matrix is then given by .
+This matrix is singular for equal to any of the resonance frequencies .
+of the circuit.
+simple algebraic manipulation shows that can be written as where is an orthogonal transformation which brings the symmetric matrix into its diagonal form diag .
+From here it follows that the residues of the impedance matrix poles are given by res ij ik jk .
+we can easily verify that and the operators satisfy the canonical commutation relations ij assuming that ij .
+By inverting this relation we obtain where the vacuum fluctuation amplitudes associated with node and normal mode are given by ik .
+Combining this result with the ex pression for the impedance matrix residues we get res ij .
+This equation provides simple way to directly access the vacuum fluctuation amplitudes of the node fluxes from the impedance of the circuit.
+The residues of the impedance matrix in general depend on the capacitive The matrix is closely related to the canonical transformation which diagonalizes the circuit Hamiltonian written in terms of the vec tors and of node charges and fluxes.
+Indeed if we define ik as well as inductive elements of the circuit.
+In typical superconducting circuits the nonlinear elements are the inductors and it is therefore natural to ask if there is any fundamental relation linking the inductance matrix to the vacuum fluctuation amplitudes independently of the capacitance matrix.
+To derive such relation we divide Eq.
+by and sum over all modes .
+The resulting sum on the left hand side can be evaluated using Cauchy integral theorem.
+The form of implies that the complex integral of along circle of radius asymptotically approaches zero.
+This means that the sum of residues of vanishes.
+These residues are res due to the poles of at plus the additional residue at introduced by the term.
+This last residue is equal to .
+The nonlinear terms in the Hamiltonian are directly related to the vacuum fluctuation amplitudes ij of flux differences across the nonlinear components.
+For these the last equation implies ij eff FIG.
+Schematic representation of an arbitrary linear circuit and the vacuum fluctuation amplitude ij in normal mode of the flux difference across an inductance highlighted in purple connecting its two nodes and .
+According to the sum rule expressed by Eq.
+this vacuum fluctuation amplitude is related to the effective inductance eff ij we would measure by an ideal impedance meter in circuit from which the capacitive elements have been removed .
+This inductance is in turn bounded from above by .
+An example of circuit in Cauer topology in which the product of vacuum fluctuation amplitudes across the inductance is maximized for given mode frequencies GHz and for nH.
+ij is identical for all that is if ij where eff ij ii jj ij ji is the equivalent inductance we would measure between nodes and .
+This equation relates elements of the inductance matrix to the vacuum fluctuation amplitudes of flux difference between an arbitrary pair of nodes.
+In particular if two nodes are directly connected by an inductance then eff ij with equality if and only if there is no path of inductors linking the two nodes except for this direct connection and Eq.
+therefore gives us an upper bound on weighted sum of the squared vacuum fluctuation amplitudes over all modes.
+Since we are typically interested in their products rather than sums we can use the inequality between the geometric and arithmetic mean to write ij .
+we can rewrite this condition in terms of the impedance ij eff measured between nodes and res ij eff .
+This inequality is the main result of this section.
+It puts an upper bound on products of vacuum fluctuation amplitudes across an inductor only in terms of its inductance and the frequencies of the modes.
+It therefore allows us to estimate coupling rates achievable with given nonlinear element between modes at specific frequencies with no reference to the details of the underlying circuit.
+The bound is sharp it is saturated when eff ij and Circuits which saturate inequality can be implemented with passive circuits.
+This follows from the classical realizability condition in network synthesis theory which states that function can be realized as an impedance of passive circuit if and only if is positive real function of .
+The condition given by Eq.
+prescribes the values of the impedance residues at its positive real poles .
+function satisfying it can be written as ij eff .
+Since the residues are purely imaginary with negative imaginary part ij eff is positive real function.
+The requirement that eff ij in other words that there is no path of inductors shunting can be satisfied by choosing suitable topology for the circuit for example Foster second form or Cauer topology as shown in Fig.
+MAXIMUM COUPLING BETWEEN THE MODES We can use the results of section IV to evaluate the maximum achievable beam splitter coupling in our converter system.
+The quantity of interest is where and are the vacuum fluctuation amplitudes of the microwave mm wave and pump mode which become ij and ij in Eq.
+In this particular case we have and which gives us .
+ENERGY DISSIPATED PER CONVERTED QUBIT AND DEPHASING EFFECTS Heating generation in the converter is caused predominantly by the strong pump signal whose power in turn depends linearly on the number of pump photons mm required to reach unit cooperativity.
+To estimate the dissipated power we use simplified model of the pump line shown in Fig.
+We assume the section of the line in thermal contact with the base stage of the cryostat is characterized by transmittivity .
+This will most likely be limited by losses in the line and the elements connecting it to the superconducting circuit.
+Note that unlike for standard microwave drive lines strong attenuation at base temperature to thermalize the field is not necessary here.
+The pump tone frequency is in the GHz range and the noise in the field is therefore close to quantum limited even if it is thermalized only at kelvin where far greater cooling power is available.
+If the incoming and reflected pump photon flux at the sample are in and out and the intrinsic loss rate of the mode is int the total power dissipated at the base stage can be expressed as sum of the three terms highlighted in red in Fig.
+The photon fluxes are related to by ext in and out in int .
+Here ext is the external coupling rate of the mode which we can control by design ext int its total linewidth and the detuning of the pump from the mode resonance frequency.
+The dissipated power therefore depends on the loss rates as The maximum value of given by the right hand side is reached if and are the only modes coupling to there is no inductive path shunting the kinetic inductor and if .
+We then find that the maximum achievable exchange coupling strength given by Eq.
+is mm .
+LI The other important parameters of this system are the Kerr couplings of mode the coefficients of terms such as .
+as defined in appendix .
+In the configuration which optimizes the vacuum amplitude product these are related to by mm ac mm bc mm To estimate their numerical values we consider nm thick nm wide and long kinetic inductor with nH .
+Assuming the same crossover current density as determined in for nm thick and .
+wide wire our inductor should have .
+Here and in the rest of the text we will assume microwave frequency of GHz and mm wave frequency mm GHz.
+The corresponding circuit which is characterized by the given resonance frequencies and the associated impedance residues expressed by Eq.
+can be built up from lumped elements using standard circuit synthesis techniques.
+An example implementation in Cauer topology for the values stated above is shown in Fig.
+We can now see that since the bandwidth does not depend on the parameters of the pump mode we should choose and ext int to minimize qbit heating .
+In this case of matched internal and external coupling rates the pump signal is fully absorbed by mode and we get heating int .
+There are however several other factors that constrain and we need to determine if we can in fact let ext int under these constraints.
+First of all we would like to work in the regime where mode behaves as harmonic oscillator.
+If the nonlinear frequency shift due to the self Kerr term becomes large enough to significantly change the response of the mode it can no longer be treated as an approximately linear system.
+Then the approximation we made by replacing with in the coupling term may not be justified.
+calculation of the perturbation expansion of the resonator steady state in the Kerr nonlinearity as outlined in appendix shows that to lowest order in the state overlap with the closest coherent state is reduced by an amount on the order of .
+We will therefore require that Fn where heating int ext .
+is dimensionless factor quantifying the linearity of the pump mode.
+For linear operation we will assume .
+After substituting for from Eq.
+and for from the unit cooperativity requirement the linearity condition can be written as Fr mm where denotes the ratio mm for mm GHz and GHz we have approximately .
+This inequality presents lower limit for and .
+If the expression on the right hand side is smaller than int then we can set and ext int to reach the global minimum of the dissipated power heating in Eq.
+Otherwise the constrained minimum of heating is reached for and which saturates Eq.
+We can then write the energy per bit as int for Fr mm int Fr mm int for Fr mm int qbit mm We elucidate this result with the help of Fig.
+which shows plot of qbit as function of the two linewidths and mm based on Eq.
+In this example we again assume the mode frequencies to be GHz mm GHz and mm .
+For the transmittance of the pump line at the cryostat base temperature we choose .
+and for the linearity parameter .
+To estimate the intrinsic losses int of mode we assume an internal quality factor mm consistent with values previously observed in measurements of NbTiN mm wave resonators by Endo et al.
+This gives us value int MHz to use in Eq.
+For combinations of linewidths below the blue diagonal line in Fig.
+the required number of pump photons mm is small and the resulting frequency shift of mode is small compared with its intrinsic linewidth.
+We can therefore choose for the pump mode ext int to minimize qbit with respect to ext .
+In this case qbit depends on the two linewidths and mm through mm as expressed by the first line in Eq.
+The lines of constant qbit in this regime occur for mm const.
+From the general expression for the bandwidth derived in Appendix we see that qbit depends only on the ratio of the two linewidths and reaches its minimum for mm .
+Increasing the linewidth to values above the blue line forces us to increase the linewidth of mode above the ideal value int to keep its response approximately linear.
+This makes the mode overcoupled and further increases the pump power required to reach the necessary number of pump photons.
+The amount of power dissipated in the pump input line then increases changing the scaling of heating with the linewidths of modes and from mm to roughly mm .
+In the regime where either mm or mm the bandwidth becomes simply proportional to the lower of the two linewidths and therefore qbit scales linearly with the larger linewidth.
+This explains why deep in the upper region of Fig.
+the lines of constant qbit become roughly parallel with the horizontal axis.
+Thus in the absence of any other constraints we would minimize qbit by choosing mm while the actual values of the linewidths do not matter as long as they satisfy Fr mm int .
+In practice the two linewidths need to be significantly larger than the intrinsic losses of modes and to achieve conversion efficiency close to unity.
+This is shown in Fig.
+by the red dashed lines of constant efficiency which we approximate by max int mm int mm .
+To estimate the intrinsic losses int and mm int we again assume mm wave unloaded quality factor of and microwave quality factor of .
+At the same time both and mm must be small compared with the respective mode frequencies quality factors need to be much higher than otherwise our analysis of the converter as system with three discrete modes is not valid.
+In fact as explained below the mm wave linewidth needs to be small even in comparison to the microwave frequency to justify our use of the rotating wave approximation when deriving the effective Hamiltonian of the converter.
+The contour of is shown in the plot by the black dashed line and the contour mm by the solid black line.
+In addition to the reduction in efficiency due to intrinsic dissipation of the modes captured by the parameter we must also take into account decoherence from quantum noise processes arising from strongly pumping fourth order nonlinearity.
+We group these into type and type processes in accordance to whether the terms giving rise to them in the Hamiltonian scale with pump intensity as or respectively.
+We treat these two types of decoherence independently.
+Type processes arise from terms such as ca and ca and are energy conserving.
+The effect of these terms can be interpreted as the shot noise of the pump signal causing fluctuations in the phase of the converted photons or quantity value cf.
+microwave frequency GHz microwave linewidth MHz mm wave frequency mm GHz mm wave linewidth mm GHz pump mode frequency .
+GHz pump mode linearity pump line transmittivity .
+derived quantities conversion bandwidth MHz pump mode linewidth .
+GHz number of pump photons coupling strength MHz pump mode Kerr shift MHz dissipated power heating pW in mode pW in pump line pW energy per qubit qbit .
+aJ conversion efficiency .
+shot noise dephasing Tr .
+shot noise heating Tr .
+Summary of the relevant device parameters at the example operating point red dot in Figure .
+equivalently as measurement induced dephasing due to the pump getting entangled with the converter modes and .
+perturbation theory analysis of this process is carried out in appendix .
+The calculated loss of the photon state purity as function of the microwave and mm wave linewidth is plotted in Fig.
+Type processes are due to terms like that are energy non conserving by but can lead to spontaneous emission of correlated photons when mm becomes comparable to leading to slight violation of RWA.
+This type of noise is analogous to the quantum limits found in three wave mixing nonlinear converters and the quantum back action limit to sideband cooling .
+The calculated loss of purity for the type process is plotted in Fig.
+Taking into account these additional constraints we choose typical operating point of converter that compromises between the effects of the two main decoherence channels shown in Figs.
+At this point which is indicated in the plots by the red dot we have MHz and mm GHz.
+The conversion efficiency approaches with sub attojoule dissipated energy per converted qubit.
+This is more than nine orders of magnitude less energy dissipation than current microwave optical converters.
+These values are summarized in Table outlining the parameters of the example operating point.
+Plot of the dissipated energy per qubit qbit as function of the linewidths of modes and optimized with respect to the linewidth of mode as given by Eq.
+The dashed red lines represent different values of the converter efficiency limited by the ratio between the external coupling of the modes and their internal losses.
+Close to the dashed black line corresponding to unity quality factor of the microwave mode the discrete mode model of the system becomes invalid.
+The solid black line indicates value of the mm wave linewidth equal to the microwave frequency implying breakdown of the rotating wave approximation.
+The solid blue line shows the boundary between the two regimes in Eq.
+Below the line the nonlinearity of mode is low enough to let us set ext int while above the line Eq.
+forces ext int .
+Loss of photon state purity due to dephasing and heating by the pump shot noise.
+Evaluated using Eq.
+and Eq.
+respectively with the linewidth of mode chosen to maximize qbit as in .
+The red dot indicates the operating point chosen in our example as compromise between the dephasing and heating effects.
+LOSSES AND ADDED NOISE IN THE QUANTUM LINK lossy link with transmittance at temperature can be modeled as beam splitter with the same transmittance whose second input port is connected to thermal bath.
+It therefore adds thermal photons to each mode of the transmitted signal where exp is the Bose Einstein thermal photon occupation per mode at the signal frequency .
+The number of noise photons added by the link is an im portant figure of merit since quantum information can be only transmitted without significant coherence loss if .
+The transmittance itself is less critical quantity because even with low quantum information can be sent coherently using heralding techniques at the cost of effectively reduced transmission rate.
+The transmittance of the link varies exponentially with its length as exp where is the attenuation constant.
+For given photon frequency link temperature and attenuation constant we can calculate the length of the link at which the number of added noise photons reaches given threshold.
+The calculated lengths for microwave mm wave and optical links at few selected temperatures are shown in Table II.
+At dilution cryostat temperatures all three links can be cooled very close to their quantum ground state and the length of the link is therefore not limited by added thermal noise.
+At temperature which can be reached with significantly less resources the microwave link becomes unusable because length of mere cm introduces .
+thermal photon.
+On the other hand mmwave link at GHz remains useful the added noise is below .
+photon for distances up to about and never exceeds .
+photon since the thermal occupation per mode at this temperature and frequency is only .
+At the distance reachable with less than .
+added noise photon in GHz link drops to cm.
+An optical link does not suffer from added thermal noise at all because the equilibrium thermal occupation per mode is extremely low all the way up to room temperature.
+This comparison shows that the mm wave link presents an appealing alternative to direct microwave links operable at liquid helium temperatures.
+The significant loss in the link means that the expected energy cost per successfully transmitted qubit is scaled up from the value given by Eq.
+by the inverse of the link transmittance .
+However since the conversion energy cost is much lower than for electro optic converters the theoretical energylimited transmission rate of mm wave link at still exceeds that of an optical link for distances up to several hundred meters.
+FOOTPRINT OF THE QUANTUM LINK Another aspect in which mm wave quantum links can be advantageous when compared with direct microwave connections is the size of the waveguide.
+While WR microwave waveguides operating around gigahertz are relatively large with cross section of approximately cm the dimensions of dielectric waveguides at mm wave frequencies can be smaller by factor of more than determined by the frequency ratio and the dielectric constant of the used material.
+This means that the number of quantum channels which can be established in given cross section is more than hundred times higher in the mm wave domain.
+By the same token given number of channels requires smaller space and TABLE II.
+Thermal photon occupations expected link losses per meter and link lengths .
+for which the number of added thermal photons reaches and respectively at microwave mm wave and optical frequencies at range of selected temperatures.
+The thermal occupation entries stand for values lower than .
+The microwave waveguide losses are taken from the mm wave losses estimated assuming PTFE waveguide with loss tangent of at room temperature below and at .
+The latter source only provides loss tangent values up to GHz at cryogenic temperatures.
+We assume these to be good estimates for losses up to GHz since other sources do not show significant variation of the PTFE loss tangent over this frequency range at room temperature.
+thermal mass which makes cooling the link to cryogenic temperatures easier.
+CONCLUSIONS We have theoretically analyzed the potential of quantum interconnects at mm wave frequencies in the range of several hundred gigahertz.
+In contrast with direct microwave connections mm wave quantum links using dielectric waveguides could be operated at or even above liquid helium temperature.
+We have studied one particular strategy for conversion from microwave to mm wave frequencies using four wave mixing by kinetic inductance nonlinearity.
+We derived general upper bound for couplings between modes achievable in electrical circuits with weakly nonlinear elements and found that if the coupling in our proposed converter is optimized with respect to this bound the conversion process is expected to require less than one attojoule per converted qubit.
+This is about eight orders of magnitude lower than conversion to optical photons and therefore much more suitable for operation in dilution cryostats.
+ACKNOWLEDGMENTS The authors would like to thank Amin Arbabian Nemat Dolatsha Michel Devoret for insightful conversations.
+is supported by the Swiss National Science Foundation.
+is supported by Stanford University SystemX seed grant on quantum technologies as well as the Terman and Hellman fellowships.
+Appendix Ideal operation of the converter Here we derive the unitary evolution of the two converter modes and their associated input output fields within the single photon subspace.
+We neglect all coupling to the pump mode except for the effective exchange term induced by its displacement.
+The Hamiltonian we consider is aa The energy terms and are absent since we assume the modes are resonant in the rotating frame of the pump.
+The operators and represent the continuum of field modes coupled to and respectively.
+In the single photon subspace we can write the state of the system in general as where and are functions describing the shape of the photon wave packet in the input output fields.
+The Schrodinger equation for then reads gu .
+We define the input and output wave packets as in lim out lim in lim out lim .
+Integration of equations and yields the inputoutput relations out in out in as well as in and analogously for .
+Substituting these relations into evolution equations and allows us to write closed set of equations for only and in terms of the input wave packet functions gu in gu in We will solve these equations in frequency space under the assumption of .
+This results in if Appendix The full RWA Hamiltonian For reference we show the full form of the term in the Hamiltonian after performing the rotating wave approximation.
+in out in out in .
+For signals on resonance with small bandwidth this results in principle in perfect conversion with out in and out in .
+The full width half maximum bandwidth of the converter defined by out in is given by .
+denotes symmetric ordering of the ladder operators.
+Transforming all the terms into normal order results in the second expression.
+Terms quadratic in the ladder operators can be absorbed into and the remaining higher order terms written in an abbreviated form as AA AB bc where AB .
+After replacing by with chosen such that terms linear in and exactly cancel the terms in due to the coherent pump and after absorbing terms proportional to and into we get ab cc ac bc ga .
+If mode can be approximated as linear system in its displaced ground state and the squeezing terms cc as well as and may be neglected.
+From the terms which couple and to we only keep the ones of highest order in .
+Moreover we will assume that at most single photon exists in modes and at any time.
+This also allows us to neglect the Kerr terms and .
+We are then left with ac bc .
+The terms on the first line describe the ideal operation of the converter while the second line represents in principle unwanted coupling between the converter modes and quantum fluctuations of the pump mode .
+Appendix Derivation of converter dephasing due to pump shot noise To estimate how the shot noise of the pump tone affects the performance of the converter we need to take into account some of the terms from the nonlinearity which we have neglected when analyzing the ideal operation of the device.
+The largest among them is the coupling term proportional to shown on the second line of Eq.
+This term describes back action of the converted photons on the pump field.
+This results in some degree of entanglement between the two and therefore dephasing of the converter reduced density matrix.
+To describe this effect we first note that the characteristic relaxation timescale of mode determined by its linewidth will typically be much faster than the evolution of modes and .
+This means that we can approximate mode as Markovian bath and write an effective master equation for and their input output modes.
+We will neglect the weak nonlinearity of mode and approximate its steady state by the vacuum in the displaced reference frame.
+We will further assume that the dynamics of modes and can be neglected on time scales over which the correlation functions of relax to their steady state values.
+We can then perform the standard master equation derivation with system bath coupling given by where ac bc .
+This results in ab where .
+Here is the detuning of mode in the pump reference frame.
+Instead of solving this master equation for the full density matrix ab we will consider the purity Tr ab as useful figure of merit quantifying the decoherence of the converted photons.
+It evolves according to ab Tr ab Tr ab Tr ab .
+We will calculate the purity to lowest order in by integrating this equation and approximating ab on its right hand side by the pure state unitarily evolving under the Hamiltonian .
+The final state purity at is then Tr ab .
+As derived in appendix the state of the system has the form .
+where the omitted terms contain photons in the input output fields which do not contribute to the expectation values of and .
+The evolution of the coefficients and is given in frequency space by equations and .
+We will assume that the converted photon has very narrow bandwidth.
+Under this assumption the frequency dependence of the converter response can be neglected and we have in .
+Note that this means that each of the expectation values in the expression for the purity is quadratic function of the input wave packet functions.
+Due to the normalization condition in the two functions scale as with the characteris tic time scale of the wave packets.
+This implies that and so we can neglect the term in the limit of narrow band wave packets.
+By substituting ac bc ac into Eq.
+we get side but not both at the same time.
+The terms in this expression can be understood intuitively as follows.
+The decoherence is due to the pump field carrying away information about the state of the converter modes and .
+leaky resonator coupled to quantum system causes measurement induced dephasing at rate given by where is the difference in the displacements of the pointer states caused by change in the quantum system state.
+In our case addition of photon into mode results in frequency shift ac of mode which leads to displacement shift of with heating ac .
+The converted photon spends on .
+average time on the order of in mode accumulating dephasing proportional to ac due to measurement of mode by the pump.
+This is exactly the first term in the purity loss expression on the right hand side of our equation above.
+Similarly the second term in the brackets results from measurementinduced dephasing in mode .
+The additional term with is due to the third type of dephasing process where photon can be swapped from to while two additional photons are created in the pump field.
+Appendix Back action noise heating In addition to the terms considered above that are energy conserving and cause dephasing and scale as there are terms which were neglected as they are approximately non energy conserving by but may still be significant since they scale as .
+We consider the spontaneous emission process which may only be partially filtered by the cavity and becomes significant at larger mm .
+Consider highly simplified conversion Hamiltonian noise which can be written in timeindependent way as .
+By solving the Heisenberg Langevin equations we find that the spectral density of the microwave mode with vacuum bath inputs at the matching condition mm in the limit where mm is given by heating .
+mm with heating .
+The converter microwave mode temperature with vacuum inputs approaches steady state photon occupation of heating due to the emission into the lower frequency sideband of the mm wave resonator.
+This means that microwave output for vacuum input will be thermal radiation at this temperature.
+This allows us to calculate the purity of the mm Tr ab pp ac bc Here we made the assumption that either in or in for all .
+In other words that we are sending photon either from the microwave or mm wave converted state for vacuum input.
+For very small heating rates out heating so Tr out heating .
+The purity of this state is serves each of the subspaces for .
+spanned by the basis .
+In fact it maps each with the exception of onto linear combination of itself and if .
+In other words the matrix corresponding to in the basis is upper triangular with only single off diagonal band and has zero on the first diagonal position for .
+This means that we can always find solution such that matches any given right hand side up to some multiple of .
+The coefficient of this multiple is fixed by the property Tr and therefore solution exists for any traceless righthand side.
+Since the expression on the right hand side of Eq.
+is commutator this requirement is satisfied identically.
+The calculation of the individual corrections is then rather straightforward but leads to very long expressions.
+We have used the SymPy package for Python to calculate the first and second order corrections and .
+We could then evaluate the overlap as function of and to second order in .
+Since the overlap has global maximum for and we expanded it around this point into where is quadratic in and .
+Finally we found the minimum of with respect to for fixed which then yielded an approximation for the maximum overlap max Physics arXiv.
+Clerk New Journal of Physics arXiv.
+Andrews .
+Simmonds .
+Regal and .
+Srinivasan Nature Photonics arXiv.
+Peairs and .
+Cleland Applied Physics Letters .
+Tsang Physical Review .
+Valery .
+Hill and .
+Nakamura Physical Review arXiv.
+Tr out mm .
+Appendix Perturbative expansion of nonlinear resonator steady state To find how the steady state of driven lossy nonlinear resonator deviates from coherent state with increasing mean photon number we perform perturbative expansion in the Kerr nonlinearity .
+We write the Liouvillian of the system as where is the generator of linear resonator dissipative evolution and cc .
+If we expand the density matrix in powers of as .
+and require the steady state equation to be satisfied to all orders we get the following recursive relations for .
+is therefore the steady state of linear resonator coherent state .
+The higher order corrections can then be found one by one by successively solving Eq.
+This equation does not have unique solution because the superoperator has nontrivial null space spanned by .
+We can however find uniquely by further requiring that Tr to all orders that is Tr for .
+To find the solution of Eq.
+we note that if we define displaced ladder operators pre .
+Salathe and .
+Rabl Physical Review arXiv.
+Guimond .
+Zoller Physical Review Letters arXiv.
+Simmonds and .
+Aumentado Nature Physics arXiv.
+Davanco and .
+Srinivasan Nature Photonics arXiv.
+Siegman Physical Review .
+Kumar Optics Letters .
+Painter New Journal of .
+Miller Journal of Lightwave Technology arXiv.
+Hatridge .
+Stone and .
+Devoret Physi cal Review Letters arXiv.
+Simmonds .
+Teufel Physical Review Letters arXiv.
+Massel and .
+Sillanpaa Physical Review arXiv.
+Srinivasan and .
+Painter Nature Communications arXiv.
+Wang Science arXiv.
+Chan and .
+Painter Nature Communications .
+Taylor .
+Gao Applied Physics Letters arXiv.
+Schoelkopf and .
+Girvin Physical Review Letters arXiv.
+Brune Studies in Applied Mathematics .
+Mathis and .
+th Int.
+Symp.
+Mathematical Theory of Networks and Systems MTNS pp.
+Otomo and .
+Wang Applied Physics Express .
+Yates .
+Baryshev and .
+Cable and .
+Ashkin Physical Review Letters .
+Girvin Physical Review Letters arXiv cond mat.
+Wilson Rae .
+Kippenberg Physical Review Letters arXiv cond mat.
+Andrews .
+Regal Phys ical Review Letters arXiv.
+Lamb International Journal of Infrared and Mil limeter Waves .
+Krupka IEEE Transactions on Microwave Theory and Techniques .
+Balanis NASA technical note .
+Saiz and .
+Chan .
+Aspelmeyer and .
+Painter New Journal of Physics .
+Smith .
+Curry .
+Cimrman and .
+Scopatz PeerJ Computer Science .

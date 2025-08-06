@@ -1,0 +1,112 @@
+UASONI AND .
+ATOME Laboratoire Interdisciplinaire Carnot de Bourgogne UMR CNRS Universit de Bourgogne Dijon France Optoelectronics Research Centre University of Southampton SO BJ United Kingdom Corresponding author Julien.
+fr Abstract We report on an extension of the concept of nonlinear self repolarization process by means of two different architectures based on dual Omnipolarizers .
+More specifically we compare the performance in terms of polarization attraction capabilities provided by two novel arrangements The first configuration relies on two cascaded Omnipolarizers whilst the second architecture integrates an additional device directly into the feedback loop.
+Our study reveals that for constant power budget the cascading of two subsequent Omnipolarizers enables to improve the efficiency of the attraction process yielding an output Degree of Polarization close to unity but at the cost of twofold equipments.
+the wavelength power and state of polarization SOP the latter remains the hardest variable to predict and master.
+Indeed despite tremendous advances in many fields of photonics especially in fibre based systems the light SOP remains an elusive parameter which is still challenging to control deterministically.
+However it is noteworthy that impressive advances in the manufacturing process of optical fibers have been achieved in the last decades.
+In particular by means of sophisticated spinning techniques fibre manufactures can now deliver standard telecom fibres with very weak levels of polarization mode dispersion PMD .
+Nonetheless the weak amount of residual birefringence combined with surrounding stress make the polarization of light genuinely unpredictable after only few hundreds of meters of propagation .
+To overcome the impairments induced by the randomness of polarization in fibre systems different strategies have been implemented such as the use of polarization diversity combined with coherent detection and digital signal processing or opto electronic polarization tracking devices .
+Nevertheless these scenarii are essentially based on optoelectronic technologies which could hinder the development of fully transparent optical networks.
+In this context and beyond its fundamental interest the all optical control of light SOP by means of nonlinear effects represents complementary and alternative approach.
+For that purpose several attempts have been reported in the literature to realize an ideal polarizer enable to repolarize of an arbitrary polarized lightwave Ideal meaning without polarization depending loss in stark contrast with usual Glan polarizers.
+In Heebner and co workers have first proposed universal polarizer capable of repolarizing an unpolarized light with more than of efficiency in photorefractive materials .
+Subsequently the phenomenon of nonlinear polarization pulling in optical fibers has been the subject of numerous studies relying on different types of nonlinear process such as the Raman effect stimulated Brillouin scattering parametric amplification or counter propagating four wave mixing interactions .
+According to these works the injection of reference pump wave is prerequisite for the existence of repolarization phenomenon which thus plays the role of natural attractor for the incident lightwave.
+Inevitably the drawback of these systems is that one need an ultra stable polarized pump wave to ensure an efficient pulling effect.
+In contrast with this common belief pump free selfrepolarization process was originally proposed in device called Omnipolarizer .
+The basic principle was to introduce feedback loop setup in the form of reflecting element at the output of the fibre so as to force the signal to nonlinearly interact with its own backward replica through fully degenerate four wave mixing interaction .
+The origin of this self organization effect can be understood as direct consequence of the existence of spatial polarization domain wall solitons described in the by Zakharov and Mikhailov and observed latter by Pitois et al.
+This localized spatial polarization interface is formed at the middle point of an isotropic optical fibre.
+It originates from the fact that for system of two counter propagating waves injected at both ends of an isotropic nonlinear Kerr medium the only stable polarization configuration relies on two co rotating circular SOPs as first suggested in ref.
+by Kaplan and confirmed latter in .
+Any other couples of SOPs are unstable due to the non reciprocal birefringence induced by the crosspolarization coupling occurring between the forward and backward waves.
+In similar fashion in the case of the self repolarization process taking place within the Omnipolarizer the system of two counter propagating replicas will naturally relax towards reciprocal stationary regime offering stable and fixed polarization point localized at the fibre end at the mirror interface .
+Based on our previous studies here we investigate the performance of the self repolarization phenomenon in terms of efficiency output degree of polarization DOP and power budget for two different kinds of architectures based on dual Omnipolarizers .
+The first configuration relies on two cascaded Omnipolarizers while the second one is designed as an imbricated Omnipolarizer the second device being implemented directly into the feedback loop of the main system.
+Our study reveals that for constant power budget the cascading of two subsequent Omnipolarizers enables to improve the efficiency of the attraction process though requiring twice the amount of equipment.
+Principle of operation The principle of operation of the dual Omnipolarizers is illustrated in Fig.
+The first configuration is made of series of two cascaded independent Omnipolarizers .
+Each device consists of segment of km long normal dispersion optical fibre see Table for more details on the fibre parameters encapsulated between an input optical circulator to inject the arbitrary polarized signal and reject its backward replica and partially reflective element implemented at the opposite end to send back the backward replica and collect the output signal.
+In this work the feedback element consists of an EDFA based loop for which the amplifier gain enables to adjust the reflective coefficient beyond unity so as to operate in the monostable regime of the device .
+The second configuration under study is slight variation of the cascaded one and relies on the integration of the second Omnipolarizer directly into the reflecting loop of the first device.
+In that configuration the feedback signal now represents cleaner replica of the incident lightwave.
+However it is important to note that the insertion of km long fibre segments into the reflecting loop could potentially induce more complex and chaotic behaviours .
+Indeed the large delay imposed by the time of flight into the reflecting loop can introduce decorrelation between typical SOP fluctuations and the response time of the Omnipolarizer essentially set by the usual nonlinear length where corresponds to the nonlinear Kerr coefficient and the injected power .
+Fibre parameters involved in the dual Omnipolarizers .
+fibre length fibre losses Kerr coefficient PMD Polarization mode dispersion.
+Principle of operation of the dual Omnipolarizers .
+Experimental setup consisting of two cascaded Omnipolarizers .
+Experimental setup involving two imbricated Omnipolarizers .
+Modelling In order to predict the spatio temporal dynamics of both counter propagating waves in the different configurations of dual Omnipolarizer understudy it appears convenient to introduce the Stokes formalism.
+To this aim we indicate with and the Stokes vectors associated with the forward and backward waves of power and respectively.
+Using these notations in randomly birefringent fibre like those used in the present experiments the evolution of the SOPs of the forward and backward waves in each Omnipolarizer can be described by the following set of two coupled partial differential equations where is diagonal matrix denotes the vector product the propagation distance the fibre losses and corresponds to the group velocity of the waves in the fibre.
+Note that we are only interested in the spatiotemporal dynamics of continuous wave SOPs so chromatic dispersion has been neglected.
+Despite its simplicity Eqs.
+are able to reproduce all the essential features of the polarization dynamics observed in the Omnipolarizers which is highlighted in the results section by the good agreement obtained between numerical and experimental results.
+Additionally this set of equations has to be completed by the boundary conditions imposed by the reflecting element such that at any time for individual devices and the cascaded configuration where the superscript denotes the Omnipolarizer km and km indicate respectively the fiber length in the Omnipolariser and denotes the gain coefficient of the reflecting loop in the Omnipolarizers hereafter in the experimental section.
+Moreover for the cascaded architecture the boundary conditions also impose .
+In contrast for the imbricated version these conditions read .
+Characterization of individual Omnipolarizers Firs of all we characterized the performance of both individual Omnipolarizers based on fibres and indicated in Table .
+To this aim we have injected an arbitrary polarized signal and evaluated its output degree of polarization DOP with respect to the injected power as followed DOP For these measurements the incoming signal consists of an arbitrary polarized GHz bandwidth partially coherent wave centred around nm.
+This signal is generated by means of spectrally sliced Erbium based amplified spontaneous noise emission source ASE followed by polarizer see Fig.
+This large bandwidth incident signal has the benefit to avoid any growth of stimulated Brillouin scattering in the fibre under test which could occur due to the large levels of power involved in our experiments typically beyond .
+The resulting signal is then randomly polarized thanks to commercial scrambler at speed of kHz and sequence made of different SOPs see the input Poincar sphere reported in Fig.
+and .
+Figure summarizes these measurements.
+Panel depicts the DOP of the forward signal evaluated at the output of the Omnipolarizer blue and red as function of the total input power defined as and for reflecting gain coefficient .
+We can first emphasize that as expected both equivalent devices exhibit similar dynamics.
+Then we can observe that both Omnipolarizers are able to repolarize the initial scrambled signal with an efficiency close to for total injected power beyond .
+To complete this analysis we have reported in Fig.
+the average interspace evaluated in between each couple of points of the output Poincar sphere exemplified in Fig.
+with respect to the input power.
+These results show that both the relative inter distance and its associated variance are strongly reduced by the self attraction process thus minimizing the basin of attraction onto the Poincar sphere.
+Once again since based on the same architecture both devices exhibit very similar behaviours.
+Degree of Polarization DOP of the repolarized wave evaluated at the output of the Omnipolarizer blue and red as function of the total injected power .
+Average intersitedistance solid lines between two points of the Poincar sphere measured at the output of the Omnipolarizer blue and red with respect to the total injected power.
+The respective shaded areas display the corresponding variance.
+Characterization of the dual Omnipolarizers The performance of single Omnipolarizer was then compared to both configurations described in Fig.
+and involving different arrangements of two devices.
+To this aim we fixed constant power budget of sum of all injected power and recorded the resulting Poincar sphere at the output of each configuration.
+At first Fig.
+shows the polarization of the incoming signal and reveals that the initial scrambling process efficiently randomizes the input SOP clearly illustrated by the uniform coverage of the Poincar sphere.
+In stark contrast Fig.
+displays the resulting SOP fluctuations recorded at the output of the single Omnipolarizer for total power of .
+As inferred by Figs.
+all the output SOPs have now converged around small area of the Poincar sphere confirming that randomly polarized lightwave can spontaneously self organize its stateof polarization within the Omnipolarizer .
+Figures report similar measurements for both arrangements of dual Omnipolarizers .
+Figure demonstrates that the efficiency of the repolarization process can be significantly improved by the transmission of the incident signal through two successive devices resulting in very small pool of attraction onto the output Poincar sphere.
+Similarly the imbricated configuration reported in Fig.
+and for which the feedback replica represents cleaner version of the forward signal also allows to notably reduce the residual fluctuations observed in output of the single device.
+But at this stage it is still difficult to settle which of the dual configurations provides the better performance in terms of repolarization.
+Poincar unit sphere recorded at the input of the system.
+Resulting Poincar sphere measured at the output of single Omnipolarizer .
+Poincar sphere measured after two cascaded Omnipolarizers .
+Poincar sphere measured at the output of the imbricated dual Omnipolarizer .
+Note that all the spheres have been recorded for constant power budget of .
+To further assess the performance of the three configurations under study we have reported in Fig.
+the DOP measured at the output of the three arrangements as function of the total injected power.
+From general point of view all the three configurations lead to an efficient repolarization process of the incident scrambled signal.
+We can however highlight the superiority of the cascaded version of two Omnipolarizers which allows faster repolarization dynamic for constant power budget while surpassing the capacity of single device limited to for larger levels of power reaching an output DOP very close to unity.
+Regarding the imbricated dual Omnipolarizer it does not allow to improve the performance of the repolarization process for moderate average power but enables to reach higher values of DOP than the single configuration for larger budgets of power though essentially due to the use of more EDFAs.
+Furthermore this configuration has been found more sensitive to the adjustment of the different polarization controllers than the cascaded version.
+To go deeper into the analysis Fig.
+displays the average intersite distance evaluated on the output Poincar sphere for the configurations described in Panel as function of the injected power.
+These results clearly show that the cascaded version of dual Omnipolarizers provides the best performance with higher convergence of the SOPs onto the Poincar sphere for constant power budget whilst surpassing the single device configuration above its maximum power capability.
+This conclusion is not surprising since the additional Omnipolarizer always acts as second stage of repolarization and thus benefits from highly favourable and pre processed input signal.
+Finally Figs.
+display the corresponding numerical simulations based on Eqs.
+and show reasonable qualitative agreement with our experimental results reported in Panels in particular confirming the efficiency of the systems based on two Omnipolarizers.
+Degree of Polarization DOP with respect to the total input power recorded at the output of the three different configurations of Omnipolarizers single device blue two cascaded Omnipolarizers red and imbricated Omnipolarizers yellow.
+Average intersite distance solid lines and standard deviation shaded areas between two points of the Poincar sphere as function of power for the three configurations understudy.
+Corresponding numerical simulations based on Eqs.
+Conclusion To summarize in this work we have reported on an extension of the concept of nonlinear self repolarization phenomenon by means of several configurations based on dual Omnipolarizers .
+More precisely we have compared the improvement in terms of polarization attraction capabilities provided by two novel arrangements first the cascading of two Omnipolarizers and secondly an original version of imbricated dual Omnipolarizers for which the feedback replica self organizes its SOP in an additional nested device.
+We have concluded that for constant power budget the cascading of two subsequent devices provides the best performance and enables more efficient repolarization process than single device whilst reducing further the output fluctuations for larger injected powers and reaching DOPs close to unity.
+Nevertheless these improvements have been obtained at the cost of more complex and expensive implementation.
+To conclude the generalization of this work and the cascading of Omnipolarizers could overcome the limits imposed on the fibre length and on the injected power but on the other hand would dramatically increase the complexity of the cascading setup proportional to the number of devices which practically puts limit on the maximum number of subsequent stages.
+acknowledges financial support from the CNRS the Conseil Rgional de Bourgogne Franche Comt and the European Union through the PO FEDER FSE Bourgogne programs.
+Acknowledgment .
+The authors thank Dr .

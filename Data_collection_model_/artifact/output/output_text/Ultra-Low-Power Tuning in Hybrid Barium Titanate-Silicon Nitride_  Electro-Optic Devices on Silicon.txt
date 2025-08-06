@@ -1,0 +1,339 @@
+This is an open access article published under an ACS AuthorChoice License which permits copying and redistribution of the article or any adaptations for non commercial purposes.
+Article Cite This ACS Photonics pubs.
+org journal apchd Ultra Low Power Tuning in Hybrid Barium Titanate Silicon Nitride Electro optic Devices on Silicon .
+Demkov Lukas Czornomaz Jean Fompeyrine and Stefan Abel Department of Physics The University of Texas Austin Texas United States IBM ResearchZurich Saumerstrasse Ru schlikon Switzerland Supporting Information ABSTRACT As the optical analogue to integrated electronics integrated photonics has already found widespread use in data centers in the form of optical interconnects.
+As global network traffic continues its rapid expansion the power consumption of such circuits becomes critical consideration.
+Electrically tunable devices in photonic integrated circuits contribute significantly to the total power budget as they traditionally rely on inherently power consuming phenomena such as the plasma dispersion effect or the thermo optic effect for operation.
+Here we demonstrate ultra low power refractive index tuning in hybrid barium titanate BTO silicon nitride SiN platform integrated on silicon.
+We achieve tuning by exploiting the large electric field driven Pockels effect in ferroelectric BTO thin films of sub nm thickness.
+The extrapolated power consumption for tuning free spectral range FSR in racetrack resonator devices is only nW FSR several orders of magnitude less than many previous reports.
+We demonstrate the technological potential of our hybrid BTO SiN technology by compensating thermally induced refractive index variations over temperature range of and by using our platform to fabricate tunable multiresonator optical filters.
+Our hybrid BTOSiN technology significantly advances the field of ultra low power integrated photonic devices and allows for the realization of next generation efficient photonic circuits for use in variety of fields including communications sensing and computing.
+KEYWORDS integrated photonics barium titanate Pockels effect silicon nitride electro optic ferroelectric optical tuning ecades ago the development of integrated electroniccircuits revolutionized the electronics industry by enabling electronic circuits to be made smaller faster and more cheaply.
+similar trend has reached optical networks where the integration of bulk and fiber based circuits can nowadays be realized in photonic integrated circuits PICs on compact semiconductor substrates.
+PICs already play major role in data centers and their use is expected to rapidly expand in the coming years owing to the explosive growth of global network traffic.
+In addition to well established transceiver technologies for data centers PICs also show promise for use in wide variety of emerging fields such as reservoir computing deep learning photonic quantum computing and sensing technologies.
+While many materials have been explored for PICs silicon and silicon nitride SiN based PIC technologies have received widespread attention due to their compatibility with existing complementary metal oxide semiconductor CMOS processes.
+CMOS compatibility is critical consideration for technological adoption as it allows for the reliable and cost efficient construction of micro and nanoscale devices and the co integration of electronic and photonic circuitry on single chip.
+Besides CMOS compatibility both silicon and SiN have their own unique advantages when employed in PICs.
+For example silicon offers excellent light confinement and variety of nonlinear effects that can be useful for the construction of multitude of photonic devices.
+On the other hand SiN can accommodate broad wavelength range including visible light can be stacked to form multiplanar device architectures and can be engineered for very low optical propagation losses.
+Regardless of one material platform of choice key functionality needed in PICs is the ability to tune the effective refractive index of the guided optical signal.
+Such refractive index tuning is the building block for electro optic modulators switches and filters which are all fundamental components of PICs.
+Additionally refractive index tuning can be used to compensate for unavoidable fabrication imperfections and thermal fluctuations that erode device performance.
+Such compensation is particularly important for resonant devices which offer very small footprints but also Received April Published October American Chemical Society DOI acsphotonics.
+ACS Photonics ACS Photonics Article Figure .
+Out of plane ray diffraction scan showing an epitaxial BTO thin film on silicon.
+Cross sectional schematic of our hybrid BTOSiN devices.
+The BTO layer is nm thick while the SiN waveguide is nm thick and wide.
+Simulated fundamental TE mode in hybrid BTOSiN waveguide.
+The color mapping indicates the norm of the electric field where red represents regions of high field and blue represents regions of low field.
+False color optical micrograph of hybrid BTO SiN racetrack resonator used for index tuning experiments showing the SiN strip waveguides green metal electrodes yellow and regions of SiO cladding not covered with metal blue.
+The white arrow indicates the crystalline orientation of the BTO layer.
+suffer from high sensitivity to environmental changes and fabrication tolerances.
+Several different mechanisms have been exploited for tuning the effective refractive index in integrated photonic devices.
+The most prominent are the thermo optic effect which is present in both silicon and SiN based platforms and the plasma dispersion effect which is available in silicon based devices.
+Unfortunately both tuning mechanisms are inherently power consuming.
+Thermo optic tuning relies on Joule heating and therefore necessitates significant current flow.
+Similarly forward biased plasma dispersion silicon photonic devices require current flow through junction.
+State of the art resonator devices relying on the thermo optic and plasma dispersion effects for tuning show power consumption on the order of mW free spectral range FSR.
+The static tuning power of such devices can be several times larger than their dynamic power consumption placing severe restrictions on the use of resonant devices in variety of applications including highthroughput data centers and next generation sensing technology.
+Reverse biased devices are generally less power consuming than forward biased devices falling on the lower end of the power consumption scale cited above but can induce large optical propagation losses caused by high doping levels and are generally less suited for tuning due to the small accessible refractive index window.
+By introducing III layers and forming hybrid III silicon phase shifters these loss issues have recently been significantly improved.
+However the delicate process of wafer bonding III layers to silicon waveguides complicates fabrication while the unavailability of mm InP wafers limits the scalability of the hybrid III silicon devices.
+Furthermore the transparency window of hybrid III silicon devices is limited to wavelengths greater than by the III layers in contrast to the large transparent window available in hybrid BTO SiN devices which should extend into the visible spectrum.
+In contrast to the thermo optic and plasma dispersion effects the Pockels effect is second order nonlinear optic effect describing the electric field driven modulation of the refractive index.
+The Pockels effect is therefore uniquely suited for use in ultra low power integrated photonics applications as no electric current flow or doped regions in the waveguide are required for operation.
+As neither silicon nor SiN inherently displays strong Pockels effect other materials must be combined with the waveguides.
+The ferroelectric perovskite BaTiO barium titanate BTO is an excellent candidate as it displays very large Pockels response even in thin film form and can be readily integrated with silicon via an epitaxial SrTiO buffer layer.
+Furthermore low loss hybrid BTO silicon waveguides have already been demonstrated as well as electro optic operation in hybrid BTOsilicon structures on mm wafer sizes.
+Other platforms such as those based on the transition metal oxides lead zirconate titanate and lithium niobate have also been explored for integrated Pockels devices.
+However their performance in regard to static power consumption is still unclear.
+While hybrid BTO silicon photonic devices have recently garnered significant attention the combination of BTO with SiN potentially offers many advantages over silicon based platform.
+For example the integration of SiN strip waveguides with BTO allows for the combination of ultra low power refractive index tuning via the Pockels effect in BTO with the low optical losses available in SiN.
+In addition there are no mobile charge carriers in highly insulating SiN that can impact electro optic performance.
+Finally due to the different material absorption the optical wavelength range available in BTOSiN waveguides is significantly wider than in BTOSi waveguides allowing operation in the visible wavelength range for example.
+Electro optic devices featuring BTO integrated on MgO have previously been demonstrated at wavelength of nm indicating that BTO maintains strong electro optic response in the visible spectrum.
+In this work we fabricate hybrid BTOSiN racetrack resonators and demonstrate the ability to electrically tune the effective refractive index on the order of .
+Our devices feature remarkably low power consumption of approximately nW FSR several orders of magnitude lower than many previous reports.
+We demonstrate the technological potential of our hybrid BTO SiN technology by compensating thermal refractive index variations over temperature range of as well as by demonstrating tunable multiresonator optical filters that can be used to compensate for unavoidable fabrication imperfections.
+DOI acsphotonics.
+ACS Photonics ACS Photonics Article METHODS Device Fabrication.
+We epitaxially grow nm singlecrystalline BTO thin films Figure by molecular beam epitaxy on silicon on insulator substrates and subsequently transfer them to thermally oxidized silicon wafers via waferbonding.
+The device silicon layer of the donor wafer is removed by dry chemical etching.
+Next nm SiN is deposited on the BTO layer by plasma enhanced chemical vapor deposition PECVD and patterned to form waveguides using beam lithography and reactive ion etching.
+Finally combination of tungsten deposition SiO deposition and dry chemical etching processes were used to form side electrodes vias cladding and metal pads for contacting the devices resulting in final device structure shown schematically in Figure .
+Electro optic Characterization.
+Light from fibercoupled tunable continuous wave laser operating around was coupled into and out of the devices via grating couplers and detected with power meter.
+The incoming polarization was set using polarization controller.
+parameter analyzer was used to apply the bias to the devices and to determine the leakage currents.
+Device temperature was adjusted and monitored via an external temperature controller for temperature dependent measurements.
+detailed schematic of the setup used for electro optic characterization is presented in the Supporting Information Section .
+We measured the resonance shifts for different electric fields and converted them to effective refractive index shifts eff using the relation eff FSR where is the resonance wavelength at bias FSR is the free spectral range in terms of wavelength and is the total length of the electrodes.
+Optical mode simulations were performed using COMSOL Multiphysics and the COMSOL RF module.
+The refractive indices used for the simulations are presented in Supporting Information Table .
+where is the unit normal vector and is the electric field vector was applied to all outer boundaries of the simulation cell.
+The electric field was taken to be perfectly inplane initially and the wavelength was taken to be nm.
+RESULTS AND DISCUSSION Ultra Low Power Refractive Index Tuning.
+The waveguides of the fabricated devices support single TE like mode Figure with of the optical power confined in the electro optically active BTO layer.
+Power confinement in the BTO scales with BTO thickness and can therefore be increased by fabricating devices with thicker BTO layers Supporting Information Section .
+The propagation losses are dB cm Supporting Information Section comparable to previous reports of hybrid BTOsilicon waveguides and can likely be reduced through the development of an optimized fabrication process.
+Racetrack resonators used for index tuning experiments feature two long straight segments with electrodes separated by to apply an electric field for electro optic operation Figure .
+We designed the electrodes such that the electric field is applied along the BTO family of lattice vectors in order to exploit the largest Pockels coefficient and maximize the electro optic response.
+The transmission spectra of the devices Figure feature sharp resonances with extinction ratios of approximately dB.
+Transmission spectra of racetrack resonator for different electric fields.
+The position of the resonance is shifted due to the Pockels effect in BTO.
+Change of the effective refractive index in the active phase shifter section as function of applied electric field.
+As expected the ferroelectric nature of BTO results in hysteresis inthe electro optic response.
+Insets are schematics of the top view of the ferroelectric domain structure in the poled left and right and unpoled center states.
+The BTO films show four types of ferroelectric domains with the ferroelectric polarization black arrow corresponding to the vertical blue and horizontal red directions.
+Green arrows represent the applied electric field.
+Power consumption as function of the applied field recorded during measurement of the hysteresis loop shown in .
+The power function is defined as the leakage current times the applied voltage.
+Upon applying an electric field across the device the resonance positions shift indicating change in the effective refractive index within the resonator.
+The electric field across the waveguide was estimated according to where is the applied bias and is the separation between electrodes.
+Following the procedure outlined in the Methods section we track the shift of the effective index as function of applied field Figure .
+The refractive index varies linearly with the applied field above fields of approximately kV cm as expected for the Pockels effect.
+At lower fields the refractive index variation deviates from the linear behavior due to nonlinear contributions from ferroelectric domain switching.
+Such domain switching results in hysteretic behavior of the refractive index when sweeping the electric field Figure in line with previous reports.
+DOI acsphotonics.
+ACS Photonics ACS Photonics Article An effective Pockels coefficient of approximately pm is extracted from the index tuning experiments which agrees with previous reports on BTO thin films.
+Due to the strong dependence of the effective Pockels coefficient on the crystalline quality morphology and symmetry which in turn strongly depend on deposition conditions and film thicknesses both larger and smaller Pockels coefficients in similar range to the value determined in this study have been reported in the past.
+The application of bias across the device does not alter the extinction ratios even up to kV cm.
+This behavior is expected as the Pockels effect does not impact the imaginary part of the refractive index.
+In contrast active operation of devices exploiting the plasma dispersion effect typically results in undesired additional optical absorption.
+Our devices show ultra low power consumption Figure of nW FSR Supporting Information Section several orders of magnitude less than that in plasma dispersion and thermooptic based electro optic tuning devices that are compatible with standard PIC integration routes Table .
+Power Consumption Comparison between Electrooptic Devices Compatible with Standard PIC Integration Routes Exploiting Different Tuning Mechanisms power consumption tuning mechanism reference FSR thermo optic Atabaki et al.
+thermo optic Dong et al.
+thermo optic Dong et al.
+Pockels effect this work Power consumption extrapolated from tuning data presented in Timurdogan et al.
+Furthermore analogous electro optic tuning devices utilizing the Pockels effect in lithium niobate integrated with silicon and SiN strip waveguides have been demonstrated although with significantly smaller tunability than the devices reported here.
+While the power consumption of the lithium niobate devices is not explicitly stated the large voltages required for tuning suggest greater static power consumption than the BTO devices reported here.
+It should be noted that full FSR of tuning is not achieved in the devices reported here.
+However the tuning range can be significantly increased for given electric field and the resonator devices can be optimized for low bias operation.
+Example optimizations include improvements to the electrode design such as the use of transparent conducting electrodes and the use of thicker BTO in future devices thereby increasing the optical confinement in BTO as well as the electro optic tunability Supporting Information Section .
+We estimate the power consumption of the optimized resonators to be approximately nW FSR.
+Furthermore the BTOSiN platform can be used to construct linear phase shifters that are well suited for low bias operation due to their much greater active length relative to compact resonator devices.
+Our calculations suggest for mm long linear phase shifter constructed from the BTO SiN platform with corresponding power consumption nW Supporting Information Section .
+similar power consumption was recently reported for hybrid III silicon linear phase shifters.
+However the small band gap of the III materials and challenging fabrication route significantly limit the optically transparent window and integration flexibility relative to the hybrid BTO SiN platform discussed in this work Table .
+The measured power consumption is the result of small leakage current across the nominally insulating BTO layer Supporting Information Section .
+The leakage current in oxides is typically associated with Pool Frenkel type conduction mechanism.
+The origin of the charge transport are defects in the material such as oxygen vacancies or interfacial traps which are determined by the material deposition and device fabrication process.
+Indeed oxides that can be used for Pockels active devices can show significant power consumption due to relatively high leakage currents.
+The realization of exceptionally low leakage current on the order of pA even after device processing and PECVD of SiN is major achievement and indicates the great promise of the hybrid BTO SiN platform in realistic power sensitive technologies.
+Thermal Compensation.
+Having established ultra lowpower refractive index tuning in the hybrid BTOSiN electrooptic devices we use the platform to demonstrate two example applications of this technology.
+First we use racetrack resonator devices to compensate for thermal refractive index variations.
+key challenge facing future integrated photonics technology is the ability to sustain reliable operation in environments subject to temperature fluctuations.
+Because SiN and in particular silicon show significant thermooptic effect relatively minor temperature fluctuations can have significant impact on the effective refractive index of guided modes.
+In resonators thermally induced index fluctuations can therefore alter device optical characteristics at given wavelength unless such index fluctuations are appropriately compensated.
+Ultra low power Pockels tuning of the effective refractive index allows for an efficient way to compensate for thermal index drift without dissipating additional heat across the device as would occur in devices exploiting current driven tuning mechanisms.
+To demonstrate thermal refractive index drift compensation via Pockels tuning we analyzed the transmission of the devices in the temperature range from room temperature up to Figure .
+We extracted thermo optic resonance shift in our devices of pm .
+At each stable temperature point we tuned the bias appropriately such as to shift the resonance back to its room temperature position Figure and measured the power dissipated across the device at the optimal tuning voltage.
+Through this procedure we compensate for thermal refractive index variation over temperature range of while consuming less than nW of static power orders of magnitude less than the approximately of static power required to compensate for heating of in state of the art modulators.
+Importantly the minimal power dissipated across our devices during electrooptic operation results in negligible heating allowing for the compensation of large temperature fluctuations without introducing additional heating from device operation.
+The negligible heating in our devices also reduces thermal cross talk as compared to thermo optic devices allowing for exceedingly local refractive index tuning even for dense device arrays.
+The relatively high Curie temperature of BTO allows for hightemperature operation in BTO based electro optic devices DOI acsphotonics.
+ACS Photonics ACS Photonics Article Figure .
+Zero field blue and electrically tuned green resonance wavelength shift and static tuning power yellow as function of temperature.
+Dashed lines are linear fits to the data.
+Racetrack resonator spectra showing the room temperature resonance blue and the same resonance at both before red solid line and after green dashed line tuning.
+with the unimpaired operation of BTO on silicon plasmonic modulators having been demonstrated up to .
+Tunable Multiresonator Filters.
+As second example application of our hybrid BTO SiN platform we fabricated coupled multiresonator optical filters.
+Many photonics applications including quantum information processing wavelength division multiplexing and on chip reconfigurable networks make use of high quality optical filters.
+While many reports have explored the use of coupled resonators as optical filters resonators suffer from an extreme sensitivity to fabrication tolerances and even minor imperfections can decouple resonances.
+However by incorporating an optical path length trimming mechanism into the devices to compensate for fabrication imperfections coupled resonator filters can be made significantly more robust.
+We have utilized our BTO SiN platform to fabricate tunable multiracetrack resonator optical filters Figure .
+The devices feature three racetrack resonators coupled to straight waveguide although the design can be extended to larger number of resonators.
+Because the purpose of these experiments is to demonstrate the ability to overcome fabrication imperfections in multiresonator filters via low power electrooptic tuning we focused on cascaded multiresonator filters rather than coupled resonator filters for simplicity.
+Differences in resonator cavity lengths result in the appearance of three distinct resonances Figure one for each resonator.
+By appropriately biasing two of the resonators the individual resonances can be coalesced into single resonance whose extinction ratio is equal to the sum of the extinction ratios of the individual resonances Figure .
+Here we have purposely designed devices in which the extinction ratios of the individual resonances are only dB to ensure the minimum transmission within the coalesced resonance is still Figure .
+False color optical micrograph of multiresonator tunable filter showing the SiN strip waveguides green metal electrodes yellow and regions of SiO cladding not covered with metal blue.
+Unbiased gray and biased red spectra of the multiresonator filter demonstrating the ability to coalesce individual resonances into single resonance.
+Coalesced resonance shifted by an external electric field.
+The arrow indicates the tuning direction and the legend indicates the total tuning power.
+However the multiresonator tunable filters presented here can in principle be used to fabricate devices with very large extinction ratios.
+The coalesced resonance can itself also be spectrally tuned Figure by appropriately biasing all three resonators.
+The linear tuning behavior of the refractive index with the electric field Figure simplifies the determination of the individual resonator bias conditions required for tuning the coalesced resonance.
+CONCLUSION In summary we have demonstrated ultra low power refractive index tuning in silicon integrated hybrid BTO SiN photonic devices.
+By exploiting the large electric field driven Pockels effect in BTO we have realized index tuning with static power consumption of approximately nW FSR in racetrack resonator devices.
+We use our devices to compensate for thermal refractive index variations and demonstrate the ability to compensate for heating of while consuming less than nW of static power.
+Additionally we fabricate multiresonator optical filters and provide proof of concept demonstration for using the Pockels effect to perform optical path length DOI acsphotonics.
+ACS Photonics ACS Photonics Article trimming and overcome decoupling arising from fabrication imperfections.
+The devices we present outperform previously reported tuning elements in terms of power consumption by several orders of magnitude.
+Furthermore the combination of BTO with SiN enables fully dielectric waveguides with very low propagation losses that extend the optically transparent window into the visible range allowing the hybrid BTO SiN platform to find use in wide variety of next generation technologies including biosensors and LIDAR.
+Our results show the technological potential of the Pockels active hybrid BTO SiN platform for ultra low power integrated photonic devices.
+The availability of such devices in integrated photonics shines new light onto the implementation of resonant structures in compact PICs.
+While such structures offer variety of attractive properties such as small footprints and sharp transmission spectra as needed for example for filters their applicability has always been limited by the power consumption needed for active tuning.
+Hybrid BTOSiN devices can overcome this issue and enable the next generation of photonic applications including compact communications technologies optical computing systems and ultrasensitive photonic sensors.
+Experimental details of electro optical characterization optical mode simulations additional electrical optical and electro optical characterization of devices and calculations describing opportunities for device performance optimization PDF AUTHOR INFORMATION Corresponding Authors mail jortmanngmail.
+Demkov Notes The authors declare no competing financial interest.
+is grateful for the generous support of the National Science Foundation Graduate Research Fellowship under grant no.
+gratefully acknowledge support from the National Science Foundation under grant no.
+IRES and the Air Force Office of Scientific Research under grants FA and FA .
+This project has received funding from the European Commission under grant agreements ICT PHRESCO and ICT plaCMOS from the Swiss State Secretariat for Education Research and Innovation under contract no.
+and from the Swiss National Foundation project no.
+Fiber Optic Communication Technologies What Needed for Datacenter Network Operations.
+Thomson .
+Reed .
+Roadmap on Silicon Photonics.
+Development Trends in Silicon Photonics for Data Centers.
+Morthier .
+Experimental Demonstration of Reservoir Computing on Silicon Photonics Chip.
+Harris .
+Deep Learning with Coherent Nanophotonic Circuits.
+Photonics .
+Marshall .
+Ralph .
+Large Scale Silicon Quantum Photonics Implementing Arbitrary Two Qubit Processing.
+Photonics .
+Sensitive Optical Micro Machined Ultrasound Sensor OMUS Based on Silicon Photonic Ring Resonator on an Acoustical Membrane.
+On Chip Dual Comb Source for Spectroscopy.
+Michon .
+High Performance and Scalable on Chip Digital Fourier Transform Spectroscopy.
+Towards Fabless Silicon Photonics.
+Photonics .
+Leuthold .
+Nonlinear Silicon Photonics.
+Photonics .
+Moss .
+New CMOS Compatible Platforms Based on Silicon Nitride and Hydex for Nonlinear Optics.
+Mico Nat.
+Photonics .
+Pastor .
+Silicon Nitride Photonic Integration Platforms for Visible Near Infrared and Mid Infrared Applications.
+Design Fabrication and Metrology of Multi Planar Integrated Photonic Routing Manifolds for Neural Networks.
+APL Photonics .
+Silicon Nitride Films on Silicon for Optical Waveguides.
+Appl.
+Mashanovich .
+Material and Optical Properties of Low Temperature NH Free PECVD SiN Layers for Photonic Applications.
+Appl.
+Reed .
+Mashanovich .
+Thomson .
+Photonics .
+Calhoun .
+Scaling Silicon Photonic Switch Fabrics for Data Center Interconnection Networks.
+Assefa .
+Cascaded Mach Zehnder Wavelength Filters in Silicon Photonics for Low Loss and Flat Pass Band WDM de Multiplexing.
+Harris .
+Galland .
+Integrated Source of Spectrally Filtered Correlated Photons for LargeScale Quantum Photonic Systems.
+DOI acsphotonics.
+ACS Photonics ACS Photonics Article Zheng .
+Compact Tunable Photonic Comb Filter on Silicon Platform.
+On Chip Reconfigurable Optical Add Drop Multiplexer for Hybrid Wavelength Mode Division Multiplexing Systems.
+Fabrication Tolerances of SOI Based Directional Couplers and Ring Resonators.
+Van Thourhout .
+Design Trade Offs for Silicon on Insulator Based AWGs for deMultiplexer Applications.
+Maximizing Fabrication and Thermal Tolerances of All Silicon FIR Wavelength Filters.
+IEEE Photonics Technol.
+Silicon Photonics Circuit Design Methods Tools and Challenges.
+Laser Photon.
+An Ultralow Power Athermal Silicon Modulator.
+Cunningham .
+Krishnamoorthy .
+Thermally Tunable Silicon Racetrack Resonators with Ultralow Tuning Power.
+Sub ns Thermal Reconfiguration of Silicon Photonic Devices.
+Measurements of the Refractive Indices and Thermo Optic Coefficients of and SiO Using Microring Resonances.
+Electrooptical Effects in Silicon.
+Georgas .
+Moss .
+Addressing Link Level Design Tradeoffs for Integrated Photonic Interconnects.
+In IEEE Custom Integrated Circuits Conference CICC IEEE pp .
+Compact LowPower Gb WDM Transmitter Based on Silicon Microrings.
+IEEE Photonics .
+Pairing of Microring Based Silicon Photonic Transceivers for Tuning Power Optimization.
+In rd Asia and South Pacific Design Automation Conference ASP DAC IEEE Vol.
+III Si Hybrid MOS Optical Phase Shifter for Si Photonic Integrated Circuits.
+Lightwave Technol.
+Electro Optic Effect in Silicon Nitride.
+Marris Morini .
+Fast Linear Electro Optic Effect in Centrosymmetric Semiconductor.
+Integrated Silicon Nitride Electro Optic Modulators with Atomic Layer Deposited Overlays.
+Large Pockels Effect in Micro and Nanostructured Barium Titanate Integrated on Silicon.
+Integration of BaTiO on Si Using MgO STO Buffer Layers by Molecular Beam Epitaxy.
+Growth .
+Strong Electro Optically Active Lead Free Ferroelectric Integrated on Silicon.
+Connor .
+Fompeyrine .
+Low Loss BaTiO Si Waveguides for Nonlinear Integrated Photonics.
+ACS Photonics .
+Pernice .
+Design of Silicon Integrated Electro Optic Modulator Using Ferroelectric BaTiO Films.
+IEEE Photonics Technol.
+Fompeyrine .
+Hybrid Barium TitanateSilicon Photonics Platform for Ultraefficient Electro Optic Tuning.
+Lightwave Technol.
+Popoff .
+Novel Gbps Electro Optic Pockels Modulator Integrated on an Advanced Si Photonic Platform.
+In IEEE International Electron Devices Meeting IEDM IEEE pp .
+Popoff .
+BaTiO Based Electro Optic Pockels Modulator Monolithically Integrated on an Advanced Silicon Photonics Platform.
+Lightwave Technol.
+Neyts .
+Van Thourhout .
+Nanophotonic Pockels Modulators on Silicon Nitride Platform.
+Integrated Lithium Niobate Electro Optic Modulators Operating at CMOS Compatible Voltages.
+Towner .
+Polarisation Insensitive Si Strip Loaded BaTiO Thin Film Waveguide with Low Propagation Losses.
+Epitaxial Ferroelectric BaTiO Thin Films for Microphotonic Applications.
+Ferroelectric BaTiO Thin Film Optical Waveguide Modulators.
+Appl.
+Integrated Optical Mach Zehnder Modulator Based on Polycrystalline BaTiO .
+Ferroelectric Epitaxial Thin Films for Integrated Optics.
+Krishnamoorthy .
+Low Power and Compact Reconfigurable Multiplexing Devices Based on Silicon Microring Resonators.
+Popoff .
+Microstructure and Ferroelectricity of BaTiO Thin Films on Si for Integrated Photonics.
+Nanotechnology .
+Fompeyrine .
+Controlling Tetragonality and Crystalline Orientation in BaTiO Nano Layers Grown on Si.
+Nanotechnology .
+Switching of Ferroelectric Polarization in Epitaxial BaTiO Films on Silicon without Conducting Bottom Electrode.
+Pm Hybrid Silicon and Lithium Niobate Optical Microring Resonator with Integrated Electrodes.
+DOI acsphotonics.
+ACS Photonics ACS Photonics Article Chen .
+Hybrid Silicon and Lithium Niobate Electro Optical Ring Modulator.
+Ahmed .
+Prather .
+Tunable Hybrid Silicon Nitride and Thin Film Lithium Niobate Electro Optic Microresonator.
+Van Campenhout .
+Van Thourhout .
+OrientationDependent Electro Optical Response of BaTiO on SrTiO Buffered Si Studied via Spectroscopic Ellipsometry.
+Consideration of Poole Frenkel Effect on Electric Conduction in Insulators.
+Appl.
+Molecular Beam Epitaxy Growth of BaTiO Thin Films and Crucial Impact of Oxygen Content Conditions on the Electrical Characteristics.
+Thin Solid Films .
+SpatiallyResolved Imaging of Microprocessor Power SIMP Hotspots in Microprocessors.
+In Thermal and Thermomechanical Proceedings th Intersociety Conference on Phenomena in Electronics Systems .
+Temperature Dependence of the Thermo Optic Coefficient in Crystalline Silicon between Room Temperature and at the Wavelength of Nm.
+Appl.
+Temperature Dependence Analysis of the Thermo Optic Effect in Silicon by Single and Double Oscillator Models.
+Appl.
+Thermo Optic Coefficient of Silicon at Nm and Cryogenic Temperatures.
+Appl.
+Thermal Crosstalk Limits for Silicon Photonic DWDM Interconnects.
+In Optical Interconnects Conference IEEE Vol.
+Fompeyrine .
+Leuthold .
+Integrated Ferroelectric BaTiO Si Plasmonic Modulator for Gbit and Beyond.
+Wilson .
+Higher Order Filter Response in Coupled Microring Resonators.
+IEEE Photonics Technol.
+Transmission and Group Delay of Microring Coupled Resonator Optical Waveguides.
+Ultracompact Optical Buffers on Silicon Chip.
+Photonics .
+Ultra Compact High Order Ring Resonator Filters Using Submicron Silicon Photonic Wires for on Chip Optical Interconnects.
+Ultrathin Silicon Nitride Microring Resonator for Biophotonic Applications at Nm Wavelength.
+Appl.
+Highly Integrated Optical Phased Arrays Photonic Integrated Circuits for Optical Beam Shaping and Beam Steering.
+Nanophotonics .
+Coherent Solid State LIDAR with Silicon Photonic Optical Phased Arrays.
+DOI acsphotonics.
+ACS Photonics

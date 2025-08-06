@@ -1,0 +1,15 @@
+torch
+spacy
+PyMuPDF
+regex  # If you're using 're', this is built-in, but 'regex' is often a better alternative
+transformers
+sentence-transformers
+scikit-learn  # Optional: for evaluation
+datasets 
+beautifulsoup4
+langdetect
+markdown
+pymupdf
+pymupdf4llm
+typing_extensions
+matplotlib

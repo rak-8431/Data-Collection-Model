@@ -1,0 +1,267 @@
+Capacity Limitation and Optimization Strategy for Flexible Point to Multi Point Optical Networks Ji Zhou Haide Wang Liangchuan Li Weiping Liu Changyuan Yu and Zhaohui Li Abstract Point to multi point PtMP optical networks be come the main solutions for network edge applications such as passive optical networks and radio access networks.
+Entropy loading digital subcarrier multiplexing DSCM is the core technology to achieve low latency and approach high capacity for flexible PtMP optical networks.
+However the high peak to average power ratio of the entropy loading DSCM signal limits the power budget and restricts the capacity which can be reduced effectively by clipping operation.
+In this paper we derive the theoretical capacity limitation of the flexible PtMP optical networks based on the entropy loading DSCM signal.
+Meanwhile an optimal clipping ratio for the clipping operation is acquired to approach the highest capacity limitation.
+Based on an accurate clipping noise model under the optimal clipping ratio we establish three dimensional look up table for bit error ratio spectral efficiency and link loss.
+Based on the three dimensional look up table an optimization strategy is proposed to acquire optimal spectral efficiencies for achieving higher capacity of the flexible PtMP optical networks.
+Index Terms Flexible PtMP optical networks theoretical capacity limitation entropy loading DSCM three dimensional look up table optimization strategy.
+NTRODUCTION OINT to multi point PtMP optical networks with hub to leaves architecture become the main solutions for the network edge applications such as optical access networks and optical metro networks .
+Compared to traditional point to point PtP optical networks PtMP optical networks require less optical transceivers thus have lower capital expense CapEx and operating expense OpEx costs .
+In current commercial PtMP optical access networks only time division multiple access TDMA has been widely applied which is statistical multiple access to make full use of bandwidth .
+However the TDMA based PtMP optical networks naturally have high latency which faces the challenge in the latency sensitive scenarios .
+Particularly the low latency requirement becomes stricter and stricter in the future optical networks .
+Manuscript received revised.
+This work was supported in part by the National Natural Science Foundation of China Hong Kong Scholars Program XJ.
+Corresponding authors Ji Zhou and Liangchuan Li mail zhoujijnu.
+Liu are with the Department of Electronic Engineering College of Information Science and Technology Jinan University Guangzhou China.
+Li are with Optical Research Department Huawei Technologies Co Ltd Dongguan China.
+Yu is with the Department of Electronic and Information Engineering The Hong Kong Polytechnic University Hong Kong.
+Li is with the Guangdong Provincial Key Laboratory of Optoelectronic Information Processing Chips and Systems Sun Yat sen University Guangzhou China Owing to the development of coherent optical techniques entropy loading digital subcarrier multiplexing DSCM has been commercially applied in the Gb long haul optical communications .
+Furthermore coherent entropyloading DSCM can implement the revolutionary frequencydivision multiple access FDMA for the PtMP optical networks .
+For the leaves of the PtMP optical networks the FDMA can provide the independent frequency channel to achieve low latency and the entropy loading allocates maximal spectral efficiency to approach high capacity .
+Meanwhile the leaves of FDMA can use relatively lowbandwidth transceiver matching the subcarrier bandwidth but that of TDMA needs whole bandwidth transceiver matching the signal bandwidth.
+Unfortunately the high peak to averagepower ratio PAPR of the entropy loading DSCM signal causes low optical power budget thus limiting the capacity in the peak power constrained PPC PtMP optical networks .
+In this paper the entropy loading digital subcarriers with well matched spectral efficiencies are assigned to the leaves depending on their different link losses which can approach the highest possible capacity for the flexible PtMP optical networks.
+Meanwhile the clipping operation is used to reduce the PAPR of the entropy loading DSCM signal thus increasing the optical power budget and gaining more capacity.
+Furthermore the theoretical capacity limitation and optimization strategy will be investigated which can guide the optimal parameter setting for the flexible PtMP optical networks.
+The main contributions of this paper are as follows The theoretical capacity limitation is derived considering the clipping operation for the flexible PtMP optical networks.
+Meanwhile an optimal clipping ratio is acquired based on the theoretical capacity limitation.
+We establish three dimensional look up table for biterror ratio BER spectral efficiency and link loss and propose an optimization strategy to approach the capacity limitation of the flexible PtMP optical networks.
+The remainder of this paper is organized as follows.
+The capacity limitation for flexible PtMP optical networks is derived in Section II.
+In Section III an optimization strategy for flexible PtMP optical networks is introduced in detail.
+Finally the paper is concluded in Section IV.
+APACITY IMITATION FOR LEXIBLE MP PTICAL ETWORKS Figure shows the schematic diagram of the DSCM based flexible PtMP optical networks.
+At the hub the optical DSCM Fig.
+The schematic diagram of the DSCM based flexible PtMP optical networks with different link losses.
+signal is generated and sent to the leaves.
+The transmitted subcarriers are set to the same power.
+After the optical distribution network ODN the leaves select and detect their corresponding subcarriers by coherent optical detection.
+In the actual situation the optical signals to the different leaves pass the different numbers of optical splitters and different lengths of fiber leading to different link losses.
+Based on the onhand statistic of the deployed PON the maximum difference of the link losses among the leaves is probably larger than dB .
+Therefore the received signal at the different leaves has different power and signal to noise ratio SNR.
+By considering the difference of the leaves we will investigate the theoretical capacity limitation for the DSCM based flexible PtMP optical networks and simultaneously use the clipping operation to increase the capacity.
+At the hub the DSCM signal is generated of which the subcarriers are set to the same average power .
+After the ODN and fiber transmission the th subcarrier is selected and detected by the th leaf.
+The received signal power of the th subcarrier can be defined as Loss DSCM Loss where DSCM is the average power of the DSCM signal.
+is the subcarrier number in the DSCM signal.
+Loss is the link loss of the th subcarrier.
+Assuming that the devices for the leaves have good uniformity all the subcarriers suffer from the white noise with the same power.
+Therefore the SNR of the DSCM signal on th subcarrier is expressed as SNR DSCM Loss where is the variance of the white noise on each subcarrier.
+Obviously the increase of DSCM directly improves the SNR.
+However high PAPR DSCM signal has low average power due to the constrained peak power in the PPC PtMP optical networks.
+The clipping operation can effectively reduce the PAPR of the DSCM signal to increase the average power which can be expressed as Fig.
+The simulation architecture of the flexible PtMP optical networks based on the entropy loading DSCM.
+the clipping operation the frequency domain signal on each subcarrier is expressed as Noise where is the frequency domain signal on each subcarrier before the clipping operation.
+Noise denotes the clipping noise.
+The clipping attenuation can be calculated by DSCM where is the probability distribution function of the DSCM signal.
+Due to the central limit theorem the DSCM signal with enough subcarriers becomes Gaussian distribution with zero mean which can be expressed as DSCM .
+DSCM denotes the function which can be defined as dx.
+Based on the Eqs.
+and the average power of the clipping noise can be calculated by dx DSCM dx DSCM where is the probability distribution of the clipping DSCM signal which can be defined as where is the Dirac delta function with unit impulse.
+In the PPC PtMP optical networks the signal peak is limited to constant value due to the nonuse of expensive optical amplifier.
+The peak amplitude of the clipping DSCM signal is matched to the .
+We define matching coefficient as for the clipping DSCM signal.
+The effective SNR on th subcarrier of the clipping DSCM signal depends on the where is the clipping amplitude.
+The clipping ratio can be defined as log where is equal to DSCM .
+The effective SNR versus the clipping ratio for the subcarriers with different link losses.
+The solid and dashed lines denote the simulation and theoretical results respectively.
+power of the clipping signal clipping noise and white noise which can be calculated by DSCM ESNR .
+Loss Obviously the ESNR depends on the clipping ratio and the link loss .
+When the link loss of the th subcarrier is confirmed there is an optimal clipping ratio to maximize the effective SNR of the th subcarrier.
+The optimal clipping ratios are different among the subcarriers with different link losses.
+Considering the effective SNRs of all the subcarriers an optimal clipping ratio can be obtained to maximize the capacity of the DSCM based flexible PMP network.
+The theoretical capacity limitation of the DSCM based flexible PMP network can be defined as log ESNR where is the bandwidth of one subcarrier.
+The optimal clipping ratio to maximize the capacity can be acquired by Fig.
+The theoretical capacity limitation versus the clipping ratio for the DSCM based flexible PtMP optical networks when the symbol rate per subcarrier is Gbaud.
+same peak amplitude the different losses and the white noise with the same power are added to the signals on the subcarriers for the different leaves.
+At the receiver the frequency downshift and matched filter are used to select the subcarrier and recover the PS QAM signal for each leaf.
+Finally the recovered PS QAM signal is used to estimate the SNR and calculate the BER.
+Figure depicts the effective SNR versus clipping ratio for the subcarriers with different link losses.
+The solid and dashed lines denote the simulation and theoretical results respectively.
+The subcarrier number is set to .
+The losses of the leaves are set to the Loss of .
+The noise power and the peak value are set to and respectively.
+The theoretically effective SNR can be calculated by Eq.
+Obviously the effective SNR obtained by the simulations coincides with the theoretically effective SNR well.
+The effective SNR is improved with the decrease of clipping ratio at the beginning owing to the increasing signal power and then decreased with the decrease of clipping ratio due to the increasing clipping noise.
+There is an optimal clipping ratio to maximize the effective SNR for each subcarrier.
+However the optimal clipping ratios are different among the subcarriers with different losses.
+The theoretical capacity limitation can be calculated by Eq.
+for the flexible PtMP network.
+Meanwhile the optimal clipping ratio can be obtained by Eq.
+to achieve the highest capacity limitation.
+shows the theoretical capacity limitation versus clipping ratio for the DSCM based flexible PtMP optical networks when the symbol rate per subcarrier is Gbaud.
+large clipping ratio is set such as dB the capacity limitation of the DSCM based flexible PtMP optical networks is approximately Gb .
+When the clipping operation is used and the clipping ratio is set to the optimal value of dB the capacity limitation of the DSCM based flexible PtMP optical networks is approximately Gb .
+The capacity limitation of the DSCM based flexible PtMP optical networks with the optimal clipping operation is approximately Gb higher than that of the DSCM based flexible PtMP optical networks without clipping operation.
+When the link losses of the leaves are measured the theoretical results based on Eq.
+can get the optimal clipping ratio to achieve the highest capacity for the DSCM based flexible PtMP optical networks.
+Figure shows the simulation architecture of the flexible PtMP optical networks based on the entropy loading DSCM.
+First of all the SNR of each leaf should be estimated to calculate the spectral efficiency for implementing entropy loading.
+At the transmitter the probabilistic shaping level quadrature amplitude modulation PS QAM for each subcarrier is mapped depending on the calculated spectral efficiency of each leaf.
+After the root raised cosine shaping RRC shaping and frequency upshift the PS QAM modulated subcarriers are multiplexed to generate an entropy loading DSCM signal.
+The clipping operation is applied in the entropy loading DSCM signal to reduce the PAPR.
+After the normalization to the Fig.
+The BERs of the subcarriers for the DSCM based flexible PtMP optical networks without and with the clipping operation.
+PTIMIZATION TRATEGY FOR FLEXIBLE MP PTICAL ETWORKS In this section we will investigate the optimization strategy to increase the capacity of the DSCM based flexible PtMP optical networks.
+three dimensional look up table for BER spectral efficiency and link loss will be established to acquire the spectral efficiencies for the subcarriers with different losses under the same targeted BER.
+Figure depicts the BERs of the subcarriers for the DSCMbased flexible PtMP optical networks without and with the clipping operation.
+When the clipping operation is not employed the spectral efficiencies of the subcarriers are set to the SE of bits symbol depending on the Loss of .
+Under the SE the BER of each subcarrier is on the forward error correction FEC limit with overhead.
+When the clipping operation is used and the clipping ratio is set to optimal dB the BER performance of each subcarrier is much improved particularly the subcarrier with low spectral efficiency.
+To obtain higher capacity the spectral efficiency of each subcarrier can be increased until the BER approaches the FEC limit.
+In this section we will establish three dimensional look up table for the BER spectral efficiency and link loss.
+When the link losses of the leaves and targeted BERs of the subcarriers are confirmed the corresponding spectral efficiency for each subcarrier can be obtained from the three dimensional look up table to achieve the highest capacity for the DSCM based flexible PtMP optical networks.
+For obtaining the three dimensional look up table theoretical BER should be derived considering the white noise and clipping noise.
+The PS QAM signal can be decomposed into independent in phase and quadrature amplitudes which are PS level pulse amplitude modulation PS PAM signals.
+Gray code is applied to generate the PS PAM signals.
+shows the probability density function for the in phase PS PAM of the PS QAM in the clipping entropy loading DSCM signal.
+It demonstrates that the clipping noise does Fig.
+Probability density function PDF of the in phase PS PAM of the PS QAM in the clipping entropy loading DSCM signal.
+The Probability density function of clipping noise on the amplitude of and respectively.
+The red lines denote the fitting curves based on the piecewise power exponential model.
+not coincide with the Gaussian distribution.
+depict the probability density functions of clipping noise on the amplitudes of and respectively.
+Obviously the distributions of the clipping noise on different amplitudes are different.
+The piecewise power exponential model is used to get the accurate fitting curves for the probability density function of the clipping noise on the different amplitudes as the red lines in Figs.
+Based on the piecewise power exponential model the theoretical probability density function of the clipping noise can be defined as where is the amplitudes of for the in phase amplitude of the PS QAM in the clipping entropy loading DSCM signal.
+is the value corresponding to the highest probability near the amplitude of .
+and are the fitting parameters of the signal at the left of while and are the those of the signal at the right of respectively.
+Based on Eq.
+the accurate fitting curves are used to acquire the fitting parameters of and for the theoretical probability density function of the clipping noise.
+Meanwhile to make sure the integral value of is equal to the should be updated by bk Pr where denotes the left and the right parts of the probability density function respectively.
+The theoretical BER can be derived by the joint probability density function based on the probability density functions of the white noise and clipping noise.
+The white noise and clipping noise can be considered as two independent continuous random variables and .
+The white noise coincides with Gaussian distribution and its probability density functions is equal to .
+The probability density functions of the clipping noise is equal to Eq.
+The random variable of combined noise is equal to and its probability density functions can be calculated by Substituting and into Eq.
+the probability density functions can be expressed as bk Fig.
+Three dimensional look up table for BER spectral efficiency SE and link loss under the optimal clipping ratio.
+As shown in Eqs.
+the should be confirmed before calculating the theoretical error ratios of the three bits for the PS PAM signal.
+The relationship between and the average power of the PS QAM signal can be defined as bk The BER of the PS QAM signal is similar to that of the decomposed PS PAM signal.
+For the PS PAM signal the probabilities of the amplitudes are different which can be defined as Pr .
+The theoretical error ratio of the first bit for the PS PAM signal can be calculated by PS QAM .
+Pr where is the Euclidean distance.
+Similarly the theoretical error ratio of the second bit can be calculated by Pr .
+The theoretical error ratio of the third bit can be calculated by Eq.
+where PS QAM is the average power of the PS QAM signal on the subcarrier which can be calculated by DSCM Loss .
+Finally the theoretical BER of the PS QAM signal on the subcarrier can be calculated by .
+For the PS QAM signal the spectral efficiency corresponds to the specific probabilities of the amplitudes.
+As shown in Eqs.
+spectral efficiency and the where is from to .
+Meanwhile as Eq.
+spectral efficiency under given clipping ratio.
+In conclusion the theoretical BER of the PS QAM signal is determined by the Loss and spectral efficiency.
+depicts the three dimensional look up table for BER spectral efficiency and link loss under the optimal clipping ratio for the flexible PtMP optical networks.
+the optimal clipping ratio can be confirmed depending on the link losses of the leaves to achieve the highest capacity limitation of the flexible PtMP optical networks.
+The three dimensional look up table is established by Eq.
+under the optimal clipping ratio.
+As Algorithm Optimization strategy for the capacity of flexible point to multi point optical networks Require Subcarrier number link losses Loss Noise variance Signal power DSCM Targeted BER Maximum spectral efficiency SE max Spectral efficiency updating step size SE Three dimensional look up tables LUT BER SE Loss .
+Ensure Optimal clipping ratio opt and optimal spectral efficiencies SE .
+Calculate the effective SNRs ESNR of the subcarriers by Eq.
+based on subcarrier number link losses Loss noise variance and signal power DSCM .
+Calculate the optimal clipping ratio opt by Eq.
+based on the ESNR .
+Choose the corresponding three dimensional look up table LUT BER SE Loss based on the optimal clipping ratio opt .
+Next the iterative algorithm is used to find the optimal SE based on BER and Loss in LUT .
+Initialize SE max ones for to do Initialize BER by SE Loss in LUT while BER do Update SE Update BER by SE Loss in the LUT end while end for return Optimal clipping ratio opt and optimal spectral efficiencies SE Fig.
+shows the BER of each subcarrier for the DSCM based flexible PtMP optical networks with the clipping operation has large margin compared to the FEC limit.
+Therefore when the targeted BER is set to FEC limit the spectral efficiency can be further improved for each subcarrier based on the threedimensional look up table.
+Algorithm shows the proposed optimization strategy for increasing the capacity of the flexible PtMP optical networks.
+The input of the algorithm includes the subcarrier number link losses Loss noise variance signal power DSCM targeted BER maximum spectral efficiency SE max spectral efficiency updating step size SE and threedimensional look up tables LUT BER SE Loss .
+The first step of the proposed algorithm is to calculate the effective SNRs ESNR of the subcarriers by Eq.
+based on subcarrier number link losses Loss noise variance and signal power DSCM .
+In the second step the optimal clipping ratio opt is calculated by Eq.
+based on the ESNR .
+In the third step the corresponding three dimensional look up table LUT BER SE Loss is chosen based on the optimal clipping ratio opt .
+The last step uses an iterative algorithm to find the optimal SE based on BER and Loss based on the LUT .
+bit symbol for QAM.
+The outer iterations traverse all the subcarriers to find the optimized spectral efficiencies SE .
+In the inner iterations the spectral efficiency Fig.
+The BERs of the subcarriers for the DSCM based flexible PtMP optical networks after improving spectral efficiency by using conventional look up table LUT and new look up table.
+SE is reduced by the step size SE each iteration until the BER updated by SE Loss using the LUT is lower than the targeted BER .
+After outer and inner iterations the optimal spectral efficiencies SE are obtained for all the subcarriers of the flexible PtMP optical network.
+Finally the optimal clipping ratio opt and the optimal spectral efficiencies SE are returned.
+Figure depicts the BERs of the subcarriers for the DSCMbased flexible PtMP optical networks after improving spectral efficiency by using conventional look up table and new look up table.
+For the conventional look up table the clipping noise is assumed to coincide with Gaussian distribution.
+Based on the conventional look up table the spectral efficiencies for the subcarriers are set to bits symbol respectively.
+However the BERs of all the subcarriers cannot be under the targeted FEC limit.
+Thus the assumption of Gaussian distribution is not exact for the clipping noise.
+For the new look up table the clipping noise coincides with the distribution based on Eq.
+When the new look up table in Fig.
+is used the BERs of all the subcarriers are below and close to the targeted FEC limit.
+Therefore the new look up table is more precise than the conventional look up table.
+When the clipping operation is not used the spectral efficiencies for the subcarriers are set to bits symbol respectively.
+The corresponding capacity is approximately .
+GB excluding the FEC overhead for the flexible PtMP optical networks based on Gbaud DSCM signal.
+When the new look up table is employed the spectral efficiencies for the subcarriers are set to bits symbol respectively.
+The corresponding capacity is approximately .
+GB excluding the FEC overhead.
+Using the optimal clipping operation and new look up table the capacity of the DSCM based flexible PtMP optical networks is approximately .
+Gb higher than that without clipping operation which approaches the theoretical result in Section II.
+Thus the optimal clipping operation and new look up table can be used to achieve higher capacity.
+ONCLUSION In this paper we derive the theoretical capacity limitation versus the link losses for the flexible PtMP optical networks based on the entropy loading DSCM signal.
+Meanwhile the clipping operation with the optimal clipping ratio reduces the PAPR of the entropy loading DSCM signal to improve the effective SNR for approaching the highest capacity limit.
+Based on the piecewise power exponential model for the clipping noise we establish three dimensional look up table for bit error ratio spectral efficiency and link loss under the optimal clipping ratio.
+Based on the three dimensional look up table an optimization strategy is proposed to acquire optimal spectral efficiencies for achieving higher capacity of the flexible PtMP optical networks.
+Chi Flexible and adaptive coherent PON for next generation optical access network Optical Fiber Tech nology vol.
+Prilepsky and .
+Turitsyn Multi period Planning in Metro Aggregation Networks using Point to Multipoint Transceivers in IEEE Global Communica tions Conference .
+Prilepsky and .
+Turitsyn Optimized design of filterless horseshoe networks exploiting point to multipoint coherent transceivers Journal of Optical Communications and Networking vol.
+ack .
+Wright .
+Chase .
+Jary .
+Masoud .
+CAPEX savings enabled by point to multipoint coherent pluggable optics using digital subcarrier multiplexing in metro aggregation networks in European Conference on Optical Communications .
+IEEE pp.
+Xu Coherent optics for access from PP to PMP Journal of Optical Communications and Networking vol.
+Lv and .
+Zhu On the Network Planning of Wavelength Switched Optical Networks with PMP Transceivers Journal of Light wave Technology .
+Wong Next generation broadband access networks and technologies Journal of Lightwave Technology vol.
+Effenberger PON standardisation status and future prospects in th European Conference on Optical Communication ECOC .
+van Veen Current TDM PON Technologies in Springer Handbook of Optical Networks .
+Shan The outlook for PON standardization tutorial Journal of Lightwave Technology vol.
+Otaka Solutions for future mobile fronthaul and access network convergence Journal of Light wave Technology vol.
+Caruso and .
+Kuschnerov PON Downstream Scheme Supporting Simultaneously Different ONU Categories IEEE Photonics Technology Letters vol.
+Ranaweera and .
+Wong From to beyond Passive optical network and multi access edge computing integration for latency sensitive applications Optical Fiber Technology vol.
+Fernandez Palacios Toward end to end latency management of network slicing and fronthaul traffic Optical Fiber Technology vol.
+Bonk Evaluating Bandwidth Efficiency and Latency of Scheduling Schemes for Fronthaul over TDM PON in European Conference on Optical Communication ECOC .
+Thomson .
+DSP ASIC design using probabilistic shaping and digital sub carrier multiplexing Journal of Lightwave Technology vol.
+ack .
+Chase .
+Duthel .
+Digital subcarrier multiplexing enabling software configurable optical networks Journal of Lightwave Technology vol.
+Che and .
+Shieh Approaching the capacity of colored SNR optical channels by multicarrier entropy loading Journal of Lightwave Technology vol.
+ack .
+Masoud .
+Duthel .
+Point to multipoint optical networks using coherent digital subcarriers Journal of Lightwave Technology vol.
+First Real time Demonstration of TFDMA Coherent PON using Ultra simple ONUs in Optical Fiber Communication Conference .
+Optica Publishing Group pp.
+Yu and .
+Li FastConvergence Digital Signal Processing for Coherent PON Using Digital SCM Journal of Lightwave Technology vol.
+Hu and .
+Zhuge Point to Multipoint Coherent Architecture with Joint Resource Allocation for BG Fronthaul IEEE Wireless Communi cations vol.
+ack .
+Masoud .
+Chase .
+Digital subcarriers universal technology for next generation optical networks in Optical Fiber Communication Conference .
+Optica Publishing Group pp.
+Yu and .
+Li Record Capacity Reach of band IM DD Optical Systems over Dispersion Uncompensated Links in CLEO Science and Innovations .
+Optica Publishing Group pp.
+Clipping discrete multi tone for peak power constraint IM DD optical systems Science China Information Sciences vol.
+Neves .
+Monteiro ML based Optimization of Geometric Constellation Shaping for Unamplified Coherent Optical Systems in rd International Conference on Transparent Optical Networks ICTON .
+fine granularity flexible rate passive optical networks based on discrete multi tone with PAPR optimization Journal of Optical Communications and Networking vol.
+Neumeyr and .
+Boffi Flexible transmitters based on directly modulated VCSELs for next generation passive optical networks Journal of Optical Communications and Networking vol.

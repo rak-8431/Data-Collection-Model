@@ -1,0 +1,436 @@
+Quantum Limits of Superconducting Photonic Links Their Extension to mm Waves Kevin .
+Nanni and Amir .
+Safavi Naeini Department of Physics Stanford University Stanford California .
+Department of Applied Physics and Ginzton Laboratory Stanford University Stanford California .
+SLAC National Accelerator Laboratory Stanford University Menlo Park California .
+Dated June Photonic addressing of superconducting circuits has been proposed to overcome wiring complexity and heat load challenges but superconducting photonic links suffer from an efficiency noise trade off that limits scalability.
+This trade off arises because increasing power conversion efficiency requires reducing optical power which makes the converted signal susceptible to shot noise.
+We analyze this trade off and find the infidelity of qubit gates driven by photonic signals scales inversely with the number of photons used and therefore the power efficiency of the converter.
+While methods like nonlinear detection or squeezed light could mitigate this effect we consider generating higher frequency electrical signals such as millimeter waves GHz using laser light.
+At these higher frequencies circuits have higher operating temperatures and cooling power budgets.
+We demonstrate an optically driven cryogenic millimeter wave source with power efficiency of that can generate of RF power at GHz with thermal photons of added noise at .
+Using this source we perform frequency domain spectroscopy of superconducting NbTiN resonators at GHz.
+Our results show promising approach to alleviate the efficiency noise constraints on optically driven superconducting circuits while leveraging the benefits of photonic signal delivery.
+Further optimization of power efficiency and noise at high frequencies could make photonic control of superconducting qubits viable at temperatures exceeding .
+INTRODUCTION The field of superconducting quantum computing needs efficient and scalable methods to control and read out qubits.
+Current approaches using attenuated coaxial lines face limitations regarding heat load and wiring complexity as the number of qubits scales toward the millions needed for fault tolerant quantum computing.
+Optically driven microwave devices present an attractive alternative leveraging the low thermal conductivity and large bandwidth of optical fibers to deliver many control signals with minimal heat load.
+In classical applications optically driven techniques for RF signal generation distribution and processing fall under the umbrella of microwave photonics and have been actively investigated .
+In turn the photonic approach for signal distribution was adapted for quantum control and readout of superconducting qubit operating at GHz .
+We begin by evaluating the potential of using modulated lasers and cryogenic photodetection to create microwave drive fields within dilution refrigerator for superconducting qubit systems.
+The current leading approach in terms of power efficiency the ratio between microwave output power and optical input power uses photodiodes to detect modulated laser light.
+Given the small heat budget available at cryogenic temperatures we find that the power efficiency must be improved over the current state of the art to allow for many drive lines.
+While considering the consequences These authors contributed equally to this work.
+edu of improving the power efficiency we encounter fundamental limitation stemming from optical shot noise which makes implementing such approaches while maintaining low noise performance technically challenging.
+As an alternative we consider higher frequency microwave systems which can operate at higher temperatures.
+We find that the equivalent temperature of optically generated microwave radiation decreases as we go to higher frequencies.
+Moreover by operating at higher temperatures where significantly larger heat budget is possible the issues related to shot noise also become more easily surmountable since we can reduce the efficiency of the optical electric conversion.
+Turning our attention to the mm wave regime where progress is being made in superconducting qubit development we construct and characterize an optically driven cryogenic millimeter wave source mm wave or GHz.
+We measure our source power efficiency and noise properties and use it to probe superconducting mm wave circuits .
+Our source consists of one diode laser in the optical band nm high bandwidth electrooptic modulator and high speed photodiode.
+The photodiode is mounted on the stage of dilution refrigerator where the mm waves are generated .
+THE CHALLENGE WITH OPTICAL TO MICROWAVE CONVERSION Suppose we are trying to generate microwave pulses to drive the gate lines of superconducting qubits using laser light.
+For simplicity we use one photodiode per drive line then send an optical signal to each photodiode to generate voltage or current signal that drives each qubit.
+Our goal is to dissipate less than watts of power in total which means that each of photodiode will need to absorb about watts of optical power on average.
+Qubit gates in this architecture are implemented by electrical pulses with duration on the order of seconds.
+This means that each gate pulse will need to be encoded with an optical energy of roughly joules which corresponds to roughly optical photons.
+Optical shot noise would then lead to fluctuations in energy from gate to gate of roughly .
+As we will show below this leads to gate infidelity on the order of few percent.
+In other words quantum fluctuations in the light field fundamentally limit approaches for optically driven microwave control of superconducting systems.
+In the following sections we consider the above example in more detail and consider strategies for improving the prospects for this approach.
+Optical to Electrical Power Conversion Efficiency To understand the performance of optically driven microwave sources we consider system where an optical signal is intensity modulated at the desired frequency and sent onto photodiode to generate microwave signal.
+The optical power is given by opt cos where is the time averaged optical power is the modulation depth and is the modulation frequency.
+When light at sufficiently high frequency opt impinges on photodiode carriers are generated by absorption of photons.
+The photodiode converts this optical signal into an electrical current proportional to the instantaneous optical power.
+If all the incident photons are detected by the generation of carrier of charge then we achieve responsivity opt .
+at nm where is the electron charge is the reduced Planck constant and opt is the optical frequency.
+The observed responsivity may be modified by the quantum efficiency and gain of internal or external amplification processes giving .
+The instantaneous photocurrent generated by the photodiode is given by RP opt .
+When this photocurrent is sent into microwave transmission line with characteristic impedance the resulting average microwave power at the modulation frequency is .
+The power efficiency defined as the ratio of microwave power output to optical power input is then .
+The maximum number of drive lines and thus qubits is limited by cooling power of the environment and can be written as cool qubit op cool op where cool is the cooling power of the environment that the qubits are thermalized to op is the optical power required to perform qubit operation state preparation gate operation etc.
+and op is the corresponding mi crowave power.
+Considering the watts of cooling power available in the state of the art dilution refrigerators the analysis above suggests that at most qubits can have their gate lines optically driven with unamplified photodiodes before deleterious effects of heating begin to dominate.
+This limit highlights the need for improved power efficiency to scale to the larger numbers of physical qubits that fault tolerant quantum computing requires.
+Shot Noise in Optically Generated Electrical Signals Noise and fluctuations in the optically generated electrical signals may strongly affect the quantum systems we intend to control.
+fundamental source of noise is the shot noise of the detected optical field which we encapsulate using an effective photon noise occupation at the microwave frequency eff .
+This effective noise occupation represents the number of thermal noise photons that would produce the same current fluctuations as the optically generated shot noise.
+The double sided shot noise current spectral density is II shot noise RP .
+We convert this to an effective photon noise occupation by comparing it to the quantum current noise spectral density of thermal source II thermal where is given by the Bose Einstein distribution.
+In this expression represents the thermal fluctuations due to operation at temperature above absolute zero.
+The broad shot noise background is then indistinguishable over small fractional bandwidth around frequency from operation at an elevated temperature with an effective occupation number .
+eff RP As expected increased optical power responsivity and circuit impedance all lead to higher effective occupation number and noise temperature.
+Higher frequencies tends to reduce the effective occupation number since the occupation number for fixed noise temperature goes with increasing frequency.
+Quantum Noise Limit of Qubit Gate Fidelity Due to Shot Noise in the optical field affects not only the environment eff but also qubit control.
+Consider an ideal twolevel system with transitions driven by an electric field or voltage .
+We assume this voltage is generated from detected optical signal with power opt modulated at the qubit transition frequency.
+The voltage is proportional to the optical power where is the pulse shape for performing the gate.
+In simplified model the Rabi frequency is proportional to making the qubit rotation given by the pulse area proportional to the integrated optical power and therefore the total number of optical photons in the pulse opttot .
+Assuming that we want to perform an gate using coherent laser with no other technical noise present there will be relative uncertainty in this area proportional to opttot leading to gate error see Appendix .
+opttot QNL Responsivity FIG.
+This plot shows the efficiency noise trade off.
+The solid blue line is the maximum number of qubits Eq.
+the red long dashed line is the quantum noise limited gate error Eq.
+and the yellow short dashed line is the corresponding optical power required to perform the gate Eq.
+in units of microwatts.
+To create this plot we use cool .
+THz gate ns and .
+The outlined markers are the operating parameters for typical band photodiode responsivity .
+The unoutlined markers are for system with increased responsivity .
+Assume for moment that novel detector technologies with improved responsivity are possible and can be implemented in scalable way.
+In Figure we plot the number of qubits Eq.
+red long dashed line and the optical power to perform an gate yellow short dashed line as the photodiode responsivity is increased.
+Note that the optical power needed to perform an gate is computed by .
+Efficiency Noise Trade Off Sections II and II reveal that we face fundamental trade off between power efficiency and noise Improving the power conversion efficiency reduces the number of optical photons opttot required to perform given gate and therefore increases the gate infidelity caused by photon number fluctuations.
+Strategies for Improvement .
+Improving efficiency responsivity and impedance Our first challenge is improving efficiency so that more qubits can be optically addressed given limited heat budget.
+by integrating high impedance resonators or transformers with the photodiodes.
+These approaches have similar effects so we only consider increases in total responsivity .
+RZ ate where is the qubit Rabi frequency per volt gate is the gate duration and GR is the total responsivity see Appendix .
+The plot shows trade off between the required optical power to perform the gate and the gate error reminiscent of the shot noise limit in optical measurements.
+lead to excess noise or power consumption.
+For reference pulses used to perform single qubit gates on superconducting qubits require average microwave powers ranging between and watts at the device for durations on the order of seconds .
+Reducing fluctuations by nonlinear detection or intensity squeezed light Other strategies are needed to increase the number of drives while keeping the gate errors low.
+by operating beyond the saturation power of the detector.
+In this regime fluctuations of photon number around certain value have smaller effect.
+Alternatively intensity squeezed light could be used as driving field while using standard square law response detectors.
+Here QNL where is the amount of squeezing.
+Generating driving fields by coherent optical to microwave conversion An alternate approach which in principle has no shotnoise is to use quantum transducer such as an optomechanical transducer to convert an incoming optical field coherently into microwave field via beam splitter interaction.
+Such converters are under development to realize quantum connectivity between superconducting quantum machines .
+Quantum efficiencies on the order of unity have been demonstrated in several platforms .
+unity conversion efficiency would correspond to power efficiency on the order of opt for microwave systems.
+However this efficiency only takes into account the power in the sideband.
+The process would need to be mediated by much stronger optical pump field likely larger than the sideband.
+This means that the overall power conversion efficiency would be at best in this approach.
+Average microwave powers of watts are typical for gate lines which would correspond to an incoming optical power of watts.
+To realize the targeted microwatt of heating which enables single gate line all optical losses including absorption scattering and fiber to chip losses would need to be below which is beyond the reach of current photonic technology.
+Prospects for increased RF frequency Now we consider different perspective on opticallydriven electrical signals at cryogenic temperatures.
+The expression for the power efficiency can be written in terms of the added noise from shot noise eff .
+opt In other words if we increase from GHz microwaves to GHz mm waves for fixed eff our power efficiency increases by factor of .
+At the same time the comparative advantage of optically driving mm wave systems are accentuated by two additional factors The cost and complexity of cryogenic mm wave wiring and related components are significantly higher than that for microwave systems so the simplicity of routing and multiplexing signals on optical fibers is attractive for scalability.
+In dilution refrigerator the cooling power cool is proportional to stg where stg is the stage temperature.
+This scaling means that much larger cooling power is available cool watts qubit stg .
+Together these three factors lower noise high mm wave wiring cost and complexity and the ability to operate at higher temperatures with greater cooling power make optical driving at higher RF frequencies an attractive prospect in terms of its future scaling potential.
+While the efficiency noise trade off still exists at higher frequencies it is less pronounced due to the increased cooling power.
+So in this work we focus our effort in building and characterizing an optically driven millimeter wave source inside of dilution refrigerator.
+In the following sections we provide details on the cryogenic photogeneration of mm wave signals and using these signals to probe superconducting mm wave resonator.
+Principle of Operation Our goal is to build mm wave source that generates RF power by mixing two coherent optical fields with different frequencies on high speed photodiode HSPD in environment.
+To characterize the source and measure superconducting mm wave circuits we attach an adapter that converts the RF signals from the coaxial output of the HSPD into rectangular waveguide.
+We do this because rectangular waveguides have lower loss than coaxial cables at mm wave frequencies .
+Figure illustrates the spectrum at the HSPD input and waveguide output emphasizing that the output spectral bandwidth set by the cutoff frequency of the rectangular waveguide and bandwidth of the HSPD.
+Schematic of our optically driven source.
+The blue arrow represents the optical path and the black arrow represents coaxial mm wave path.
+The double black line indicates waveguide mm wave path.
+The bottom left graph blue shading shows the power spectral density of two optical tones impinging onto the high speed photodiode HSPD.
+The bottom right graph red shading shows the power spectral density at the output of the coax to waveguide adapter.
+The black dashed line is the response of the HSPD and the gold dashed line shows the waveguide response.
+Cryogenic Power and Noise Characterization By mounting the HSPD band harmonic mixer and cryogenically calibrated zero bias GaAs mm wave detector in dilution refrigerator Bluefors LD we characterized the signal power and broadband noise power generated by the source.
+Figure shows schematic of our setup which we used to characterize both quantities.
+To generate the mm waves we modulated laser with QPSK electro optic modulator Fujitsu FTMEX driven by signal generator SG Keysight ED.
+We null biased the EOM with bias controller BC Plugtech MBC IQ to maximize power in the first order sidebands.
+From the output of the EOM the modulated light was amplified by an Erbiumdoped fiber amplifier EDFA and sent into the dilution fridge via optical fiber to the HSPD on the stage.
+From here the mm wave signal is generated and sent to one of two paths used in separate cooldowns as shown in Figure .
+We used the first path labeled to measure the generated mm wave power and the second path labeled to measure the noise power spectral density and mm wave superconducting circuits.
+To characterize the mm wave power generated by the source we drove the null biased EOM at GHz so that the first order sidebands would generate an GHz signal.
+After the sidebands mixed on the HSPD the mmwave signal continued through inch long stainless steel mm coaxial cable RF Coax VMMSB to mm to WR adapter Eravant then through WR waveguide adapter Eravant.
+After the WR adapter the signal is detected by zero bias GaAs band detector MMW DET Pacific Millimeter Products WDH SP which we calibrated at cryogenic temper Optical Power mW Optical Power mW FIG.
+GHz power at red and at .
+blue measured using path .
+The solid points indicate data while the dashed lines are quadratic fits.
+Error bars indicate standard deviation.
+GHz added thermal photons as function of optical power at .
+measured using path in separate cooldown.
+The solid black line with square markers shows the expected noise level assuming we are limited by shot noise.
+It is plotted using Equation given .
+Schematic of the measurement set up.
+The blue lines indicate the optical signal path the black single lines denote the mm wave signal path connected by mm coaxial cables the double black lines show mm wave paths connected by rectangular waveguides and the red lines indicate the microwave signal path.
+atures see Appendix .
+Using this setup we measured the mm wave power as function of optical power shown in Figure .
+We performed the optical power sweep at room temperature red data and cryogenic temperatures blue data using voltage controlled optical attenuator VOA.
+During these measurements we observed no appreciable heating of the dilution refrigerator stages see Appendix .
+Since we measured the mm wave power after the WR tapered transition the insertion loss of the components before are included in our observations.
+The total insertion loss from the output of the HSPD to the input of the detector by where is the total insertion loss as function of RF frequency and temperature and is fit parameter to the function ax used to fit the power data in Figure .
+This equation compares the coefficients of the measured data to the expected quadratic relationship discussed in Section II and Section III .
+If there were no insertion loss between the output of the HSPD and the mm wave detector then the HSPD transfer function.
+Insertion loss estimates from HSPD output to mmwave detector.
+Table shows the measured HSPD responsivity the fit parameter and the total insertion loss estimates for two different temperatures.
+We find that the responsivity changes as function of temperature which we attribute to thermal effects introducing misalignment to the optical fiber photodiode interface .
+The dB difference in insertion loss is attributed to the increased electrical conductivity of the RF cables and waveguides at .
+We find minimal change in the HSPD bandwidth from room temperature down to cryogenic temperatures in these measurements.
+We provide further details on our room temperature HSPD characterization in Appendix .
+In separate measurement we investigate the broadband noise generated by the source using path .
+After the WR to WR transition the signal was routed through standard WR waveguide section DUT.
+Afterwards we send the signal into the detection chain.
+The detection chain consists of mm wave low noise amplifier MMW LNA Low Noise Factory LNC WB with cryogenic isolators ISO MicroHarmonics FRC before and after the amplifier.
+The waveguide section that joins the first isolator and the MMW LNA is stainless steel to avoid thermal short between the and stage.
+After the second isolator we connect harmonic mixer HM MI WAVE to diplexer DP MiniCircuits ZDSS GG .
+To measure the GHz signal we mix it down using the HM to an IF frequency of MHz and measure the power spectral density on real time spectrum analyzer RSA as function of optical power.
+We drive the harmonic mixer at LO RF IF .
+GHz where is the harmonic factor for the mixer SG Keysight ED.
+From these measurements we can calibrate the total power gain of the detection chain tot .
+and measure the single sided MHz noise power spectral density PSD ss IF in watts per hertz.
+The total detection gain relates the measured IF power to the generated mm wave power IF tot RF .
+The solid blue circles in Figure denote the effective thermal photon number at GHz as function of optical power.
+We calculate this by converting the measured single sided MHz noise PSD to doublesided GHz noise PSD II ds RF ss IF tot with .
+To convert this to eff we use eff II ds RF where GHz.
+The measured noise scales nonlinearly with optical power which we fit with ax where .
+photons and photons.
+This suggests the presence of excess noise in our measurements .
+Moreover we plot the expected noise level in Figure assuming we are limited only by shot noise with the solid black and square markers.
+We observe that the measured noise is about an order of magnitude higher than would be expected in quantum limited setting.
+For the theory plot we have assumed responsivity of .
+which we measured at .
+The minimum and maximum measured GHz noise power is equivalent to min eff for .
+mW of optical power and max eff for .
+mW of optical power see Appendix .
+SUPERCONDUCTING MILLIMETER WAVE CIRCUITS We fabricated superconducting mm wave circuits and characterized them using the source.
+These circuits are quarter wave resonators made from nm thick NbTiN sputtered onto thick sapphire substrate STAR Cryogenics.
+microscope image of the resonators is shown in Figure .
+We pattern the device using photolithography and etch using Chlorine based reactive ion etch.
+Figure and show the final dimensions of the device chip and how it is packaged into WR rectangular waveguide respectively.
+The copper holder secures the chip so that the normal vector of the NbTiN plane is parallel to the broad wall of the rectangular waveguide.
+This ensures that the fundamental TE mode of the waveguide can sufficiently couple to the dipole moment of the superconducting electrodes driving the resonators.
+In these measurements we used path shown in Figure with the DUT now being the packaged chip.
+DUT Because the maximum output frequency of our signal generator was GHz SG we used the second order sidebands of the modulated light to generate the frequencies necessary to characterize the cavities.
+In this scheme to cover the band GHz the modulation frequencies must be between GHz and GHz.
+So if we drive null biased EOM at we generate sidebands and where is the laser carrier frequency.
+This generates RF beat tones at the output of the HSPD at where the desired signal is RF .
+Our system highest cutoff frequency is due to the WR waveguide at GHz.
+For the frequencies of interest and are always below the cutoff so only and propagate.
+After the desired mm wave frequency is generated it is guided to the device and down converted to fixed intermediate frequency IF using the harmonic mixer by driving it at local oscillator LO frequency LO as explained in Section III .
+Because the IF frequency is fixed the relationship between the EO modulation frequency and the LO frequency is IF RF Nf LO .
+To perform mm wave spectroscopy we adjust and LO accordingly SG and SG frequencies respectively.
+Note that it is possible to do this process with only one signal generator instead of two by building an additional RF amplification chain see Appendix .
+In selecting the harmonic mixer drive frequency in this way we ensure that the measured power spectral density has no component from the leakage.
+Figure shows the result of the frequency domain spectroscopy.
+We expect an asymmetric Lorentzian line shape in these measurements due to mismatched input and output impedances as seen from the resonator .
+We measure four different cavities with different electrode lengths to vary the resonance frequency.
+Figure shows zoomed in portion of the lowest frequency cavity and corresponding Lorentzian fit.
+From the fit we can deduce the external quality factor to be and the internal quality factor to be .
+CONCLUSION Controlling large numbers of superconducting qubits is rapidly becoming one of the major challenges in scaling up nascent quantum computers to the scales required for fault tolerant algorithms.
+Optical interconnects have been proposed as solution yet we find that these approaches present an efficiency noise trade off that make them challenge to use at millikelvin temperatures.
+Moving to higher temperatures and higher frequencies may alleviate some of these constraints.
+As proof of principle we demonstrate and characterize cryogenic optically driven mm wave source.
+We used this source to perform frequency domain spectroscopy of superconducting resonators in the band GHz.
+Additionally we measured the mm wave power generated and broadband noise characteristics of the source as Frequency GHz FIG.
+Optical microscope image of the nm thick NbTiN cavities.
+The gap between the electrodes is and the lengths of the electrodes from left to right are .
+graphic indicating the in plane dimensions of the double side polished sapphire substrate on which the cavities are fabricated.
+graphic of the packaging of the full device.
+The sapphire die is glued inside of custom holder establishing fin line geometry.
+Frequency domain spectroscopy of all the cavities using the optically driven source.
+Zoom in on the lowest frequency mode where GHz and .
+The inset shows measurements taken while warming up the cryostat.
+We observe clear signature of superconducting to normal phase transition.
+function of optical power in environment.
+Operating the source with roughly mW of modulated optical power modulated we were able to generate at GHz with about photons of added noise.
+We also observed that the measured noise had nonlinear dependence with increasing optical power indicating the presence of excess noise which we expect can be reduced mm To MMW LNA From HSPD Frequency GHz by using lower noise optical driving circuit.
+Besides qubit control these sources may be more suitable in other applications of quantum technologies such as serving as pumps to drive parametric processes in superconducting mm wave circuits for frequency conversion amplification and quantum sensing .
+would like to acknowledge Yudan Guo and Nathan Lee for helpful discussions.
+acknowledges useful conversations with Florent Lecocq John Teufel Scott Diddams Frank Quinlan Mohammad Mirhosseini and Oskar Painter.
+gratefully acknowledges support from the Natural Sciences and Engineering Research Council of Canada NSERC.
+Part of this work was performed at the Stanford Nano Shared Facilities SNSF and Stanford Nanofabrication Facility SNF supported by the National Science Foundation under award ECCS .
+Supported in part by the Department of Energy Contract No.
+Appendix Derivation of Qubit Gate Error Due to Shot Noise In this section we sketch the relationship between qubit gate error and shot noise as discussed in Section II .
+For general rotation about the axis of the Bloch sphere we can write cos sin where is the identity operator and is the Pauli operator.
+We are interested in what an imperfect pulse would do to the ground state .
+If we let with and neglect terms we obtain the relation .
+So the error probability is we can write the rotation angle as where xy zp denotes the Rabi frequency per volt and where is the drive voltage and is dimensionless envelope function.
+Here xy and are the capacitance of the qubit to the microwave drive line and total capacitance respectively.
+Also zp where qubit is the impedance of the transmon.
+Now suppose the pulse is generated by modulating coherent optical light impinging on photodiode mounted in the dilution refrigerator.
+Then we can write PD RP opt totopt gate where is the characteristic impedance of the environment of which the photodiode is coupled and totopt is the total number of optical photons in the pulse.
+Here we assume the envelope function is rectangular with unit height and width gate .
+The gate angle can be written as opt totopt .
+Because we are utilizing coherent optical drive we know that totopt opt totopt .
+In the case of pulse the target angle is implying totopt opt .
+So we have totopt Therefore using Equation the probability of an error occurring after pulse using optically driven techniques is error .
+totopt To plot Figure we used xy .
+fF qubit GHz and gate ns.
+These numbers give .
+Appendix Cryogenic Calibration of band Detector In order to measure the power output of our opticallydriven source benchmarked mm wave diode power detector at cryogenic temperatures.
+We purchased GaAs zero bias diode detector from Pacific Millimeterwave Products and characterized its sensitivity at and at .
+The sensitivity at cryogenic temperatures was characterized in three steps Assume the room temperature sensitivity of the detector and measure the error .
+This error probability is the probability that we measure given that we prepared and is equal to the probability that we measure given that we prepared .
+Now consider the two level system driven by an electric field or voltage like in the case of transmon qubit coupled to an XY drive line.
+By selecting the microwave drive frequency and phase carefully we can coherently control the qubit so that we can generate rotations about the axis of angle .
+In this case power of our mm wave frequency extender Measure the insertion loss of the test setup at and at Put the detector at known location in the setup and measure the sensitivity at .
+The detector datasheet tells us the sensitivity as function of frequency and the square law saturation power.
+At we measured the power of our mm wave frequency extender as function of frequency.
+Additionally we varied the attenuation level going to the detector using variable WR attenuator at each frequency.
+Figure shows the result of this measurement.
+The light blue data shows the power at the extender output port after removing the effect of the attenuation.
+The black line shows typical frequency extender response.
+Output power of the VDI WR VNAX as function of frequency measured by the mm wave detector from Pacific Millimeter Products PMP.
+The blue points show the measured power while the black line shows typical output power spectrum from generic data sheet VDI.
+Sensitivity of the zero bias GaAs diode detector at red and .
+The black line shows the datasheet for the detector sensitivity from PMP.
+We built symmetric rectangular waveguide setup so that we can measure the insertion loss as function of temperature.
+By symmetric we mean that we use the same components at the input and output of the measurement chain.
+Then at the symmetric point we assume half of the measured insertion loss has been ac cumulated.
+We built this setup in Montana Instruments cryostat.
+After characterizing the insertion loss we install the mm wave detector at the symmetric point.
+Then we perform the power and frequency measurements as before.
+Figure shows the result of these measurements.
+The blue data is the sensitivity measured at base temperature.
+The red data shows the measured sensitivity at room temperature and the light grey line is the data sheet sensitivity.
+In the main text we use the sensitivity at GHz mV mW to deduce the output power generated by the optically driven source.
+Note this method only works if we are beating the first order sidebands because the mm wave spectrum has no other frequency components.
+Appendix Harmonic Mixer Gain and Noise Figure Estimates As depicted in Figure the detection chain includes cryogenic low noise mm wave amplifier LNF LNC WB harmonic mixer MI WAVE and cryogenic microwave low noise amplifier LNF LNC.
+The amplifiers respective data sheet values are tabulated in Table II.
+TABLE II.
+Cryogenic gain and noise figure for the mm wave and microwave low noise amplifiers.
+We note that microwave power and the mm wave power are directly proportional MHz tot GHz .
+We measure tot .
+or .
+Therefore the harmonic figure conversion gain is no more than tot mm wave .
+or .
+Using the Friis formula for cascaded noise we write the total noise figure of the detection chain To estimate the mixer noise factor tot SNR in SNR out .
+In experiment we determined SNR out by recording the noise and signal power on the RSA.
+For mW we obtain SNR out .
+or .
+The input SNR is determined by the input signal power and the total input noise power.
+We assume the input noise power is composed of Johnson Nyquist noise and shot noise.
+For mW the shot noise power is .
+nW and the thermal noise power is .
+nW where we used the bandwidth .
+GHz defined by the lower cut off frequency of the WR rectangular waveguide and by the dB bandwidth of the HSPD.
+The signal power is GHz .
+tot mmw mixer mmw mixer where denotes the noise factor of each respective component and is the gain.
+Noise factor is defined as the ratio of the input SNR and the output SNR in SNR out .
+For us the input of the detection chain is the output port of the HSPD and the output of the detection chain is the input of the RSA.
+The data sheet provides values for the gain and noise factor of each of the cryogenic low noise amplifiers so we can solve for the mixer noise factor mixer mmw tot mmw .
+mixer Therefore the input SNR is SNR in or .
+dB and the total noise factor is tot .
+or .
+Finally we compute the mixer noise factor using the Friisformula as dB.
+Appendix Same LO fixed IF SLFI Measurement In the main text we explained the readout chain for the noise measurement and the superconducting cavity measurement.
+In those measurements we used two different signal generators SG and SG see Figure .
+One signal generator is to drive the electro optic modulator and the other is to drive the harmonic mixer.
+In this section we describe how to use just one signal generator for both the mm wave generation and readout we are calling this SLFI same LO fixed IF alluding to the fact that the same local oscillator LO is being used for the signal up conversion and down conversion so that the intermediate frequency IF is fixed.
+This can also be seen as type of superheterodyne scheme.
+We built an up conversion setup to control the optical sidebands generated by the modulator.
+The local oscillator LO signal is generated by an analog signal generator Keysight ED kHz GHz at frequency LO GHz.
+The LO is split to feed both an IQ mixer Marki microwave IQ and the harmonic mixer for down conversion MI WAVE .
+We use IF signals at IF MHz from an arbitrary waveform generator Rigol DG MHz as the IQ input with optimized phase and amplitude such that the RF output of the IQ mixer is dominated by single up converted sideband.
+The RF signal at RF LO IF is then amplified Mini Circuits ZX LN frequencydoubled Mini Circuits ZXF and amplified Mini Circuits ZX again before the electrooptic modulator.
+The electro optic modulator Fujitsu FTMEX operates in the null biased mode where we are using the second order sidebands to generate the mm wave signal.
+This null biased setting is controlled by modulator bias controller PlugTech MBC IQ .
+beam splitter after the modulator provides feedback for the bias controller.
+The output of the beam splitter is amplified by an erbium doped fiber amplifier EDFA FiberPrime EDFA before entering the dilution refrigerator.
+Because of the frequency limits of the microwave components we used the second order sidebands from the modulator to generate the mm wave signal used for the device characterization.
+As result the mm wave frequency mmw RF .
+The output noise is sent through circulator Microharmonics FRC mm wave cryogenic low noise amplifier Low Noise Factory LNFLNC WB and to the harmonic mixer.
+We use the same LO for the down conversion at harmonic number .
+The resulting IF signal at the output of the harmonic mixer is IF MHz.
+We record the output sig Frequency GHz FIG.
+Schematic of the SLFI setup.
+Note most of the setup is similar to what is shown in Figure with the exception of the driver block.
+The purpose of the driver block is to use the same source to drive the EOM and the downconverting harmonic mixer.
+measurement of the same superconducting cavity is shown in Figure except with the SLFI setup.
+nal power using spectrum analyzer Rohde Schwarz FSW.
+As we sweep the LO frequency the mm wave frequency sweeps across the mm wave resonators without affecting the output signal frequency.
+Appendix Dilution Fridge Stage Heating In Sections II and III we describe operating the source in dilution refrigerator.
+Below we show plot of the dilution fridge Bluefors LD stage temperatures while we were conducting the base temperature power sweeps shown in Figure blue data.
+We observe no stage heating correlated with our measurements.
+We do not Driver observe fluctuations in the MXC temperature because the thermometer reading stayed below its mK threshold.
+Time HHMM Oct Time HHMM Oct Time HHMM Oct FIG.
+Temperatures of the stages in the dilution refrigerator while conducting source power sweeps.
+The MXC value did not change throughout the measurement indicating that the MXC temperature reading did not go above mK.
+Zoomed in data of the stage.
+Zoomed in data of the Still stage.
+Appendix High Speed Photodiode Characterization As the HSPD II XPDVR VF FA is critical component in our optically driven mm wave source we built an experimental setup to benchmark its properties.
+Figure shows schematic of the setup.
+At room temperature two lasers were combined at beam splitter and then sent to the HSPD.
+The output of the HSPD was routed to one of two mm wave receivers via mm coaxial cable.
+Subsequently the receiver down converted the mm wave signal to approximately GHz.
+We then recorded the power spectral density using real time spectrum analyzer RSA Rhode Schwarz as function of the laser detuning which changes the RF frequency.
+The results of this measurement are shown in Figure .
+We found the dB bandwidth to be dB GHz.
+Figure shows diagram of the two mm wave receivers we used.
+One uses band frequency extension module Virginia Diodes WR VNAX and the other uses band harmonic mixer MI WAVE .
+We built these two receivers because we were interested in comparing their performance at room temperature before mounting one of them in the dilution refrigerator.
+Figure shows that these two receivers agree relatively well at room temperature.
+However the harmonic mixer conversion loss varies with frequency leading to inconsistent output power.
+Due to the harmonic mixer lower power consumption and smaller size no DC bias in we selected it to be mounted in the dilution refrigerator for cryogenic measurements Section III Section IV .
+To investigate the HSPD responsivity as function of temperature we mounted it inside cryostat Montana Instruments.
+To simplify the cryogenic setup we measured beat frequencies in the microwave frequency range directly on the RSA to stay well within the photodiode bandwidth as indicated in Figure .
+Figure shows the measurement of DC and RF responsivity as function of temperature.
+We performed an optical power sweep for each data point by varying voltagecontrolled optical attenuator VOA.
+We recorded the DC photocurrent and RF power spectral density at each attenuation setting and temperature.
+The DC and RF responsivities show dB extra insertion loss in environment.
+Notably this insertion loss is recoverable as the responsivity curves show no signs of hysteresis denoted by the warmup and cooldown labels in Figure .
+This indicates that there is no permanent damage due to the temperature cycling.
+We attribute the responsivity drop to extra insertion loss due to the thermal contraction and expansion effect at the optical fiber photodiode interface .
+Schematic of the room temperature high speed photodiode measurement setup.
+The blue lines indicate the optical signal path the black single lines denote the mm wave signal path connected by mm coaxial cables the double black lines show mm wave paths connected by rectangular waveguides and the red lines indicate the microwave signal path.
+Note two output paths are coming from the HSPD.
+The mm wave signal path is used at room temperature and the microwave signal path is used when the HSPD is mounted in the cryostat at .
+The mm wave receiver is subdivided into two sections highlighted in blue and red corresponding to blue and red data in Figure .
+On the left the mm wave receiver uses Virginia Diodes WR VNAX to mix down the signal.
+On the right the receiver uses an MI WAVE band Harmonic Mixer.
+Magnitude response of the photodiode as function of frequency at room temperature.
+The data are normalized to the maximum measured power.
+We see drop in the response at the lower frequencies due to the banded nature of the WR VNAX.
+At higher frequencies we see roll off due to combination of the HSPD bandwidth mixing electronics response and insertion loss of coaxial cables.
+DC and RF responsivity normalized to their respective room temperature values as function of temperature.
+Capmany and .
+Novak Microwave photonics combines two worlds Nature photonics .
+Payne and Shillue Photonic techniques for local oscillator generation and distribution in millimeter wave radio astronomy in International Topical Meeting on Mi crowave Photonics IEEE pp.
+Delfyett Millimeter wave generation in an optoelectronic oscillator using an ultrahigh finesse etalon as photonic filter Journal of lightwave technology .
+Su and .
+Vasilakos survey of millimeter wave communications mmwave for opportunities and challenges Wireless Networks .
+Ohlckers Evaluation of InGaAs InP photodiode for high speed operation at International Journal of Metrology and Quality Engineering .
+GHz plasmonic machzehnder modulator enabling sub THz microwave photonics Apl Photonics .
+Miller Attojoule optoelectronics for low energy information processing and communications Journal of Lightwave Technology .
+Capmany Integrated microwave photonics Nature photonics .
+Zhu and .
+Wang Integrated lithium niobate photonic millimeter wave radar Tech.
+Photonic chip based low noise microwave oscillator Nature .
+Integrated optical frequency division for microwave and mmwave generation Nature .
+Teufel Control and readout of superconducting qubit using photonic link Nature .
+Optical transmission of microwave control signal towards largescale superconducting quantum computing Optics Express .
+Mauskopf Initial design of band superconducting kinetic inductance qubit IEEE Transactions on Applied Superconductivity .
+Simon and .
+Schuster Improved coherence in optically defined niobium trilayer junction qubits Physical Review Applied .
+Simon and .
+Schuster Superconducting Qubits Above GHz Operat ing over mK Tech.
+Snively .
+Nanni and .
+Safavi Naeini Towards millimeter wave based quantum networks in th International Conference on In frared Millimeter and Terahertz Waves IRMMW THz IEEE pp.
+Snively .
+Nanni and .
+Safavi Naeini Development of millimeter wave transducer for quantum networks in th Interna tional Conference on Infrared Millimeter and Terahertz Waves IRMMW THz IEEE pp.
+Simon and .
+Schuster Millimeter wave four wave mixing via kinetic inductance for quantum devices Physical Review Applied .
+Wey and .
+Bowers Cryogenic performance of highspeed gainas inp photodiode Journal of Lightwave Technology .
+Lazareff and .
+Navarrini Photonic local oscillator operating at for mm band sis astronomical heterodyne receiver array in Joint nd International Conference on Infrared and Millimeter Waves and the th International Conference on Terahertz Electronics IEEE pp.
+Oliver quantum engineer guide to superconducting qubits Applied Physics Reviews .
+Schoelkopf Introduction to quantum noise measurement and amplification Reviews of Modern Physics .
+Wallraff Engineering cryogenic setups for qubit scale superconducting circuit systems EPJ Quantum Technology .
+Painter Nonclassical microwaveoptical photon pair generation with chip scale transducer Nature Physics .
+Witmer and .
+SafaviNaeini Optically heralded microwave photon addition Nature Physics .
+Regal and .
+Lehnert Superconducting qubit readout via low backaction electro optic transduction Nature .
+Tang Microwave optical quantum frequency conversion Optica .
+Schwefel Coherent conversion between microwave and optical photonsan overview of physical implementations Advanced Quantum Technologies .
+Urmey .
+Regal Optomechanical ground state cooling in continuous and efficient electro optic transducer Physical Review .
+Yan and .
+Zhu High efficiency coherent microwave to optics conversion via off resonant scattering Nature Photonics .
+Hease .
+Qiu and .
+Fink Quantum enabled operation of microwave optical interface Nature communications .
+Niinikoski Theoretical models for the cooling power and base temperature of dilution refrigerators Journal of Low Temperature Physics .
+Ambran Theoretical analysis of noise in erbium doped fiber amplifier IEEE Journal of Quantum Electronics .
+Pechal and .
+Safavi Naeini Millimeter wave interconnects for microwave frequency quantum machines Physical Review .
+Simon Quantumenabled millimetre wave to optical transduction using neutral atoms Nature .
+Day Operation of kinetic inductance travelling wave parametric amplifiers at millimetre wavelengths Superconductor Science and Technology .
+Pla Strong Microwave Squeezing Above Tesla and Kelvin Tech.
+Girvin and .
+Schoelkopf Cavity quantum electrodynamics for superconducting electrical circuits An architecture for quantum computation Phys.
+In comparison the frequency extender has larger footprint and higher power demand in.

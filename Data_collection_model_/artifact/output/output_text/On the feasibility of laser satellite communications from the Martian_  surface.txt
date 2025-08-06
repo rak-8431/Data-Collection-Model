@@ -1,0 +1,306 @@
+On the feasibility of laser satellite communications from the Martian surface Eva Fernandez Rodriguez Zachary .
+Overzier Netherlands Organisation for Applied Scientific Research TNO The Netherlands TU Delft Civil Engineering and Geosciences The Netherlands TNO Leiden Observatory Leiden University The Netherlands Abstract Free space optical FSO communication using lasers is rapidly developing field in telecommunications that can offer advantages over traditional radio frequency technology.
+For example optical laser links may allow transmissions at far higher data rates require less operating power and smaller systems and have smaller risk of interception.
+In recent years FSO laser links have been demonstrated tested or integrated in range of environments and scenarios.
+These include FSO links for terrestrial communication between ground stations and cube sats in low Earth orbit between ground and satellite in lunar orbit as part of scientific or commercial space relay networks and deep space communications beyond the moon.
+The possibility of FSO links from and to the surface of Mars could be natural extension of these developments.
+In this paper we evaluate some effects of the Martian atmosphere on the propagation of optical communication links with an emphasis on the impact of dust on the total link budget.
+We use the output of the Mars Climate Database to generate maps of the dust optical depth for standard Mars climatology as well as for warm dusty atmosphere.
+These dust optical depths are then extrapolated to wavelength of and translated into total slant path optical depths to calculate link budgets and availability statistics for link between the surface and satellite in sun synchronous orbit.
+The outcomes of this study are relevant to potential future missions to Mars that may require laser communications to or from its surface.
+For example the results could be used to constrain the design of communication terminals suitable to the Mars environment or to assess the link performance as function of ground station location.
+Introduction Free space optical FSO communication using lasers is rapidly developing field in telecommunications that can offer advantages over traditional radio frequency technology.
+For example optical laser links may allow transmissions at far higher data rates require less operating power and smaller systems have far smaller risk of interception and could also be used to relay information between antennas without direct line of sight while maintaining low latency.
+In recent years several technology demonstrators have tested FSO laser links in range of environments and scenarios.
+These included FSO links for terrestrial communication between ground stations and low earth orbit TeraByte Infrared Delivery TBIRD between ground and satellite in lunar orbit Lunar Laser Communication Demonstration LLCD as part of space relay networks between ground and for example the International Space Station Integrated Low Earth Orbit LCRD User Modem and Amplifier Optical Communications Terminal ILLUMA using the Laser Communications Relay Demonstration LCRD and deep space communications beyond the moon such as the Deep Space Optical Communication DSOC project .
+In the future highdefinition direct to Earth laser communications are planned for the Orion crew vehicle on the lunar surface Orion Artemis II Optical Communications System OO .
+FSO links from and to the surface of Mars could be natural extrapolation of these developments.
+presented first review of parameters of interest to the optical channel modeling on Mars based on data derived from the Viking and Mariner missions.
+That paper anticipated the use of NdYAG laser at for which ample optical imaging at obtained by the Viking Orbiters and Landers could be used to provide initial assessments of atmospheric transmission and blurring.
+summary of that work followed by small review of more recent work that provides much more detail will be presented in Sect.
+Rowland and Fernandez Rodrguez explored possible network architectures that would allow communication from the Martian surface to orbit including possible relay options during extreme dust storms.
+In this paper we will continue on that theme by exploring optical channel modeling and link budgets under variety of scenarios and dust conditions.
+The structure of this paper is as follows.
+In Sect.
+the data source used for the analysis is discussed Sect.
+outlines the methodology for evaluating the link budget performancer Sect.
+describes the different scenarios considered in the study and Sects.
+and include the results and conclusions respectively.
+Atmospheric modeling General description An early global overview of atmospheric conditions and optical depth measurements was given by which is summarized here.
+Due to the thinness of the Martian atmosphere the scattering by atmospheric molecules is negligible optical depth .
+Molecular absorption is dominated by the same bands as on Earth although they are weak overall due to the thinness of the atmosphere.
+CO is relatively strong and is th International Astronautical Congress IAC Milan Italy October relatively weak in accordance with their atmospheric proportions Table .
+Table Comparison of atmospheric compositions of Earth and Mars.
+Molecule Earth wet Mars CO Ar CO ppm The attenuation on Mars is dominated by aerosol scattering in the form of dust clouds fog and haze.
+Taking all these effects together the optical depth data derived from images toward the Sun and Phobos from the landing sites of Viking .
+and .
+showed .
+over large fraction of the year which was linked to the existence of global dust storms.
+The minimum found was .
+presumably due to local dust particle haze while peaks of lasting from several days to many tens of days are also present.
+Single day and strong seasonal variations were found linked to the North Polar Hood NPH system of white clouds that develops from Summer to Spring.
+The NPH can extend down to .
+and is smaller or absent during dust storms.
+They are found at the edge of the South Polar Cap and at the lower .
+latitudes especially at Perihelion.
+Global storms last tens of days from Spring to Summer in the .
+They are caused by solar heating that magnifies local dust storms.
+In orbit imaging found few percent of Mars covered in cloud or fog and about in haze.
+In the same season the .
+is generally cloudier than the .
+and cloud coverage in the .
+increases towards the higher latitudes.
+The thick clouds do not occur at high latitudes .
+and .
+during late Autumn Winter and not at mid latitudes in the .
+during early Winter.
+The typical clouds have .
+which is similar to Earth cirrus clouds.
+Optically thick clouds frequently occur in the form of seasonal and CO clouds and polar hood haze in the Tharsis Bulge on the NW.
+flank of large volcanoes and in fields of cellular clouds .
+of the Western Marineris Valley during Summer.
+Isolated clouds include lee clouds downwind volcanoes wave clouds not linked to surface features and CO cirrus .
+Optically thick hazes of dust or ice also occur.
+diurnal variation of .
+is associ ated with fog which disappears during the hours after Sunrise.
+Thick fog can be found at the bottom of craters mostly in the .
+and in Spring Summer.
+Using data at and nm from the Imager for Mars Pathfinder found slight increases in the blue opacity during mornings while the longer wavelength opacities were stable during the day.
+This was interpreted as having more small particles in the morning that Rayleigh scatter the blue light.
+Because smaller particles tend to be suspended in an atmosphere longer than larger particles it was deemed unlikely that the increased blue opacity is due to smaller dust particles.
+However the data is consistent with small water ice aerosols sizes less than about .
+clouds above the dust layer have been seen by the Hubble Space Telescope .
+conclude that these water ice th International Astronautical Congress IAC Milan Italy October particles are responsible for an optical depth increase of .
+at blue wavelengths while they have no effect in the red.
+Summarizing these results the gaseous atmosphere has negligible impact on the total transmission while haze dust or fog clouds dominate the optical depth with background values of few tenths under normal conditions to in the case of dust storms or thick clouds.
+Because clouds have limited occur rence tend to be highly localized and only add limited opacity long ward of we focus here on the opacity contribution due to dust only.
+Mars Climate Database The Mars climate database MCD is database of meteorological fields that describe the Martian atmosphere.
+These fields are derived from numerical simulations of the Martian atmosphere performed using the Mars planetary climate model Mars PCM general circulation model GCM and are validated using observational data.
+The observational data covers dust climatology of more than decade of Martian years and is derived from measurements obtained through TES Thermal Emission Spectrometer onboard the Mars Global Surveyor launched in THEMIS THermal Emission Imaging System onboard the Mars Odyssey launched in MCS Mars Climate Sounder onboard the Mars Reconnaissance Orbiter launched in and MERs Mars Exploration Rovers instruments .
+The MCD includes mean and statistical values of parameters that impact the performance of free space optical communications such as atmospheric temperature and pressure as well as dust water vapor and ice content values.
+Dust loading of the atmosphere is particularly relevant for FSO performance due to its impact on the optical depth of the atmosphere.
+Mars during global dust storm .
+All scenarios include the option of solar minimum average or maximum Extreme UltraViolet EUV forcings.
+In this regard the MCD provides daily and monthly mean values of parameters relevant for FSO communications assessment including the mean dust column visible optical depth above surface.
+This value is provided as measurement from the local surface to the top of the atmosphere at wavelength of .
+Optical turbulence It is well known that laser beam propagating through the Earth atmosphere experiences scintillation as consequence of optical turbulence.
+This turbulence is due to minute gradients in the local air temperature that affect the density and hence the optical refractive index.
+In this section we will show that for most practical purposes optical turbulence is negligible on Mars .
+In the so called Rytov approximation scintillation of laser beam is described by .
+th International Astronautical Congress IAC Milan Italy October where is the length of the propagation path and the refractive index structure constant an expression for the strength of the turbulence.
+Values for on Earth at the surface typically range from to corresponding to very low to strong turbulence.
+For the investigation presented in this paper an important question concerns the value of on Mars.
+The refractive index of the Martian atmosphere is much smaller than that of Earth.
+Taking into account the differences in atmospheric pressure and temperature at the surface between Earth hPa and Mars Pa and as well as the different atmospheric compositions the refractive index on Mars is about lower than that on Earth.
+As result the value for is substantially lower as well.
+For zero humidity common expression is aL .
+is the outer scale of turbulence is reference pressure at the surface is the ratio of the gas constant to the molar isobaric heat capacity is the potential temperature and is altitude.
+The constant has value of .
+for air and .
+for the dry Martian atmosphere .
+The ratio is for Earth and for Mars .
+aL and assuming that Mars Earth see we expect that Mars Earth.
+This implies optical turbulence strengths on Mars of for the full range of values experienced on Earth.
+We therefore neglect the optical turbulence in this analysis.
+Methodology The goal of this paper is to understand the conditions and parameters that would enable FSO communications through the Mars atmosphere.
+We consider two main scenarios.
+The first scenario assumes an FSO link between ground station located on the Martian surface and an orbiting satellite.
+In this scenario we perform planet wide link budget analysis under set of climatology conditions retrieved from the MCD.
+The second scenario we will consider assumes an FSO link between ground station at fixed location and various short range communications across the surface or to airborne vehicles.
+The scenarios are described in more detail in Sect.
+Dust opacity at In this paper we will assume that the broad band dust opacity as determined at wavelengths shorter than can be extrapolated to the FSO wavelength th International Astronautical Congress IAC Milan Italy October of .
+We convert the optical depth results at provided by the MCD to following the Angstrom power law .
+We use an Angstrom exponent of .
+based on the average value for sol from such that .
+In values ranging from .
+are also cited however this variation has only small effect on the calculation of due to the similarity between the two wavelengths.
+Therefore the specific choice of is not considered critical for the results presented in this paper.
+Link budget The Martian atmosphere is very thin and it presents much smaller volume than the atmosphere on Earth.
+However the properties of the atmosphere are modified by highly fluctuating amounts of suspended dust carried by winds establishing dust as one of the main drivers of Martian climatology.
+The characteristics of Martian climatology are incorporated into the calculation of atmospheric losses in the link budget with dust optical losses identified as the main contributor to these losses.
+The link budget calculation used in this paper is given by Eq.
+This is simplification of the standard FSO scenario as we will only consider the primary gains and losses of hypothetical system with rx and tx being the received and transmitted powers rx and tx the received and transmitted gains and fs and atm the free space and atmospheric losses.
+represents the link margin given the sensitivity of the receiver as expressed by the difference between the power received and the minimum power required for transfer of the signal.
+Loss contributions In scenarios where the transmitter and receiver are separated by long distances one of the primary losses to consider in the link budget calculation is the FSO path loss fs log where is the laser wavelength and the slant range between transmitter and receiver.
+Atmospheric attenuation is also an important source of losses.
+As described in Sect.
+the dust optical depth is typically the dominant factor of attenuation on Mars.
+The atmospheric loss in terms of the optical depth is given by atm log th International Astronautical Congress IAC Milan Italy October Figure For dates in months at the Curiosity landing site in the warm scenario of the MCD from km altitude at local solar time left dust effective radius middle dust mass mixing ratio right estimated optical depth est .
+where represents the wavelength dependent atmospheric attenuation coefficient integrated along the path of transmission dl.
+In this paper we will use the optical depths determined for different levels of dust activity on Mars as extracted from the MCD.
+Further details on the optical depth profiles used are given in Sect.
+Gain contributions The antenna transmission gain is typically calculated from the divergence angle of the transmitted beam as follows tx log while the receiver antenna gain is defined by its aperture size .
+rx log Optical depth profile parametrisation Dust optical depth is only provided by the MCD in the form of the integrated value of for column from the surface of Mars to the top of the atmosphere.
+Therefore it cannot be readily applied to slant paths to an orbiting satellite or to shorter paths between transmitter and receiver closer to the surface.
+For more flexible analysis of possible optical link paths we have made parametrisation of the vertical dust profile through the atmosphere.
+We assume that the dust mass mixing ratio profile as retrieved from the MCD correlates exactly with the vertical optical depth profile.
+Then cumulative profile can be estimated by scaling it with the normalised mass mixing ratio profile.
+th International Astronautical Congress IAC Milan Italy October shows the dust effective radius and mass mixing ratios for dates defined by solar longitude in months being defined as covering of in the MCD in the warm scenario of the MCD as well as the cumulative value of optical depth est .
+from the surface to km as derived from the monthly mean dust column visible optical depth from the MCD at the Curiosity landing site using the mass mixing ratio method.
+As can be seen in Fig.
+while the effective radius of the dust is fairly constant on some dates up to the thickest part of the atmosphere this is not always the case.
+There will thus be wavelength dependent effects on the optical depths that change with height.
+Currently this is reserved for future work.
+Slant path calculation This paper considers two methods to calculate the slant path optical depth from the vertical profiles we extract from the MCD.
+We will show below that the results obtained using these two methods are quite comparable.
+Through air mass scaling First we can simply make the approximation that the normal to slant path optical depths are related by the air mass factor.
+This ratio is given by Eq.
+where corresponds to the slant angle cos .
+This approximation is valid for angles of that are not too large .
+the satellite makes with the zenith directly overhead the ground station.
+Through optical depth profile parametrisation The cumulative vertical optical depth profiles that we have obtained as described in Sect.
+can also be used to calculate optical depths along slant path as illustrated in Fig.
+Our method consists of the following threedimensional spatial coordinates are calculated along path from the ground station to the transmitter.
+At each altitude the slant path intersects specific vertical profile of optical depth as calculated using the dust mass mixing ratio method described above.
+these points are indicated by profile etc.
+At the altitude where the link intercepts the profile we take the vertical resolution used to calculate for that profile and scale it using the correction factor in Eq.
+then recalculate for that part of the link path based on the longer slant increment resolution.
+We then sum all the values of to calculate an estimated slant optical depth est .
+th International Astronautical Congress IAC Milan Italy October Profile Slant profile Figure Illustration of the algorithm in Eq.
+used to calculate optical depths along slant paths through the atmosphere using the MCD data.
+Scenarios The scenarios considered in this study were developed after comprehensive assessment of both past and current Mars missions paired with forwardthinking consideration of the unique obstacles that human settlement on the planet may encounter.
+Having in mind the needs of future missions and human settlements on Mars the definition of scenarios has been divided into two categories atmospheric dust and operational scenarios.
+The atmospheric dust scenarios explore the impact of different dust concentrations on optical communications capabilities considering satellite transmitting to fixed ground station.
+The operational scenarios consider different configurations of transmitter and receiver for single dusty scenario.
+Atmospheric dust scenarios Atmospheric dust scenario results are determined for monthly averages of months for the entire surface of Mars.
+Months are chosen to cover the relatively clean northern summer to autumn months and the dustier northern winter months thus giving representation of variety of conditions on Mars.
+Values of monthly mean dust column visible optical depth here labelled to specify the vertical column value are extracted for grid of latitude longitude cells the resolution of the MCD.
+We then calculated the maximum possible slant angle before the link margin eq.
+falls below dB for est .
+calculated using the correction in eq.
+The results consider configuration where satellite transmitter with an orbit altitude of km above the Martian aeroid sends optical data to ground station receiver on the surface of Mars.
+We also calculate statistics regarding how frequently the link margin of dB is exceeded both spatially across the planet see Fig.
+and in time for specific sites of interest see Fig.
+The specific sites considered were the Phoenix landing site Green Valley Vastitas Borealis as it lies in the northern polar region and provides an example of site in relatively clean non dusty region of Mars th International Astronautical Congress IAC Milan Italy October the Hellas Planitia plain within the large Hellas impact crater which is associated with consistently high dust concentrations throughout the year the Curiosity landing site Bradbury Landing Gale crater as it lies on the boundary between the dusty northern plains and the southern highlands.
+The two different atmospheric scenarios analysed in this paper differ by their dust conditions.
+The dust condition characteristics are represented in the MCD through the climatology and warm scenarios described below.
+no planet encircling global dust storm.
+This scenario is for average solar EUV conditions.
+Warm this corresponds to dusty atmosphere conditions where dust opacity at given location is set to the maximum observed and further increased by except during global dust storm.
+This scenario also assumes thermosphere under maximum solar EUV conditions.
+The MCD also offers global dust storm scenario but this was not considered in this study.
+The dust optical depths are generally so large in this scenario that the link margin threshold is never met across almost the entire planet even when the satellite is at zenith.
+Alternative possibilities for optical communications under such extreme conditions could be an interesting topic for future research.
+Operational scenarios The operational scenarios include different possibilities for links between ground station on the Martian surface and transmitters flying overhead at different altitudes.
+This is done to observe the performance of the link in three possible mission scenarios conveniently spaced in altitude.
+We apply the two slant path models described in Sect.
+to calculate at each slant angle.
+In the case of the air mass scaling model Sect.
+we calculate the initial vertical column value of at the altitude considered in each scenario by applying the optical depth profile parameterisation described in Sect.
+to the entire atmospheric profile and then sum only the increments of up to the altitude of the transmitter to get the column optical depth for the dust from the ground station to the transmitter at zenith.
+In the case of the optical depth profile parameterisation of the slant path the increments of are calculated as the link intercepts each profile.
+Satellite to ground Sun synchronous orbits with heights between and km have been used in different missions such as Mars Global Surveyor MGS Mars Odyssey and Mars Reconnaissance Orbiter MRO.
+In this orbit type the orbital plane precesses with nearly the same period as the planet solar orbit which can be beneficial when the instruments onboard the satellite depend on certain angle of solar illumination on the surface .
+th International Astronautical Congress IAC Milan Italy October Foreseeing the need of high throughput to download data from instruments onboard satellites in Martian orbits an architecture using optical communications can be considered.
+In this scenario the optical link is set between the surface of Mars and satellite orbiting the planet in sun synchronous orbit SSO with an altitude of km above the Mars aeroid where the satellite passes directly over the ground station on the surface of Mars during its orbit.
+Balloon to ground High altitude balloons could be utilised for optical communications on Mars as they are capable of flying above the densest part of the atmosphere and large fraction of the depth of relatively dusty atmosphere reducing attenuation in the link budget.
+The concept of using balloon to act as rely between ground station and satellite on Mars was explored in .
+In this paper we consider the scenario of ground station receiving from balloon operating at km above the Mars areoid identified in as being an equivalent operating altitude in terms of atmospheric density to the maximum altitude of stratospheric balloons on Earth.
+Helicopter to ground NASA Ingenuity Mars helicopter demonstrated the feasibility of helicopters as platform for planetary exploration by operating in the extreme conditions of the Martian atmosphere low density higher radiation environment limited power supply etc.
+and even performing operational flights as scout for the Perseverance rover .
+In typical flight on Mars Ingenuity would reach height of metres travelling horizontal distance of few hundred metres.
+On the th of October Ingenuity achieved its maximum height of metres .
+The values reached by Ingenuity serve as reference for feasibility considerations in future missions to Mars.
+In this study we consider helicopter travelling at metres altitude to measure the performance of the FSO link with moving object in the densest part of the atmosphere.
+Results and discussion This section includes the results obtained for the different scenarios previously defined in Sect.
+Table includes the values for the common parameters when calculating the link budget for the different configurations with the exception of the receiver and transmitter efficiencies that were both set to .
+Table Common parameters for the link budget scenarios.
+Parameter Value Wavelength Receiver antenna diameter mm Transmitter beam divergence rad Transmitted power mW Required power dBm th International Astronautical Congress IAC Milan Italy October For the receiver part of the system we use values from the Optical Ground Station OGS at TNO location in The Hague Netherlands.
+We use the receiver antenna diameter for this OGS mm from .
+Small satellite requirements were considered for the transmitter.
+This is reflected in the relatively low transmitted power of mW set for the experiments as well as the transmitted beam divergence inspired by the corresponding on orbit value on the TBIRD laser communications CubeSat based mission .
+Atmospheric dust scenarios In Figs.
+and left columns we show the monthly mean dust column optical depth as retrieved from the MCD for the climatology Fig.
+and warm scenarios Fig.
+In the right columns of the corresponding figures we show the maximum slant angles achieved by satellite in SSO transmitting to ground station located at each grid cell on the map max .
+The maximum slant angle is calculated as angle beyond which the link margin exceeds maximum permissible value of dB calculated using the air mass model described in Sect.
+at zenith.
+Maximum slant path angles closer to imply that optical transmission is feasible even when passing through the thickest possible atmosphere owing to the low dust optical depths in certain region and month.
+In both scenarios it is possible to distinguish areas of high dust optical depth that align with regions with depressions in the terrain where the dust could be accumulating.
+During the climatology scenario optical communications are possible across the entire planet albeit with variations in max .
+In the warm scenario the values of dust optical depth are typically higher than in the climatology scenario.
+The white grid cells in Fig.
+indicate regions in which the link budget cannot be closed even with satellite at zenith making FSO communications impossible at that location in that month.
+This situation primarily occurs during the winter months in the northern plains when the dust concentration is highest as well as in Hellas Planitia throughout the year.
+In the polar regions there is seasonal shift for both the climatology and warm scenarios but the optical depth remains low throughout the year.
+In the northern lowlands dust tends to build up over the course of the months considered as the northern hemisphere transitions from summer to winter.
+In both scenarios the mountainous Tharsis Rise region remains largely free of dust and consequentially the link margin remains low allowing for relatively large max .
+and present the information from the maps shown in Figs.
+and in the form of frequency distributions for the entire planet and at specific sites of interest respectively over an entire year considering only at zenith .
+The distributions correlate well with the link margin values throughout the year save for the additional small effect of the altitude of the ground station causing an additional variation of the FSO path loss Eq.
+When is low the received power calculated in the link budget is relatively high resulting in link margins over the dB threshold.
+These margins indicate that optical communications are feasible.
+However when increases the re th International Astronautical Congress IAC Milan Italy October ceived power becomes attenuated and the margins fall below the threshold for feasible communications.
+the differences in the dust attenuations between the climatology and warm scenarios are readily apparent.
+However this difference only has significant impact on link margin in the autumn and winter months of the northern hemisphere approximately months and month .
+In other months almost all locations on Mars have margins above the threshold at zenith.
+However the difference between the two scenarios is more apparent in other months when considering slant paths as in Figs.
+and .
+shows the frequency of and link margin values per day throughout an entire year for the climatology and warm scenarios for the Phoenix and Curiosity landing sites and for site in Hellas Planitia.
+The relatively clean atmosphere at the Phoenix landing site leads to lower and thus higher received power with successful link budget closure throughout the year even in the warm scenario.
+In the Curiosity and Hellas Planitia sites the frequency of days with insufficient link margins at zenith are less distinct even though the Hellas Planitia is dustier as margin values at the Curiosity landing site are still below the threshold.
+The number of days out of total solar days with link margins below dB for each site are given in Table .
+Table Total number of days with link margins at zenith below the threshold of dB.
+Site Scenario Total days Phoenix Climatology Phoenix Warm Curiosity Climatology Curiosity Warm Hellas Planitia Climatology Hellas Planitia Warm Operational scenarios The results obtained for the scenarios described in Sect.
+are included in Fig.
+The three scenarios for satellite balloon and helicopter were calculated considering the warm MCD scenario for both the air mass model Sect.
+and the optical depth profile parameterisation model Sect.
+The link lengths for the satellite and balloon scenarios are extended vs.
+their height above the aeroid to account for the altitude of the Curiosity site km below aeroid.
+shows both slant optical depth and received power for each of the three operational scenarios with link between the transmitter and ground station at the Curiosity landing site.
+As the slant angle increases as the link travels further through the densest part of the atmosphere which extends up to around km following our parameterisation based on the dust mass mixing ratio as can be seen in Fig.
+This leads to consequent decrease in .
+This trend is the same in all three scenarios with only the magnitude of losses varying significantly.
+The curves obtained for the optical depth profile parameterisation in Fig.
+are less smooth compared to those for the air mass model for all operational th International Astronautical Congress IAC Milan Italy October scenarios.
+This is likely because of the variations in the dust mass mixing ratio with altitude see Fig.
+while the air mass model depends on the smoothly varying cos .
+The results obtained for the link analyses made for each of the operational scenarios are provided in Tables and .
+These tables list the gains losses and outputs for the satellite balloon and helicopter to ground station links respectively.
+Table Altitude above aeroid and surface as defned for each sceni ario.
+Scenario Altitude Satellite to Ground Station km adj.
+to km Balloon to Ground Station km adj.
+to km Helicopter to Ground Station adj.
+adjusted Table Link analysis results for the satellite to ground scenario considering slant angle equal to zero.
+Parameter dB dBm Gains Transmitter gain Receiver gain Losses Transmitter efficiency Atmospheric transmission loss Free space loss Receiver efficiency Outputs Received power Margin Table Link analysis results for the balloon to ground scenario considering slant angle equal to zero.
+Parameter dB dBm Gains Transmitter gain Receiver gain Losses Transmitter efficiency Atmospheric transmission loss Free space loss Receiver efficiency Outputs Received power Margin th International Astronautical Congress IAC Milan Italy October Table Link analysis results for helicopter to ground scenario considering slant angle equal to zero.
+Parameter dB dBm Gains Transmitter gain Receiver gain Losses Transmitter efficiency Atmospheric transmission loss .
+Free space loss Receiver efficiency Outputs Received power Margin Conclusions In this paper we investigated the feasibility of FSO laser communications on Mars using laser at and assuming different dust and operational scenarios.
+Due to the negligible impact of the atmosphere itself on the total transmission we focused on the dominant effect of the dust optical depths on the link losses.
+We also neglected the impact of clouds and other hydrometeors.
+We presented an algorithm to estimate the vertical optical depth profile based on vertical profiles of the dust mass mixing ratio from the MCD.
+This model enables an alternative estimate of the optical depth expected along slant path.
+Although we did not take into account the changes in optical depth expected from the changing particle size distributions with altitude we compared our results with simple air mass based estimate finding similar results.
+We use the direction dependent optical depth models to analyse communication links to transmitters at three different altitudes and at different slant angles.
+We conclude that global dust storms as in the dust storm scenario of the MCD are characterised by extremely high opacity which does not allow for optical link closure.
+In the case of dusty conditions the warm scenario the optical links are still sometimes significantly degraded making large areas of the planet unfeasible for FSO communications.
+During the cleaner conditions predicted by the climatology scenario as well as during the cleaner months of the warm scenario optical links are feasible across most of the planet.
+Our results show that site selection is key consideration for the deployment of FSO communications on Mars.
+Sites such as Hellas Planitia which accumulate high dust concentrations throughout the year are particularly unsuitable for an optical link.
+However even the Curiosity landing site suffers from significant degradation in link margin during dusty conditions.
+Therefore the less dusty high altitude or polar regions of Mars would prove more suitable for siting ground station.
+However for the context of future Mars mission it is important to highlight that even in these less dusty regions the link margin would still fall short of the threshold during global dust storm.
+Therefore it th International Astronautical Congress IAC Milan Italy October Figure Results for the climatology scenario from months .
+Left panel MCD monthly mean dust column visible optical depth above the surface .
+Right panel Maximum slant angle allowed between ground station and satellite assuming minimum acceptable margin of dB max calculated using the air mass scaling model Sect.
+The Hellas Planitia and the Phoenix and Curiosity landing sites are marked on the map.
+th International Astronautical Congress IAC Milan Italy October Figure Results for the warm scenario from months .
+Left panel MCD monthly mean dust column visible optical depth above surface .
+Right panel Maximum slant angle allowed between ground station and satellite assuming minimum acceptable margin of dB max calculated using the air mass scaling model Sect.
+The Hellas Planitia and the Phoenix and Curiosity landing sites are marked on the map.
+th International Astronautical Congress IAC Milan Italy October Figure Frequency distributions of monthly mean dust column visible optical depth above surface left and link margin right including both the climatology blue and warm orange scenarios.
+The red dashed line marks the threshold of dB margin on the link budget needed to allow communications between transmitter and receiver.
+th International Astronautical Congress IAC Milan Italy October Figure Frequency distributions of daily mean dust column visible optical depth above surface left and link margin right for the Phoenix top panels and Curiosity middle panels landing sites and Hellas Planitia bottom panels for one year duration.
+The results are given for both the climatology blue and warm orange scenarios.
+The red dashed line marks the threshold of dB margin on the link budget needed to allow communications between transmitter and receiver.
+Figure Optical depth top panels and received power bottom panels versus slant range for month and local solar time at the Curiosity landing site in the warm scenario.
+Left to right panels show the satellite to ground station GS balloon to GS and helicopter to GS scenarios.
+The values at zenith correspond to the and rx calculations using the vertical monthly mean dust column visible optical depth above the surface as retrieved from the MCD dashed line.
+Different curves indicate the results obtained using the air mass model blue and the optical depth profile parametrisation model orange for calculations of along slant path see .
+th International Astronautical Congress IAC Milan Italy October would be necessary to have robust communications fallback in case of global storm such as radio communications or local data storage for transmission when conditions improve.
+High altitude relay stations operating above the dust would also be interesting to consider.
+In future work we intend to improve the characterization of the dust optical depth as function of altitude and slant angle by accounting for variations in dust effective radius with altitude.
+Transmission modeling as function of wavelength is also needed in order to select optimal laser wavelengths and obtain more precise optical depth data.
+Inclusion of wider range of conditions at the surface and in the atmosphere haze fog and clouds as well as global dust storms and other important factors such as sky radiance levels and jitter motions would also be important to obtain complete picture of FSO communication on Mars.
+Finally an accurate understanding of the atmospheric losses on the link budget will allow for an optimization of the design requirements for the optical laser communication terminals needed at the ground station and in orbit.
+Acknowledgements The MCD database is developed at Laboratoire de eteorologie Dynamique du CNRS Paris France in collaboration with LATMOS Paris France the Open University UK the Oxford University UK and the Instituto de Astrofsica de Andalucia Spain with support from the European Space Agency ESA and the Centre National Etudes Spatiales CNES.

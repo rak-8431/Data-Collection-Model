@@ -1,0 +1,349 @@
+Draft version June Typeset using TEX default style in AASTeX The Energy Budget in the Jet of High frequency Peaked BL Lacertae Objects .
+Kang Department of Physics Yunnan Normal University Kunming Yunnan People Republic of China College of Physics and Information Engineering Zhaotong University Zhaotong People Republic of China School of Physics and Electrical Engineering Liupanshui Normal University Liupanshui Guizhou People Republic of China ABSTRACT Energy equipartition and the energy budget in the jet are import issues for the radiation mechanism of blazars.
+Early work predominantly concentrated on flat spectrum radio quasars and limited number of BL Lacertae objects BL Lacs.
+In this paper we compile high frequency peaked BL Lac objects HBLs based on the catalog of active galactic nuclei LAC DR from Fermi LAT and employ JetSet to fit the spectral energy distributions SEDs of these HBLs in the framework of the one zone lepton model.
+We aim to determine whether the energy budget is reasonable and whether the energy equipartition is satisfied in HBLs.
+The results of the statistical analysis suggest that SEDs of HBLs can be reproduced well by using the one zone lepton model however it cannot achieve the energy equalization and the relativistic electron energy density is far greater than the magnetic field energy density the majority of the HBLs are located in the cool Syn rad and log .
+are established.
+These relations indicate that most of the energy of HBLs is stored in the population of low energy electrons.
+Keywords Blazars BL Lacertae objects INTRODUCTION Active galactic nuclei AGNs are some of the most mumerous extragalactic objects in astronomy among which blazars are an extreme subclass of radio loud AGNs that exhibit extreme properties such as rapid variability high luminosity and high polarization Wills et al.
+The equivalent width EW of optical emission lines divides blazars into flat spectrum radio quasars FSRQs and BL Lacertae BL Lac objects where FSRQs have strong broad emission lines EW and BL Lac objects have weak or no broad emission lines EW Urry Padovani .
+Although the two subclasses exhibit numerous observational similarities disparities in the characteristics of broad emission line imply distinct physical mechanisms underlying the production of these lines.
+The multiwavelength spectral energy distributions SEDs of the blazars show typical double hump structure Inoue Takahara Abdo et al.
+The low energy hump extends from the radio to the ray band and its origin is effectively accounted for by synchrotron Syn mechanisms.
+On the other hand the high energy hump is in the MeV TeV energy range.
+However the mechanism that produces the high energy hump is an outstanding issue.
+The causes of this hump could be inverse Compton scattering of relativistic electrons either on synchrotron photons Corresponding author .
+Synchrotron Self Compton SSC Maraschi et al.
+or on other photon groups external Compton EC Dermer Schlickeiser Sikora et al.
+There are noticeable obvious differences in the frequency of low energy peaks in the SEDs distribution of BL Lac objects.
+Many authors Tavecchio et al.
+have found that the SEDs of BL Lac objects appears to accord with pure SSC model especially for HBLs.
+The formation mechanism of relativistic jet in AGNs is still mystery and many proposed models discuss jet formation.
+At present the two most mature theories are the Blandford Znajek mechanism Blandford Znajek where the jet extracts the rotational energy of the black hole BH and the Blandford Payne mechanism Blandford Payne where the jet mainly extracts the rotational energy of the accretion disk.
+In both cases the magnetic field is import in directing power from the BH or disk into the jet Maraschi Tavecchio .
+The Poynting flux initially dominates the energy budget of the jet which gradually transforms into the plasma kinetic energy as the flow accelerates.
+Theoretical studies of the energy dissipation process suggest that in this case the emitting electrons and the electromagnetic field may carry the same amount of energy Sironi et al.
+that is the magnetic energy flux of the large scale jet should still account for large part about half of the total jet power.
+Ideally the magnetic flux carried by the jet should be comparable to that supported by the inner accretion disk and should regulate the energy extracted from the BH Tavecchio Ghisellini .
+However from an observational point of view the situation is unclear.
+Therefore understanding the magnitude of the magnetic field inside the jet is crucial to understanding its formation and energy budget.
+By using the observed frequency dependence Lobanov of the position of the optically thick jet core Zamaninasab et al.
+obtained that the jet magnetic flux at the parsec scale is related to the power of the corresponding accretion current and is similar to the value predicted by magnetohydrodynamics.
+Another reliable method for estimating the associated magnetic field in the innermost emission region of the jet is by modeling the SEDs of blazars Ghisellini et al.
+The SEDs modeling of FSRQs by ottcher et al.
+and Tan et al.
+shows that the parameters of SEDs are close to the equipartition condition between the magnetic field and the relativistic electrons.
+As previously mentioned most of the sources investigated for their magnetic field effects are FSRQs.
+It is important to note that BL Lac objects and FSRQs exhibit distinct characteristics which implies potential differences in the formation and structure of their jets.
+used the one zone lepton model SynSSC to model BL Lac objects.
+Based on their results Tavecchio Ghisellini studied the relativistic electron energy density and magnetic field energy density and found that the relativistic electron energy density of BL Lac objects is two orders of magnitude larger their magnetic field energy density and has lower radiation efficiency.
+Since the successful launch of the Fermi Space Telescope many AGNs have been detected in high energy gamma rays Abdo et al.
+in particular we can expand our collection of blazar samples.
+Compared to previous studies we emphasize objects such as HBLs and employ the one zone lepton model to elucidate the observations.
+In this paper we have expanded our sample size making it perhaps the most comprehensive collection of HBL samples modeled by incorporating physical SED model.
+The primary objective of our study is to investigate whether the energy budget is reasonable and whether HBLs achieve energy equipartition within the framework of the one zone lepton model while we also examine their fundamental characteristics.
+In Section we introduce our samples.
+In Section we present the fitting tools and the fitting process.
+Section describes the results and provides discussion.
+Finally we present the conclusion of this work in Section .
+Throughout the paper we assume the Hubble constant to be .
+km Mpc the matter energy density to be .
+the radiation energy density to be and the dimensionless cosmological constant to be .
+HBL Sample The Energy Budget in the Jet of High frequency Peaked BL Lacertae Objects FGL DR Abdollahi et al.
+is the fourth comprehensive catalog of Fermi Large Area Telescope sources drawing from years of survey data within the MeV TeV energy range.
+is an AGN catalog that is derived from the FGL DR and encompasses blazars comprising BL Lac objects FSRQs and blazars of uncertain type.
+Our compilation includes HBLs identified in the LAC DR High Latitude Sources catalog with possessing usable redshifts.
+For sources lacking redshift information we initially search SIMBAD Wenger et al.
+identifying the redshifts of HBLs.
+Subsequently we utilize our sample average redshift .
+to estimate redshifits for the remaining sources.
+Multiband Data The multiband data for of the sample of HBLs we constructed were derived from the BlaST acronym for blazar synchrotron tool or blazar SED tool Glauch et al.
+which is subsample of the master list of blazars selected on the basis of the availability of sufficient multifrequency data and to ensure that all blazars types LBLs IBLs and HBLs and data combinations jet emission plus other non jet related components are adequately represented.
+The SEDs of each blazar in the BlaST sample was assembled using the VOU Blazars .
+tool Chang et al.
+which retrieves multiband data from catalogs and spectral databases from different online services using Virtual Observatory protocols.
+Once the data have been downloaded VOU Blazars automatically converts them to homogeneous SED units and then the optical measurements are de reddening and converted to soft ray measurements to remove the effects of Galactic absorption.
+The remaining HBLs were not present in the BlaST sample and we have collected multiband data for these HBLs from October to October using data from the Space Science Data Center SSDC SED Builder an online service developed by SSDC Stratta et al.
+The SSDC synthesizes flux data across the radio to ray including TeV bands from various catalogs archival data etc.
+Our collection of SEDs contains data from different time periods which is unavoidable since measurements are rarely made simultaneously.
+Hence the result predicted by the JetSet is time averaged one as typically used in the literature Glauch et al.
+Then we fit the SEDs of these sources and filter them according to our fitting results.
+First we remove sources whose peak frequency of synchrotron radiation is less than Hz and secondly we exclude the sources with poor fitting results dof .
+In the end we identify HBLs of which have reliable redshifts.
+Table presents information about these sources.
+cds.
+fr simbad https github.
+com tkerscher blast blob master LAC.
+The Energy Budget in the Jet of High frequency Peaked BL Lacertae Objects Table .
+The fit range and the default Values of the parameters Wave Band Log Range Hz Radio mm IR pt Opt UV BBB Fermi TeV Notemm millimeter IR infrared Opt optics UV ultraviolet BBB big blue bump.
+These values come from JetSet .
+The JetSet fitting tool JetSet Tramacere et al.
+Tramacere is an open source Python framework to reproduce radiative and accelerative processes acting in relativistic jet and galactic objects beamed and unbeamed allowing to fit the numerical models to observed data.
+The main features of this framework are Handling observed data involves rebinning defining data sets connecting to astropy Collaboration et al.
+tables and defining quantities for complex numerical radiative scenarios SSC EC and EC against the Cosmic Microwave Background CMB.
+During the prefitting stage the model is constrained by leveraging precise and previously published phenomenological trends.
+The process commences with well established parameters such as spectral indices peak fluxes frequencies and spectral curvatures which the code automatically evaluates.
+The prefitting algorithm utilizes these parameters to generate an initial model in alignment with the phenomenological trends implemented in JetSet .
+The subsequent fitting of multiwavelength SEDs follows these approaches the frequentist approach iminuit .
+and the Bayesian Markov Chain Monte Carlo MCMC sampling emcee Foreman Mackey et al.
+Self consistent temporal evolution of the plasma under radiative and accelerative processes and adiabatic expansion.
+Implementation of both first order and second order stochastic acceleration processes.
+Modeling the SEDs To pursue consistency between objects in statistical analysis we only consider simple one zone lepton SynSSC model to fit the observed broadband SEDs.
+In SED modeling the radiation region is taken to be uniform sphere of radius .
+The size of the emission region can be derived from the relation Ghisellini et al.
+ct var where var is the variability timescale.
+In this paper var day Fan et al.
+Nalewajko cos is the Doppler factor and is the angle between the jet axis and line of sight of the observer.
+readthedocs.
+html https www.
+readthedocs.
+readthedocs.
+Example of broadband SEDs of .
+lower left and .
+lower right are modeled using one zone model.
+Here the solid line is the best fit for the SEDs the red dashed represents the emission from the synchrotron process and the green dashed line represents the emission from the SSC process.
+The complete figure set images is available.
+Fit Range and the Default Values of the Parameters Name Parameter Type Fit Range or the Default values Doppler factor Magnetic field min Minimum Lorentz factor Broken Lorentz factor cm Position of the region NH old el Cold proton to relativistic electron ratio .
+max Maximum Lorentz factor Low energy electron spectral index .
+gamma reak rac Customized parameters .
+Refine the fit range.
+The Energy Budget in the Jet of High frequency Peaked BL Lacertae Objects factor as .
+For blazars sin and thus Ghisellini et al.
+The jet relativistic speed is .
+We assume that the electron distribution in the jet follows broken power law distribution Tavecchio et al.
+governed by the electron spectral index and as follows min max where min and max are the minimum Lorentz factor broken Lorentz factor and maximum Lorentz factor respectively is the normalization constant in units of cm .
+Our goal is mainly to reproduce the average SED of the source and it is worth noting that some sources especially in the ray band show very large dispersion due to flare activity whereas other energy bands collect more dispersed samples.
+It is possible to obtain an average SED which is affected by flares in some bands and sporadic sampling in other bands.
+In the JetSet we fit SEDs using the iminuit module and determine the best fitting parameter based on the size of dof .
+First we import the multiband data we collected and add systematics the size is and the range is .
+As we all know due to the overlapping of different instruments and to snapshots at different times some points have multiple values however this is not problem for JetSet .
+So we do not bin average our multiband data in this work.
+It is worth noting that if we want to bin average the multiband data we can use the group ata code on the imported data.
+In the second step we obtain the phenomenological model constraints we use the SEDshape module to perform binned combination of our collected data with the ranges for radio to TeV bands as shown in Table .
+And then we use the ObsConstrain module in this step we do not perform fit but we obtain the phenomenological model.
+In this step we can select our electron distribution variety of electron distributions are available in JetSet including log parabola lp power law pl log parabola with low energy power law branch lppl log parabola defined by peak energy lpep power law with cutoff plc broken power law bkn power law with superexp cut off superexp.
+For HBLs lp pl lppl plc and bkn etc can be fitted very well Tramacere et al.
+but in this paper we choose bkn which is used in Tavecchio et al.
+Tavecchio Ghisellini and Zheng et al.
+all of which have achieved good fitting results and we would like to compare our results with those.
+Third we fit the phenomenological model with multiband data using the fitting method iminuit in JetSet where each free parameter has specific physical boundary.
+We can use freeze to fix specific parameters and fit ange to set the fitting range of the remaining parameters to speed up convergence of the fit.
+Considering all our samples are HBLs and adopting the one zone lepton model SynSSC we fix the redshift and the distance of the radiation region from the central black hole .
+We have defined fitting ranges for Doppler factor magnetic field strength min and to avoid biased results ensure output parameters fall within physically acceptable ranges and enhance the convergence rate.
+We have studied various articles Massaro et al.
+and decided to choose as an upper limit the maximum value of those found in the literature the lower bound of the fitting parameter is obtained using the identical methodology.
+For parameters without obvious constraints we use JetSet default parameter range.
+Note that the fit will fail if the default parameter range of JetSet is exceeded.
+The relevant information is shown in Table .
+Finally we compile all obtained results.
+In our study the ratio of cold protons to relativistic electrons is taken as Ghisellini .
+The fact that we did not set specific constraints on certain parameters led to some extreme cases thus making the results look less reasonable and physically meaningless.
+For example is greater than max is less than or some values reach extreme value.
+This is not specific JetSet issue it is typical problem of parameters boundaries during the minimization process.
+The functional dependency helps in preventing this problem.
+We needed to check our results and we found HBLs with extreme cases.
+In order to ensure that the parameters obtained from our fit are reasonable and physically meaningful we need to refit and add functional dependences in the third step of the fitting process.
+We added delta using add user ar code with an initial value of we set the delta fit range from to and define delta the fitting range of is .
+Secondly we adopted the same method to add gamma reak rac the initial value is the fitting range is and we defined max gamma reak rac where the fitting range of max is .
+The peak frequency of the SED two humps can be obtained in JetSet using the Jet.
+get pectral component by ame method where restframe obs we can obtain the peak frequency in the observer coordinate system.
+restframe src we can obtain the peak frequency in the comoving coordinate system.
+On the other hand using energy eport we can obtain the energy density and jet power of every component of each source.
+In this module we can get the energy report of the jet model.
+This report gives energy densities in the rest frames of both the blob end disk the power of the emitted components in the restframe of the blob and the power carried by the jet for the radiative components the electrons the magnetic fields and for the cold protons in the jet.
+Figure displays our fitted broadband SEDs.
+The Distribution Figure .
+Distribution of the electron spectral index the normalization constant the Doppler factors the magnetic field the radiation region the minimum Lorentz factor min the broken Lorentz factor break and the maximum Lorentz factor max .
+We present the best fitting values of the parameters in Table .
+In Figure we display the parameter distribution of jet of the HBLs.
+The range of the Doppler factor of HBLs is .
+with mean value log .
+The magnetic field is in the range .
+Gs with mean value of log .
+The size of emission region is in the range .
+cm with mean value of log .
+The range of the low energy electron spectral index parameter is with mean value is .
+The range of the high energy electron spectral index parameter range is .
+with mean value of .
+In Figure we plot histogram of the mean value of in our sample is and the median is .
+Since in the slow cooling case.
+We can deduce but in the case of fast cooling we can deduce with the spectrum index of injected particles Zheng et al.
+Therefore it can be seen that the result in this context is closer to the fast cooling scenario.
+The range of is .
+with mean value of log .
+In addition in Figure we plot histograms of min and max from which we can see that the Energy Budget in the Jet of High frequency Peaked BL Lacertae Objects Figure .
+Distribution of the .
+Distributions of min yellow blue max green.
+Distribution of the peak frequency the blue shows the synchrotron radiation peak frequency log green shows the synchrotron self Compton peak frequency log SSC .
+Left panel shows the relation between the magnetic energy density axis and the electron energy density axis.
+The green dotted line represents the blue dotted line represents and the purple dotted line represents .
+Right panel shows the distribution of the equipartition coefficient equi .
+distributions of the three are similar the mean value of gamma reak rac in our sample is and the median is .
+There are some larger values of max in our sample.
+Our results are similar to those of Dong et al.
+who both utilized the same electron distribution model and larger max values in their SED fitting.
+We infer that this portion of these sources may be candidates for extreme high energy peaked BL Lac objects but the specific details need to be confirmed by obtaining more details and we leave this to subsequent work.
+Compared to findings from other authors Ghisellini et al.
+the parameter range in our results aligns closely but disparities exist in the mean values.
+These differences could stem from several factors.
+Our study focuses explicitly on the HBL subclass of BL Lac objects whereas the dataets of other authors predominantly comprise HBLs but also include various other BL Lac objects.
+The multiband data employed in our analysis represent an average state.
+Variations in the methodologies used for calculating parameter may also contribute to differences in the rresult.
+The main acceleration processes of blazar jets are assumed to be shock acceleration and stochastic acceleration.
+Since the acceleration rate of these two processes depends on the nature of the diffusion of particles into the jet medium simple judgment can be made by means of power law index Baheeja et al.
+In the case of strong electrostatic shock acceleration we expect to find that the high energy power law index is in the range of Kroon et al.
+The case of strong electrostatic shock acceleration accounts for of HBLs in our samples while other acceleration mechanisms may be responsible for the remainder.
+However more detailed study simulation of the process of HBL jet acceleration is needed in future work if more accurate understanding of the HBL acceleration mechanism is to be obtained.
+Figure shows the distribution of the synchrotron peaked frequency and the synchrotron self Compton peaked frequency SSC of HBLs.
+We find that the range of log is .
+Hzwith mean value of Zhao et al.
+Hz and the range of log SSC is .
+Hz with mean value of log SSC .
+Electron and Magnetic Field Energy Densities Figure .
+Left panel the relationship between the magnetic power axis and the electron power axis.
+The green dotted line represents the blue dotted line represents and the purple dotted line represents .
+Right panel dyn cool as function of the .
+The blazar jet contains relativistic electron energy density and magnetic field energy density.
+In the system of black hole based jet the particle field relations depend on uncertain mechanisms of jet formation particle acceleration and radiation it is natural that systems with interacting components often tend to equipartition Dermer et al.
+Nevertheless Lewis et al.
+contend that the jet does not consistently maintain equipartition between the particles and magnetic field.
+equi where is the electron energy density and is the magnetic field energy density Ghisellini et al.
+Figure indicates the distribution and comparison of the magnetic and electron energy densities on the left and the distribution of the equipartition coefficient on the right.
+We find that under the simple one zone lepton SyncSSC model approximately of HBLs in our samples are identified with the range of the equipartition coefficient log equi is from to and its average is log equi .
+There exists substantial gap between the electron energy density and the magnetic energy density in our HBL samples which may be due to the smaller magnetic field obtained by fitting and we contend that the magnetic field in the core region may not be generated by the amplification of the magnetic field of the interstellar medium by the shock.
+Magnetic fields may come from near the center of the black hole or from the accretion disk Harris Krawczynski .
+The magnetic field strength in the inner accretion disk region can be estimated by comparing it with the magnetic field strength of the BH binary Zhang et al.
+found AGN Binary .
+This magnetic field is much stronger than the value found in the jet so the magnetic field in the jet appears to be carried by accretion flow but is significantly diluted as the jet spreads out and expands Zhang et al.
+Similarly Figure on the left compares the relativistic electron power and magnetic field power .
+We observe that the vast majority of HBLs are located in the region and we also consider the radiation efficiency of the Energy Budget in the Jet of High frequency Peaked BL Lacertae Objects Table .
+Mass of the Central Black Hole and the Accretion Disk Luminosity FGL Name log BH log disk FGL Name log BH log disk .
+NoteColumns and is the FGL name of sources columns and is the mass of the central black hole in columns and is the accretion disk luminosity in erg Zhao et al.
+The distribution of for HBLs.
+The red dotted line is the purple dotted line is and the gray dotted line is .
+There are four areas in the picture is pure ADAFs is ADAFsSSD is SSD and is SEA.
+Left panel the relationship between the equipartition coefficient axis and the ratio of dynamic time scale to cooling time scale axis log equi .
+Right panel the relation between the equipartition coefficient and the jet power of relativistic electrons log equi .
+Correlation between electron energy density and magnetic energy density across sources with available redshift.
+Correlation between jet power of electrons and jet power of magnetic field across sources with available redshift.
+Correlation between the ratio of dynamic time scale to cooling time scale and jet power of electrons across sources with available redshift.
+In the right of Figure we give the ratio of the dynamic time scale dyn to the electron cooling time scale The Energy Budget in the Jet of High frequency Peaked BL Lacertae Objects cool as function of .
+In our model we choose the smaller of the synchrotron radiation cooling scale and the SSC cooling scale.
+The expression is as follows Rybicki Lightman Sobacchi Lyubarsky Syn cool Syn SSC cool SSC where Syn cU SSC cU where is the radiation energy density of the synchrotron photons and Syn is the synchrotron peak luminosity.
+So cool min Syn cool SSC Most HBLs .
+are located in the cool dyn region which indicates that the jet radiation efficiency of HBLs is inferior.
+Therefore we argue that HBLs may have optically thin advection dominated accretion flows ADAFs Narayan Yi Cao Wang et al.
+Moreover we also discuss the accretion rates of fraction of the HBLs for which we collected black hole masses and accretion disk luminosity from Paliya et al.
+However only HBLs in our sample have black hole masses and accretion disk luminosity.
+This is shown in Table .
+Through the line accretion rate we can determine the accretion disk condition of the HBL.
+define the formula for the line accretion rate as follows lines Edd where lines disk .
+Assuming that most of the line luminosity lines is photoionized by the accretion disk Netzer the lines should be proportional to the total luminosity of the accretion disks.
+Edd is the Eddington luminosity Edd .
+found the relation between and the dimensionless accretion rate for an optically thin ADAF as follows .
+where .
+and Wang et al.
+The viscosity parameter is Narayan Yi .
+suggested that an optically thin ADAF appears when .
+So Equation can then be rewritten as .
+Optically thin ADAFs require .
+When the disk has standard optically thick geometrically thin structure Shakura Sunyaev .
+has line Edd and .
+When the standard disk SSD can exist.
+Furthermore when is between and the accretion flow may be in state where the standard disk coexists with the ADAF Wang et al.
+The possibility of mixed state of AGN accretion disks has already been discussed Quataert et al.
+suggest that transition from SSD to the ADAF is possible perhaps in the form of evaporation Liu et al.
+The transition radius depends on the accretion rate black hole Zhao et al.
+mass and viscosity.
+However the structure of the disk in such state is complex mainly due to uncertainties in the viscosity.
+When the slim disk can exist and so called super Eddington accretion flow SEA.
+Based on the distribution of we can determine the condition of the HBL accretion disk.
+As shown in Fig .
+of our HBLs may be purely optically thin ADAFs .
+belong to the mixed state of ADAFsSSD and the rest are SSD.
+Our results are consistent with Wang et al.
+and Chen et al.
+To sum up our results suggest HBLs may have optically thin ADAFs.
+In the left panel of Figure we present the equipartition coefficient of HBLs and illustrate its relationship to the ratio of the dynamic timescale to cooling timescale.
+We have observed significant correlation between these two factors across all HBLs .
+Specifically HBLs with high radiative efficiency tend to exhibit an equipartition coefficient closer to unity.
+Conversely our findings indicate notable positive correlation between the equipartition coefficient and the relativistic electron carrying power .
+As shown in the right panel of Figure HBLs with lower relativistic electron power display correspondingly smaller values for their equipartition coefficients.
+Tavecchio Ghisellini studied the electron and magnetic field energy densities of BL Lac objects using the same one zone lepton model and they found that most of the sources are characterized by an electron component strongly dominating over the magnetic one with an average ratio see Figures and of Tavecchio Ghisellini .
+We have expanded the samples and validated their results.
+In addition sources in our sample do not have available redshifts.
+As shown Figure we perform similar analysis excluding these sources.
+Clearly even excluding these sources did not make much difference to our results and is consistent with previous studies.
+Lrft panel the Sync as function of mean .
+Right panel the distribution of the average electrons Lorentz factor mean .
+discussed Mrk typical HBL for which they plot the predicted comoving energy density of ultrarelativistic electrons the Figure .
+By comparison they discovered that most of the energy is stored in low energy electrons and the average Lorentz factor of electrons is mean .
+In this paper we plot the ratio of magnetic field energy density and synchrotron radiation energy density to electron energy density as function of the mean electron Lorentz factor in the left panel of Figure and the distribution of the mean electron Lorentz factor mean min ln min in the right panel.
+We found that most HBLs have Syn .
+log mean is in the range and the mean value is log mean .
+Our results are consistent with Zheng et al.
+in that most of the energy of the HBLs is stored in low energy electrons.
+Physical Properties of the HBL Jet The Energy Budget in the Jet of High frequency Peaked BL Lacertae Objects Zhao et al.
+Distribution of the jet power of relativistic electrons cold protons magnetic fields radiation and the kinetic power.
+In JetSet we can easily estimate the jet power by fitting SEDs.
+The jet kinetic power is carried by electrons magnetic fields and cold protons Blandford Znajek Ghisellini et al.
+Singh et al.
+cU kin where is the energy density.
+The total emitted radiative power is rad Syn SSC where Syn and SSC are the radiative powers of Syn and SSC respectively Zheng et al.
+Figure plot the distribution of rad and kin .
+The range of and is ergs .
+The range of and rad is ergs .
+We found that rad .
+Our results are consistent with Chen et al.
+We find that The part of the power carried by the magnetic field is equivalent to that carried by the radiation Zhang et al.
+The log of HBLs is always less than zero which indicates that the jet kinetic power of HBLs is not affected by Poynting flux Zdziarski et al.
+The log rad of HBLs is less than zero which means that the jet kinetic power of blazars is greater than the radiant power.
+There is very low radiant efficiency as we obtained in Section .
+For most sources the power in the jet is carried by relativistic electrons log .
+consistent with the results we obtain in Section .
+However when the jet kinetic power is greater than ergs cold protons dominate it.
+The Energy Budget in the Jet of High frequency Peaked BL Lacertae Objects Figure .
+portion of the total jet power is converted into relativistic electrons cold protons and radiation.
+SUMMARY We have used the open source program JetSet to fit the SEDs of HBL samples.
+Several physical parameters of the jet can be obtained such as the Doppler factor magnetic field jet power etc.
+With the above mentioned information we further discussed the energy budget and the energy equiseparation of the jets of HBLs.
+The main results are summarized as follows.
+The one zone SynSSC model can reasonably reproduce the SEDs of HBLs.
+We discover that the electron energy density of HBLs is much higher than the magnetic field energy density.
+We contend that the magnetic field in the core region may not be caused by the amplification of the magnetic field of the interstellar medium by shock waves.
+The magnetic field may come from near the center of the black hole or from the accretion disk.
+Most the HBLs are located in the cool dyn region and log em is less than zero which means that the jet kinetic power of blazars is greater than the jet power of radiation and they have very low radiant efficiency.
+Therefore we argue that HBLs may have optically thin ADAFs.
+The log of HBLs is less than zero which indicates that the jet kinetic power of HBLs is not affected by Poynting flux.
+For most HBLs we find that Syn rad and log .
+We contend that most of the energy in the HBLs is stored in low energy electrons.
+When the jet kinetic power is greater than ergs it is dominated by cold protons.
+We thank the anonymous referee for insightful comments and constructive suggestions.
+We acknowledge the use of data analysis tools and services from the Open Universe platform the ASI Space Science Data Center SSDC the JetSet Tools the Astrophysics Data System ADS and the SIMBAD.
+This work is supported by the National Natural Science Foundation of China grant Nos.
+The authors would like to express their gratitude to EditSprings https www.
+cn for the expert linguistic services provided.
+Software JetSet Tramacere et al.
+Astropy Collaboration et al.
+Matplotlib Hunter Numpy Harris et al.
+ApJS doi ac Astropy Collaboration Robitaille .
+doi Astropy Collaboration Price Whelan .
+AJ doi aabcf Astropy Collaboration Price Whelan .
+MNRAS doi mnras ottcher .
+Astronomy and Computing doi .
+Research in Astronomy and Astrophysics doi Fan .
+ApJS doi Foreman Mackey .
+The Energy Budget in the Jet of High frequency Peaked BL Lacertae Objects Ghisellini .
+Astronomy and Computing doi .
+astro ph Harris .
+Computing in Science and Engineering doi MCSE.
+in Theory of Black Hole Accretion Disks ed.
+in Active Galactic Nuclei ed.
+Lightman .
+Radiative Processes in Astrophysics Shakura .
+JetSeT Numerical modeling and SED fitting tool for relativistic jets Astrophysics Source Code Library record ascl.
+http ascl.
+Taylor .
+Clausen Brown .
+MNRAS doi mnras sty Zheng .

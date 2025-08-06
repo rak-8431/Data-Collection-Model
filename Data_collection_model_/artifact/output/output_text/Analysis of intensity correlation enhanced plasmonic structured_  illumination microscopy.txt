@@ -1,0 +1,143 @@
+Letter Optics Letters Analysis of intensity correlation enhanced plasmonic structured illumination microscopy NTON LASSEN INGHUA IU LEKSEI .
+HELTIKOV AND IRISH .
+GARWAL Institute for Quantum Science and Engineering Texas University College Station TX USA Department of Physics and Astronomy Texas University College Station TX USA Department of Biological and Agricultural Engineering Texas University College Station TX USA Physics Department International Laser Center .
+Lomonosov Moscow State University Moscow Russia Russian Quantum Center Skolkovo Moscow Region Russia Kazan Quantum Center .
+Tupolev Kazan National Research Technical University Kazan Russia Corresponding author aclassentamu.
+edu Compiled March We propose to enhance the performance of localized plasmon structured illumination microscopy LP SIM via intensity correlations.
+LP SIM uses sub wavelength illumination patterns to encode high spatial frequency information.
+It can enhance the resolution up to three fold before gaps in the OTF support arise.
+For blinking fluorophores or for quantum antibunching an intensity correlation analysis induces higher harmonics of the il lumination pattern and enlarges the effective OTF.
+This enables ultrahigh resolutions without gaps in the OTF support and thus fully deterministic imaging scheme.
+We present simulations that include shot and external noise and demonstrate the resolution power under real istic photon budgets.
+The technique has potential in light microscopy where low intensity illumination is paramount while aiming for high spatial but moderate temporal resolutions.
+Optical Society of America http dx.
+XXXXXX The resolution of optical microscopy is limited by diffraction to around half the wavelength of light.
+Today various superresolution microscopy techniques overcome this limit by drawing on effects from statistical non linear and quantum optics .
+Yet each method comes with specific requirements and tradeoffs leading to either low imaging speeds limited resolution improvements high complexity of use limited applicability or the need for prohibitively high illumination intensities.
+Structured illumination microscopy SIM is considered to be one of the most powerful and versatile techniques due to its combination of resolution improvement with good acquisition speed and flexibility of use .
+SIM relies on spatial frequency mixing to double the resolution within the linear regime.
+Another approach utilizes intensity auto correlations evaluated from an image series.
+For these intensity correlation microscopy ICM techniques statistically blinking fluorophores or quantum emitters that exhibit anti bunching can be used.
+The first approach is well known as super resolution optical fluctuation imaging SOFI .
+SOFI can be implemented without adjustments to microscope system but it leverages temporal resolution to achieve higher spatial resolutions as it is necessary to acquire sufficient blinking statistics within frame set.
+Recently we found that SIM and ICM can be combined into structured illumination intensity correlation microscopy SI ICM .
+For correlation order the enhancement scales favorably as up to .
+Since ICM and SIM are both linear SI ICM can operate at linear low intensity illuminations.
+We point out that the SI ICM principle can equally be applied in confocal microscopy as was successfully demonstrated using anti bunching or blinking .
+The advantage of widefield SIM as compared to confocal is the stronger amplification of high spatial frequency information resulting in better effective resolutions .
+This is the result of selective spatial frequency mixing with only the highest spatial frequency of the illumination pattern str cos .
+Linear SIM is diffraction limited to illumination frequencies max leading to the total passband max where max is the highest spatial frequency transmitted by optical transfer function OTF of the imaging system FT and is the corresponding point spread function PSF.
+Here we propose to combine SI ICM with localized plasmon SIM LP SIM .
+LP SIM enables sub wavelength illuminations with max yet max should not be exceeded to prevent gaps in the OTF support see upper row in Fig.
+The option to work with max and gaps in the OTF support has been explored but such an approach is not deterministic and can lead to artifacts since spatial frequency information in the gaps is truly lost.
+The gaps in the OTF support will result in real space PSF with strong side lobes.
+compare the upper and lower LP SIM images in the third column of Fig.
+Notably the goal of superresolution imaging techniques is to resolve very fine close by structures which inherently must carry higher fluorophore density to be imaged with high fidelity according to the Nyquist sampling theorem.
+The deterministic resolution enhancement of LP SIM alone is thus limited to the factor .
+LP SI ICM however would highly benefit from Letter Optics Letters highly enlarged OTF support see Fig.
+mathematically expressed through the formula Fig.
+The surface plots represent the total OTF passband for various post processing steps.
+Gaussian OTF disks have been used as an approximation to the standard widefield OTF.
+The illumination frequency is chosen as max creating gaps in the OTF support of SIM but not SI ICM.
+spatial frequencies max since the enlarged OTF of ICM FT prevents an early formation of gaps and spatial frequency mixing with the higher harmonic cos samples very high spatial frequency information around .
+The total OTF passband for LP SIM and LP SI ICM with illumination wave vector max is illustrated in Fig.
+mostly homogenous gap less OTF support and highly enhanced total passband are clearly visible.
+The object to be imaged is assumed to be an ensemble of point like emitters at positions .
+We assume the illumination str to be flat for widefield and ICM and sinusoidally modulated for SIM and SI ICM with and being the orientation and phase of the pattern.
+The mathematical expressions for the widefield microscopy ICM SIM and SI ICM signals are then given as .
+ICM SIM str SI ICM str new where is constant that prevents division by zero and should be chosen noise dependently.
+is triangular apodization function which reduces ringing in the final real space image.
+The maximum cut off values for SIM and SI ICM are max and max respectively.
+If noise in the outer rims of the OTF support is too strong the cut off values can be slightly reduced to suppress noise.
+Finally we point out that any plasmon assisted illumination leads to intrinsic surface imaging since the electric field distribution exp ik with decays along the axis thus imaging structures that are located within nm of the substrate surface .
+Simulations of final images for widefield microscopy ICM LP SIM and LP SI ICM are shown in Fig.
+and strikingly illustrate the potential advantage of combining LP SIM with the SI ICM principle.
+Here we assumed sequential sinusoidal illumination patterns in plane.
+We utilized three different software tools.
+The simulation of raw frames with blinking fluorophores was implemented via the SOFI Simulation Tool SOFIsim software described in .
+Note that Poisson sampling of realistic photon number counts into the CCD pixel array intrinsically accounts for shot noise in the raw frames.
+External and readout noise can be added along with finite quantum efficiency of the CCD camera.
+We modified the software to include the user defined ATM mask and to enable scaling of emitter intensities by str as in the third line of Eq.
+The auto correlation analysis to obtain intermediate ICM frames was conducted via the Fourier SOFI fSOFI software package described in .
+The intermediate LP SIM frames are the averages of the simulated raw frames per orientation and phase without correlation analysis.
+The final widefield and ICM images are simply the sum over all orientations and phases of the intermediate LP SIM and ICM frames respectively.
+The intermediate LP SIM and ICM frames were post processed according to eqs.
+and by custom written software in Matlab.
+If the patterns are subject to aberrations or are in general unknown the reconstruction can still be achieved by use of so called Blind SIM algorithms.
+These algorithms are robust and were previously used in LP SIM since LP patterns are not perfectly sinusoidal .
+The details of these procedures can be looked up elsewhere .
+Other experimental imperfections such as aberrations in the detection PSF may reduce the SNR but would not render the technique unviable in general.
+The simulation parameters for the optical system were chosen as wavelength nm magnification numerical aperture pixel size and an array of pixels.
+The simulation software utilizes Gaussian PSF exp to approximate the well known Airy disk .
+The FWHM of the Gaussian PSF is chosen according to the Rayleigh resolution limit to roughly match the resolution power of the Airy disk.
+Note however that it might be more realistic to match the respective FWHMs of both PSFs which for the Airy disk reads resulting in close to discrepancy.
+In our SIM software we kept the original scaling for the Gaussian PSF and OTF respectively to not alter the reconstruction.
+For the illumination we chose max .
+Accounting for the discrepancy in the FWHM of the PSFs one can argue that is effectively Note that the second and fourth line are the result of an intensity correlations analysis conducted on set of raw frames that capture the blinking statistics of the fluorophores or the result of antibunching photon correlation measurements .
+Taking the Fourier transforms yields.
+FT SIM FT SI ICM where the sums are taken over the spatial frequency components and contained in str and str respectively.
+Note that the enlarged OTF also reduces the need for many orientations as compared to non linear SIM techniques .
+The individual components can be computationally unmixed from set of linearly independent images which are acquired by varying the phases and respectively.
+Post processing is achieved by shifting the disentangled components back to their true positions in Fourier space re scaling and appropriate merging into Letter Optics Letters Fig.
+The two samples consist of emitters aligned along the letters and .
+In the upper sample the emitter spacing is less than half the Rayleigh limit indicated by the white bar.
+The original pixel size corresponds to pixels fulfilling Nyquist sampling for widefield and ICM.
+The LP SIM and LP SI ICM image Fourier spectra have been eight fold zero padded to accommodate the increased resolution in real space.
+The lower sample is shrunk by factor of rendering emitter separation smaller than .
+The images show final results for widefield microscopy ICM LP SIM and LP SI ICM left to right.
+closer to the value max .
+Before final assembly the LPSIM and LP SI ICM image Fourier spectra have been eight fold zero padded to accommodate the increased resolution in real space.
+The original pixel size corresponds to pixels fulfilling Nyquist sampling for the widefield and ICM images.
+In the simulation software the frame rate was set as frames ms per frame.
+The acquisition time per orientation and phase of the structured illumination pattern was set to resulting in raw frames each.
+The fluorophore on and off time were set to ms and ms respectively.
+The photon number per emitter in the on state per frame was set to .
+The background photon count was set to zero.
+In addition the camera gain was set to and the quantum efficiency to the readout noise to the lowest value allowed by the software rms and the dark current to the lowest value electrons pixel .
+We call this setting the low noise strong signal scenario.
+The larger ATM structure is just resolved by widefield microscopy and slightly better resolved by the ICM signal improvement of without deconvolution.
+The individual emit ters are not resolved since their separation is smaller than half the Rayleigh limit .
+LP SIM and LP SI ICM resolve each emitter position but the LP SIM PSF suffers from strong sidelobes due to small gaps in the OTF support due to max .
+The second structure is two fold shrunk in size and hardly resolved by the widefield and ICM images.
+LP SIM achieves higher resolution but the strong side lobes of the LP SIM PSF reduce the image fidelity making the reconstruction not fully deterministic.
+LP SI ICM is still capable of resolving the structure with high fidelity and some individual emitter positions but in general the influence of shot noise is already apparent.
+The advantages of LP SI ICM are two fold.
+First the second harmonic reaches out to max and second the individual OTF disks FT prevent an early formation of gaps.
+Note that for LP SIM utilizing the theory PSF OTF without noise would not significantly enhance the image fidelity since the strong PSF side lobes can not be removed.
+The value max for LP SI ICM still highly suppresses the appearance of side lobes and this value can be readily implemented with previous experimental setups and plasmonic substrates made of silver nano pillars of nm size and nm pitch .
+Varying the wavelength and or the numerical aperture of the microscope objective for fluorescence collection would change the effective value of .
+The image acquisition procedure would require total of ms frame patterns raw frames.
+Adjusting the phase and orientation of the structured illumination patterns can be implemented with fast mirror galvanometers such that we do not assign any time.
+Post processing of the data can be executed later.
+If necessary the software can be adjusted to provide closeto live feedback since the intensity correlation analysis and the SIM post processing are fast.
+To achieve faster imaging higher frame rate on the order of ms frame would be beneficial.
+The number of orientations for the structured illumination can be reduced to three and the raw frames per pattern to .
+The total measurement time would then read ms frame patterns raw frames.
+To counterbalance lower photon counts the illumination intensity should be increased.
+To illustrate reduction in raw frames and lower signal levels an additional simulation was conducted for high noise low signal settings which were chosen as raw frames per illumination pattern photons per emitter in the on state per frame background photons per camera pixel per frame quantum efficiency camera gain rms pixel readout noise electrons pixel dark current.
+In the reconstruction we slightly reduced the size of the triangular cut off and increased the size of to suppress noise see Eq.
+The resulting fi Letter Optics Letters tions the imaging speed may be highly enhanced.
+The proposed technique has potential in light microscopy where low intensity illumination is paramount while aiming for high spatial but moderate temporal resolutions.
+Russian Foundation for Basic Research projects ACKNOWLEDGEMENTS .
+acknowledges support from the Alexander von Humboldt Foundation in the framework of Feodor Lynen Research Fellowship.
+DISCLOSURES The authors declare no conflicts of interest.
+The samples are equivalent to Fig.
+In the simulation the high noise low signal settings were used see text.
+nal images for the same ATM structures are shown in Fig.
+The final images suffer from enhanced noise and thus represent lower fidelity reconstructions.
+Nonetheless the basic structure is still apparent both for LP SIM and LP SI ICM.
+To quantify the resolution further we conducted some additional simulations with randomly distributed emitters and applied FRC analysis .
+We used standard settings and looked at the bit and bit resolution criteria.
+We obtained the following resolution values from low noise simulations of WF ICM LP SIM and LP SI ICM images from left to right in units of pixels for bit and for bit.
+Note that the FRC analysis yields slightly better results for WF microscopy than expected from the Rayleigh limit pixels after interpolation.
+For high noise simulations we obtained from left to right in units of pixels for bit and for bit.
+The results are generally in good agreement with the visual perception of the resolution enhancements.
+Another avenue to significantly imaging speeds would be the use of antibunching correlation measurements .
+This might be possible in the future with novel camera technology such as SPAD arrays.
+The SNR values for ultra short measurement times can then be quite low but one can utilize the same imaging speed as for LP SIM.
+Moreover the lower resolution SIM data from the same data set can be augmented by the highresolution low SNR quantum correlation data via joint sparse recovery as has been demonstrated in the confocal variant of SI ICM with antibunching correlation measurements .
+In conclusion we proposed to enhance localized plasmon SIM by use of intensity auto correlations.
+The advantages are two fold.
+First the resolution is highly enhanced because higher harmonics of the illumination pattern arise and second the larger OTF from intensity correlations prevents an early formation of gaps in the OTF support.
+We presented simulations that demonstrate the performance for realistic photon budgets and with external noise sources.
+With the development of camera technologies to reliably measure antibunching photon correla

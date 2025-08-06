@@ -1,0 +1,370 @@
+Spiking Optical Flow for Event based Sensors Using IBM TrueNorth Neurosynaptic System Germain Haessig Andrew Cassidy Rodrigo Alvarez Ryad Benosman and Garrick Orchard Abstract This paper describes fully spike based neural network for optical flow estimation from Dynamic Vision Sensor data.
+low power embedded implementation of the method which combines the Asynchronous Time based Image Sensor with IBM TrueNorth Neurosynaptic System is presented.
+The sensor generates spikes with sub millisecond resolution in response to scene illumination changes.
+These spike are processed by spiking neural network running on TrueNorth with millisecond resolution to accurately determine the order and time difference of spikes from neighbouring pixels and therefore infer the velocity.
+The spiking neural network is variant of the Barlow Levick method for optical flow estimation.
+The system is evaluated on two recordings for which ground truth motion is available and achieves an Average Endpoint Error of at an estimated power budget of under mW for the sensor and computation.
+Index Terms Neuromorphic vision Event Based imaging Neuromorphic hardware Optical flow Spiking neural network.
+NTRODUCTION STIMATION of optical flow is computationally inten sive task.
+Modern artificial systems achieve ever higher accuracy on the task at the expense of more complex algorithms and more powerful computing hardware such as GPUs.
+On the other hand many biological systems are able to estimate optical flow both effectively and power efficiently.
+Examples include insects such as bees and drosophilia which rely heavily on optical flow for navigation but must estimate optical flow under severe size weight and power constraints.
+While the optical flow estimated by such insect may not rival modern computer vision approaches in terms of accuracy the estimated flow is good enough for the insects to use in navigation and impressive considering the tight constraints under which the estimates were generated.
+In artificial systems early optical flow estimation approaches relied on methods such as velocity tuned filters in the frequency domain phase based methods gradient based methods and correlation based methods .
+The accuracy of these methods for optical flow estimation on sequences of images has long since been surpassed by even more computationally intensive methods which estimate flow at multiple scales and more recently by convolutional neural networks which are mostly running on power inneficient GPUs or dedicated ASICs which are less accurate more .
+Haessig and .
+Benosman are with the Vision and Natural Computation team Institut de la vision Universite Pierre et Marie Curie Paris France mail germain.
+Cassidy and .
+Alvarez are with IBM Research Austin USA.
+Orchard is with Temasek Laboratories and the Singapore Institute for Neurotechnology at the National University of Singapore.
+general but are more power efficient PXFlow optical mouse.
+Direction selective neurons are found as early as the retina in frogs cats rabbits primates and many other animals.
+key difference between optical flow estimation in biological and artificial systems lies in the format of the data from which optical flow is extracted.
+Both approaches start off with light from scene focused on an image sensor but most artificial systems convert this light signal into sequence of static digital images from which optical flow must later be estimated.
+The retina works on different principle transducing the light signal into continuous electrical signal and later into discrete spikes for communication to the lateral geniculate nucleus and downstream visual cortex.
+Not all artificial methods rely on static images though.
+Tanner and Mead introduced the first analog two dimensional optical flow chip extracting global motion from given scene on dedicated hardware.
+Delbruck also implemented such network in VLSI.
+More recently with the new event based cameras some spike based techniques have been proposed but they require dedicated computer for processing.
+An extensive review of motion estimation designs can be found in .
+Over the last decade so called silicon retinae have matured to level where they are now publicly available described later in Section II .
+These bio inspired devices provide spiking output more similar to the biological retina.
+Recently many papers have proposed different methods for processing data including for estimating optical flow.
+proposed plane fitting approach which estimates the motion of sharp edges.
+proposed method which also estimates flow at edges but their method estimates the magnitude of the spatial and temporal image gradients at the edge and then relies on gradient based method for optical flow estimation.
+apply variational method which simultaneously estimates both the image grayscale values and optical flow from events.
+By enforcing spatial and temporal smoothness constraints their method generates optical flow estimates even for image regions where no gradient information is available.
+Some optical flow estimation methods take bio inspiration step further and make use of biologically inspired computation using spiking neurons to extract optical flow.
+Examples include Brosch et al.
+implementing phase based method Conradt et al.
+who simulated method relying on synaptic delays.
+In this paper we propose Spiking Neural Network variant Fig.
+Working principle of the ATIS camera.
+left significant relative change of the luminance programmable threshold generates an ON respectively OFF event when there is an increase resp.
+right Snapshot of events over ms for car passing in front of the camera.
+White dots represents ON events black ones OFF events.
+of the Barlow Levick model using silicon retina coupled with IBM TrueNorth Neurosynaptic System.
+The method exploits precise spike timing provided by the silicon retina to reliably extract motion direction and amplitude from scene in real time.
+Such methods promise to allow for low power visual motion estimation in real time.
+TrueNorth is estimated to consume mW and the silicon retina consumes approximately mW chip only omitting FPGA for communication which can be removed for dedicated applications.
+This setup can then easily be used in embedded devices such as drones or autonomous driving.
+Section II introduces both the model IBM TrueNorth Neurosynaptic System and the silicon retina.
+Details of the model implementation are given in Section III.
+Section IV describes how the model was tested and results of testing are described in Section followed by discussion in Section VI.
+Direction Sensitive DS Unit The basis of the network introduced in is described in Fig.
+The original model inspired by the neural circuitry found in the rabbit retina by Barlow and Levick is based on inhibition based direction sensitive units combined in motion detectors.
+shows simplified Direction Selective DS neuron which responds spikes to the detection of motion in its preferred direction rightward.
+The DS neuron gray receives inputs from two neighbouring ATIS pixels bipolar cells.
+Each ATIS pixel orange and blue will generate an output spike when stimulated by the passing of an edge.
+For motion in the preferred direction rightward the edge will pass over the orange pixel first and the blue pixel second.
+When the edge passes over the orange pixel spike is generated and the DS neuron is excited.
+The excitatory input triggers burst of spikes from the DS neuron.
+The burst continues until the edge passes over the blue pixel at which point the blue pixel will generate an output spike which inhibits the DS neuron causing the spike burst to end.
+The time length Preferred direction Exc Inh Out Null direction Exc Inh Fig.
+stimulus from left to right first excite yellow cell the output gray which is self excitatory until it gets an strong inhibitory input blue cell as movement in the other direction right to left doesn produce any output.
+Thus this unit is directive to specified direction.
+More the timing between the beginning and the end of the output spiking give an information of the inverse velocity.
+Inspired by .
+of the spike burst encodes the time taken for the edge to pass from the orange pixel to the blue pixel thus providing information on the edge velocity in the preferred direction.
+For motion in the opposite direction leftward the inhibition from the blue pixel will arrive before the excitation from the orange pixel.
+Due to the initial inhibition the later excitation from the orange pixel is not sufficient to drive the DS neuron membrane potential above threshold and thus the DS neuron does not spike in response to leftward motion.
+The full direction is obtained with combination of four single DS units as shown in Fig.
+In implementation there is possibility of receiving an isolated noise spike from the orange pixel which would cause the DS neuron to begin bursting and continue bursting indefinitely.
+To handle this case delayed copy of the spikes from the orange pixel are used to inhibit the DS neuron thus limiting the maximum burst length to the length of delay used.
+Event based Sensor Conventional image sensors sample the visual scene at fixed temporal periods framerate.
+All pixels acquire light in synchronous fashion by integrating photons over fixed timeperiod.
+When observing dynamic scene this framerate no matter its value will always be wrong because there is no relation whatsoever between the temporal dynamics of the scene and the acquisition period.
+This leads to simultaneous over sampling and under sampling of different parts of the scene motion blur for moving objects and data redundancy for static background.
+Assembly of the DS units North South West East.
+The direction of the movement is gathered by taking in consideration for each pixel vertical and horizontal component.
+Inspired by .
+Event based sensors also known as silicon retinae are an alternative to fixed frequency imaging devices.
+In these devices time varying signal is sampled on its amplitude axis instead of time axis leading to non uniform sampling rate that matches the temporal dynamics of the signal as shown on Fig.
+The Asynchronous Time based Image Sensor ATIS is an QVGA array of asynchronous independent pixels each combining change detection unit and an absolute gray level measurement unit.
+Each time pixel detects significant change in luminance in its field of view an event is generated.
+Each event can be represented as triplet ev being the th event where is the event spatial coordinates its timestamp and its polarity indicating if the change is an increase or decrease in luminance.
+In this work only the change detection unit is used.
+The TrueNorth Environment TrueNorth Chip consists of network of neurosynaptic cores with programmable connectivity synapses and neuron parameters.
+Connectivity between neurons follows block wise scheme.
+Each core has input axons with programmable connectivity to any of the neurons in that core.
+Each neuron output can be routed to single axon anywhere on the chip.
+All communications to from and within chip are performed asynchronously .
+Each TrueNorth neurosynaptic core is made of axons synapse crossbar and neurons Fig.
+In this paper the NSe board was used containing cores neurons synapses embedded in board with Zynq FPGA containing an ARM core Fig.
+The TrueNorth topology.
+Each neurosynaptic core has axons synapse crossbar and neurons.
+Information flows from axons to neurons gated by binary synapses where each axon fans out in parallel to all neurons thus achieving fold reduction in communication volume compared to point to point approach.
+Network operation is governed by discrete time step.
+In time step if the synapse value for particular axon neuron pair is non zero and the axon is active then the neuron updates its state by the synaptic weight corresponding to the axon type.
+Next each neuron applies leak and any neuron whose state exceeds its threshold fires spike .
+IBM NSe board cores Million neurons and Million synapses and ATIS sensor with native link used for this paper.
+MPLEMENTATION TrueNorth implementation of the model was achieved by carefully configuring single tile able TrueNorth core thanks to the tools presented in to handle small local region of the input space and then tiling enough copies of these cores to cover the full input image.
+Within each core neurons are divided into three main modules shown in different colors in Fig.
+The first module red receives input spikes from ATIS and generates copy of these spikes which can be used for further processing by the other two modules.
+The second module blue implements the delay required to generate the delayed inhibition for the DS neurons.
+The third module green implements the DS neurons.
+Each module is described further below.
+Input Module The input stage provides copy of the input spikes which serve as inputs to the DS neuron module and delay module.
+The input stage is also used to enforce refractory period which limits the minimum allowable time between two input spikes from the same pixel by blocking the second spike if it falls within of the first.
+refractory period of ms is implemented using refractory neuron model see Table .
+When at rest state membrane potential of zero the neuron should fire an output spike as soon as an input spike is received.
+This is achieved by enforcing where is the excitatory synaptic weight is the leak and is the neuron threshold.
+Arrangement of TrueNorth core implementing the motion model.
+Refractory red Delay Blue and DS green neurons are shown horizontally along the bottom of the core.
+Input axons are shown vertically on the left of the core.
+Text labels indicate the direction inputs are arriving from and outputs are routed to.
+The number of neurons horizontal axis and axons vertical axis are explicitly indicated for each part of the model.
+Shaded regions indicate areas where connections synapses exist between axons on the left and neurons at the bottom.
+After spiking the neuron resets to large negative voltage and slowly leaks back to zero thus implementing refractory period.
+The desired refractory period is achieved by setting the reset and leak values such that rr where is the desired refractory period and is the reset potential which can only take on limited values due to constraints of the chip.
+Input spikes received while the neuron potential is leaking towards zero will not cause an output spike but they will shorten the refractory period.
+The actual refractory period achieved is given by from one of the four neighbouring pixels.
+Thus the spikes from some pixels serve as input to neighbouring DS neurons which reside on different cores.
+The input stage takes care of generating copies of the spikes from these pixels and routing them to the neighbouring cores.
+Each core only sends spikes to its neighbouring cores lying to the South and East and each core receives input spikes from its neighbouring cores in the North and West.
+The number of neurons required by the input module is therefore in where and specify the pixel size of the image region in and direction processed by single core.
+The input module implementing refraction is shown in red in Fig.
+Delay Module The delay module implements the delay required by the delayed DS neuron inhibitory input.
+Delays of milliseconds are implemented using the Delay neuron model of Table .
+When at rest zero membrane potential then neuron will remain at rest until an input spike is received.
+An input spike will push the membrane potential above zero and once above zero the neuron membrane potential will leak towards positive threshold.
+The delay is implemented by the time taken to leak to the positive threshold.
+Once the threshold is reached an output spike is emitted and the neuron will be reset back to the rest state.
+disadvantage of the second approach is that if two input spikes arrive from the same pixel at times and such that only single delayed output spike will be generated and the output spike will be generated with delay millseconds after .
+To avoid such complications we use the refractory period from the input stage to limit the probability of having two spikes occur close together.
+More specifically we choose such that .
+All input spikes from the region covered by the core must be delayed and copies of the delayed spikes at the South and East boundaries must be generated for neighbouring cores.
+Thus the total number of neurons required for the delay module delay is delay in .
+The delay module blue in Fig.
+receives inputs from the refractory input module red as well as input from the refractory input modules of the cores to the North and West.
+The delay module generates outputs which feed back to the same core as well as output for use in processing of the cores to the South and East.
+DS Module The DS module holds the DS neurons.
+The parameters for each neuron are shown in Table .
+There are four DS neurons where is the number of spikes received during the refractory period .
+To ensure that the achieved refractory period is as close as possible to the desired refractory period the term must be minimized.
+The minimum value which still satisfies constraint occurs when .
+Connectivity on TrueNorth is bound by certain constraints one of which is that spike can only be routed to one core.
+This constraint can be overcome by implementing multiple identical neurons on the same core.
+Each neuron will then generate an identical output thereby providing multiple copies each of which can be routed to different cores.
+In the case of our TrueNorth model there are four co located DS neurons at every pixel location and they each require input TABLE Neuron parameters per image location so core covering an image region of size by pixels will require DS neurons.
+The DS neurons are shown in green in Fig.
+and receive input from both the input refractory module and the delay module of the current core as well as from the cores to the North and West.
+Parameters TrueNorth neurons are variant of linear leaky integrate and fire model with tunable parameters as mentioned in .
+Table contains the neuron parameters for each population.
+The total number of neurons required by core is in delay DS .
+The values and maximize the image area processed by the core subject to the constraint that the core only has neurons.
+The number of axons used is less than the number of neurons so neurons are the limiting factor.
+identity cores are used to relay the ATIS input to the motion model see Section III .
+For the motion model to cover the pixel input image requires another cores.
+In total the TrueNorth model uses cores to compute motion at all locations in the input image space.
+neurons are used per core usage of neurons per core is achievable if and but each core would still only be processing pixels and thus such an arrangement is less efficient.
+Interpreting the Result To interpret the output spikes from the network at particular pixel location the outputs of all four of the DS neurons located at the pixel are combined.
+The same input spike will excite all four DS neurons so they should all start bursting simultaneously unless they are already inhibited.
+We use the notation to denote the length of the burst from the neuron sensitive to motion in the positive direction.
+The velocity can then be calculated using where and indicate the component of velocity in the and directions respectively in units of pixels per millisecond.
+Self excitatory state The output neuron of the DS unit should be self excitatory until it receives strong inhibitory spike.
+This behavior was achieved by setting the reset potential to be higher than the threshold .
+Then when the membrane potential crosses once the threshold the cell enters self excitatory state until strong inhibition link is received.
+Sometimes due to noise the inhibitory spike can be missing.
+To prevent cell to spike indefinitely and second strong inhibition spike is generated and delayed typically ms as the excitation spike is generated.
+ATIS TrueNorth link The ATIS and TrueNorth chips both use variants of the Address Event Representation AER protocol .
+However the two are not directly compatible so the Opal Kelly XEM board with Xilinx Spartan FPGA which powers and configures ATIS is also used to convert the ATIS AER signals to TrueNorth AER signals.
+The ATIS AER data consists of an absolute pixel address and polarity all of which are communicated in parallel when the AER request line is active.
+The TrueNorth AER data consists of relative core address an axon address and bit target time.
+The data is communicated in two phases with half the bits being communicated in parallel during each phase.
+The TrueNorth reset and kHz clock tick signals are shared with the Opal Kelly board so that it can keep track of the state of TrueNorth internal bit time.
+All events are communicated to TrueNorth with target time ms later than the current time.
+one to one mapping from ATIS pixels to TrueNorth neurons is generated such that each TrueNorth core accepts events from pixel region with polarity being ignored.
+An array of identity cores is instantiated at the physical core locations targetted by the ATIS interface.
+These identity cores generate copy of the spikes they receive which can then be routed to the rest of the TrueNorth model.
+This interface arrangement uses an extra cores but allows the model to be rapidly changed by only reconfiguring TrueNorth instead of having to reprogram the ATIS FPGA to target different cores and neurons for different TrueNorth models.
+Sources of Visual Data Two sources of visual data are used in this work recording of black pipe rotating in front of white background using Speed .
+The two recordings used in this paper.
+and show images of rotating pipe and spiral respectively from the sensor viewpoint.
+The direction of rotation is shown by the green arrows inset.
+and show ms each of the pipe and spiral recordings.
+Red points indicate OFF events decreases in intensity while blue points indicate ON events increases in intensity.
+Axes directions used in and are shown in the top left.
+originally presented in and recording of rotating spiral .
+The pipe and spiral sequences are both ATIS recordings in which ground truth for motion can be predicted to quantify the accuracy of the output.
+The pipe and spiral recordings are shown in Fig.
+This motion is modelled as described below.
+Modelling Motion for the Rotating Pipe We use recording of just over half rotation of the pipe due to symmetry the second half of the rotation will look almost identical to the first.
+full rotation takes roughly seconds so we use second recording.
+The rotating pipe was modelled as having two parallel edges spaced width of apart from each other and rotating about point centered between them.
+Motion of the pipe could then be modelled where is rotation matrix which varies with time to model rotation of the pipe is the angular velocity of the pipe Location gives the pixel location of points on the pipe as function of time their position on the edge of the pipe and the location of the center of the pipe .
+The speed of each point is dependent only on its position on the pipe while the direction depends on and because one half of the pipe is moving in the opposite direction to the other.
+The pipe has finite length of pixels thereby limiting .
+The recording is long enough for half rotation of the pipe thereby limiting .
+The speed and direction given by are the components perpendicular to the edges of the pipe.
+The direction of the and axes are shown top left of Fig.
+Modelling Motion for the Rotating Spiral The spiral stimulus does not exhibit the same symmetry as the pipe so we use recording of full rotation of the spiral which takes seconds.
+The shape of the spiral stimulus was parameterized by angle with variable from which the speed direction and location of motion can be modelled using .
+rad where is the radial distance to the spiral from the center .
+Location describes the location of the spiral edges.
+Speed and Direction give the speed and direction of motion respectively.
+The Cosine and Sine terms in the speed and direction equations account for the fact that the spiral is not perpendicular to the radial vector second term in Location .
+Location cos sin Speed cos ln Direction sin ln Fig.
+representation of network result on the Spiral data.
+The direction of movement is color coded in the HSV space.
+Some individual isolated spikes are flow estimates generated in response to sensor noise.
+ESULTS Output spikes are sent from the board as UDP packets.
+simple UDP receiver code for visualizing the output spikes was developed that captures UDP packets decodes them and plots the results of the flow direction and velocity.
+The implemented network as presented in Section III uses and leading to use of cores neurons.
+Feeding this network with input from rotating spiral as shown in Fig.
+gives results shown in Fig.
+The estimated direction of movment is color coded in the HSV space.
+shows the estimated error for this network.
+Here the proposed approach is able to extract the direction of movement with an absolute error mean of .
+This error is mainly located at the end of the edges where no neighborhood is available thus given wrong measurements.
+shows representation of the optical flow estimates arising from the spiral data.
+shows the angular error for the same spiral recording.
+shows the average endpoint error for the spiral data.
+video of the spiral result is available online at .
+shows similar angular error for the pipe data.
+video of the pipe results can be found online at .
+shows snapshot of the output from data captured with the sensor hand held in the lab.
+video of this data is available online at .
+ISCUSSION The model presented here is capable of estimating visual motion in real time with good accuracy but there are some limitations.
+The method described uses of the cores available on TrueNorth to estimate optical flow at every pixel over the full ATIS resolution of .
+To extend the method to operate at higher resolutions such as the prototype pixel DAVIS sensor would require either using multiple TrueNorth Fig.
+One can notice that the error is mainly located at the end of edges due to the lack of adjacent active pixels.
+In some extend it is impossible to compute flow here.
+Top view of the output of the network.
+chips or only computing optical flow at every second pixel in the and directions.
+Of the neurons available on each TrueNorth core are unused.
+Of the remaining neurons are used to copy spike signals across the core boundaries to prevent motion estimation artifacts at the core boundary.
+Since copying the signal across the core boundary introduces tick delay the inputs to each core must also be delayed tick before processing which uses another of the used neurons.
+The block connectivity of TrueNorth has many advantages for parallelizing local computations in each core but at the cost of requiring spikes to be copied between neighbouring blocks which ends up using neurons per core.
+Another constraint is imposed by the time resolution of TrueNorth which is operating at ms tick interval.
+This time quantization results in each DS unit output speeds being Fig.
+Average Endpoint Error AEE for the spiral input.
+Our network is able to reconstruct the velocity vector with an average error of error which is mainly located at the edges of the spiral where it is impossible to now the speed by our method.
+Such quantization can result in large error for large speeds since the quantized bins are further apart at high speed and speeds faster than pixel ms will be detected as .
+The maximum detectable speed could be increased by placing DS input pixels further apart.
+spacing of pixels between the DS unit input pixels would result in maximum possible speed of pixels ms.
+However this approach would aggravate the edge correspondence problem because it becomes less likely that the two pixels are seeing the same edge.
+Another possible method for increasing the maximum detectable speed is to reduce the tick period for TrueNorth.
+While this is definitely possible maximum speed of pixel ms was deemed good enough and reducing the tick period of TrueNorth was not explored further.
+The slowest speed which can be detected is set by the length of the delay .
+Increasing the spacing of DS pixels to would also increase this minimum detectable speed to .
+There is tradeoff between the slowest detectable stimulus and the minimum allowable time between two subsequent stimuli.
+For two nearby fast moving stimuli to each be uniquely detected and measured their onsets must be spaced as least ms apart.
+Thus for fast moving stimuli it is desirable to have be small but for slow stimuli we require to be large.
+Spike IO bandwidth of the TrueNorth chip also poses constraint.
+The TrueNorth chip has four spike IO ports North South East West each capable of spikes per millisecond.
+On the NSe development platform used in this work all outputs spikes are communicated to Xilinx Zynq through one port.
+Although spikes ms is lot the model presented in this paper does generate lot of output spikes.
+The worst case scenario happens in complex scenes with lots of slowly moving edges.
+Edge density increases the number of DS units which respond while slow moving edges generate lot more Fig.
+One can notice that the error is mainly located at the end of edges due to the lack of adjacent active pixels.
+In some extend it is impossible to compute flow here.
+Top view of the output of the network.
+spikes than fast moving edges.
+An isolated noise event at single pixel is particularly bad culprit for generating spikes since it will simultaneously activate all four DS units located at that pixel and each of these DS units will generate train of spikes before self inhibiting.
+If too many output spikes are generated the TrueNorth chip tick period will extend to allow time for the spikes to be communicated which will distort the estimated flow which assumes ms tick.
+In the case where pre recorded data is being run through the model instead of live ATIS data the TrueNorth Neurosynaptic System will input spikes in accordance with the slowed down tick thereby still allowing the model to estimate speeds accurately but the system will run slower than real time.
+On chip spike communication is much faster than off chip spike communication so in future method which interprets velocity on chip and more efficiently Left Up Right Down Left Direction Speed pixels second Fig.
+Snapshot from video showing optical flow output from TrueNorth for data captured while moving the ATIS sensor by hand in the lab.
+The leftmost image shows the scene from similar angle captured using cellphone camera.
+The middle shows the direction of motion detected and the right shows the speed.
+Strong vertical and horizontal edges come out clearly but the direction of motion differs because the network estimates the normal component of optical flow.
+communicates the results off chip can help to mitigate the IO constraint.
+The model described in this paper can be classified as token based method where token is generated whenever an edge passes over pixel.
+The actual gradient of the edge is never estimated the gradient just has to be large enough to trigger spike from the ATIS pixel.
+Large gradients may result in multiple spikes in response to single edge but the refractory period of the first stage will eliminate these secondary spikes.
+Much like many other event based optical flow methods this method only estimates flow at edges and it estimates normal flow optical flow normal to the edge direction.
+However some event based methods do estimate gradients for use in optical flow computation or use global constraints to estimate optical flow for image regions where little or no gradient is present .
+Currently the output spike signals must be interpreted off chip to extract the velocity information.
+Since of the TrueNorth cores are unused there remains room to develop on chip interpretation of the spikes to extract velocity.
+However the output of the TrueNorth chip is always in spiking format so such development work would simplify but not eliminate the off chip velocity extraction.
+ONCLUSION SNN method for normal optical flow computation from silicon retina data has been proposed.
+The method is capable of measuring the speed of edges in the range of pixels ms to pixel ms in real time.
+The light signal coming into the vision sensor is transduced into spikes by silicon retina.
+These spikes are then fed into the SNN for processing which provides an output estimate also encoded as spikes.
+This network consuming mW for TrueNorth mW for the ATIS omitting FPGA used for communication which can be removed for targetted applications running real time and using cores neurons is able to extract optical flow with both low angular error rate below degrees and Average Enpoint Error AEE of for density estimation of .
+CKNOWLEDGMENTS This work was partially achieved during the nd edition of the Telluride neuromorphic workshop in Telluride Colorado .
+The authors would like to thank the organizers and all the staff of this workshop for the fruitful discussions and exchanges that took place there.
+Reiff and .
+Borst On and off pathways in drosophila motion vision Nature vol.
+Watson and .
+Ahumada Jr look at motion in the frequency domain .
+Heeger Model for the extraction of image flow JOSA vol.
+fleet and ss beauchemin performance of optical flow techniques International Journal of Computer Vision vol.
+Ranson and .
+McNeill Determination of displacements using an improved digital correlation method Image and vision computing vol.
+Weickert scale space approach to nonlocal optical flow calculations in International conference on scale space theories in computer vision .
+Cremers and .
+Brox Flownet Learning optical flow with convolutional networks in Proceedings of the IEEE International Conference on Computer Vision pp.
+Pollefeys An open source and open hardware embedded metric optical flow cmos camera for indoor and outdoor applications in Robotics and Automation ICRA IEEE International Conference on .
+McCulloch and .
+Pitts What the frog eye tells the frog brain Proceedings of the IRE vol.
+Barlow and .
+Levick The mechanism of directionally selective units in rabbit retina.
+The Journal of physiology vol.
+Mead An integrated analog optical motion sensor .
+Delbruck Silicon retina with correlation based velocity tuned pixels IEEE Trans.
+Srinivasan Asynchronous frameless event based optical flow Neural Networks vol.
+Orchard and .
+Etienne Cummings Bioinspired visual motion estimation Proceedings of the IEEE vol.
+Aloimonos Contour motion estimation for asynchronous event driven cameras Proceedings of the IEEE vol.
+Davison and .
+Leutenegger Simultaneous optical flow and intensity estimation from an event camera in Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition pp.
+Brosch and .
+Neumann Event based optical flow on neuromorphic hardware in proceedings of the th EAI International Conference on Bio inspired Information and Communications Technologies formerly BIONETICS on th EAI International Conference on Bio inspired Information and Communications Technologies formerly BIONETICS .
+ICST Institute for Computer Sciences Social Informatics and Telecommunications Engineering pp.
+Conradt Bio inspired optic flow detection using neuromorphic hardware poster.
+Etienne Cummings and .
+Thakor spiking neural network architecture for visual motion estimation in Biomedical Circuits and Systems Conference BioCAS IEEE .
+Benosman Event based computation of motion flow on neuromorphic analog neural platform Frontiers in neuroscience vol.
+Delbruck Retinomorphic event based vision sensors bioinspired cameras with spiking output Proceedings of the IEEE vol.
+Matolin and .
+Wohlgenannt QVGA dB dynamic range frame free PWM image sensor with lossless pixel level video compression and time domain CDS IEEE Journal of Solid State Circuits vol.
+Cassidy .
+million spiking neuron integrated circuit with scalable communication network and interface Science vol.
+Modha Deep neural networks are robust to weight binarization and other non linear distortions arXiv preprint arXiv .
+Cassidy .
+Cognitive computing building block versatile and efficient digital neuron model for neurosynaptic cores in Neural Networks IJCNN The International Joint Conference on .
+Cassidy .
+Cognitive computing programming paradigm corelet language for composing networks of neurosynaptic cores in Neural Networks IJCNN The International Joint Conference on .
+IEEE pp.
+Boahen Point to point connectivity between neuromorphic chips using address events IEEE Trans.
+Circuits Syst.
+Signal Process.
+Lab scene optical flow result.
+be tTkGbV .
+Roth .
+Black and .
+Szeliski database and evaluation methodology for optical flow International Journal of Computer Vision vol.
+Germain Haessig received the .
+and the Agrgation degree in electrical engineering from Ecole Normale Superieure de Cachan and the .
+Sc degree in advanced systems and robotics from University Pierre and Marie Curie .
+degree in neurally inspired hardware systems and sensors within the Vision Institute Paris.
+Andrew Cassidy degree in electrical and computer engineering from Carnegie Mellon University Pittsburgh PA USA in degree in electrical and computer engineering from Johns Hopkins University Baltimore MD USA in .
+He is Research Staff Member in the BrainInspired Computing group at IBM ResearchAlmaden San Jose CA USA.
+He was one of the lead researchers in developing the TrueNorth neurosynaptic processor as part of the DARPA SyNAPSE program.
+His expertise is in non traditional computer architecture and he is experienced in architectural optimization design and implementation particularly for machine learning algorithms and cognitive computing applications.
+He has authored over publications in international journals and conferences.
+Rodrigo Alvarez Icaza is Research Staff Member in the Brain Inspired Computing group at IBM Research Almaden where he was one of the lead developers of the TrueNorth processor.
+degree in Bioengineering from Stanford University degree in Bioengineering from the University of Pennsylvania .
+His research interests are focused on brain inspired system architecture and their application on real time control systems and robotics.
+He has authored over patents and publications in international journals and conferences.
+Ryad Benosman received the .
+degrees in applied mathematics and robotics from University Pierre and Marie Curie in and respectively.
+He is Associate Professor with University Pierre and Marie Curie Paris France leading the Natural Computation and Neuromorphic Vision Laboratory Vision Institute Paris.
+His work covers neuromorphic visual computation and sensing.
+He is currently involved in the French retina prosthetics project and in the development of retina implants and cofounder of Pixium Vision french prosthetics company.
+He is an expert in complex perception systems which embraces the conception design and use of different vision sensors covering omnidirectional degree wide field of view cameras variant scale sensors and non central sensors.
+He is among the pioneers of the domain of omni directional vision and unusual cameras and still active in this domain.
+He has been involved in several national and European robotics projects mainly in the design of artifcial visual loops and sensors.
+His current research interests include the understanding of the computation operated along the visual systems areas and establishing link between computational and biological vision.
+Ryad Benosman has authored more than scientific publications and holds several patents in the area of vision robotics and image sensing.
+In he was awarded with the national best French scientific paper by the publication La Recherche for his work on neuromorphic retinas.
+Garrick Orchard is Senior Research Scientist at Temasek Laboratories and the Singapore Institute for Neurotechnology SINAPSE at the National University of Singapore.
+degree with honours in electrical engineering from the University of Cape Town degrees in electrical and computer engineering from Johns Hopkins University Baltimore USA.
+He was named Paul .
+Renoff fellow in Virginia and Edward .
+fellow in and Temasek Research Fellow in .
+He received the Johns Hopkins University Applied Physics Labs Hart Prize for Best Research and Development Project and won the best live demonstration prize at the IEEE Biomedical Circuits and Systems conference .
+His research focuses on developing neuromorphic vision algorithms and systems for real time sensing on mobile platforms.
+His other research interests include mixed signal very large scale integration VLSI design compressive sensing spiking neural networks visual perception and legged locomotion.

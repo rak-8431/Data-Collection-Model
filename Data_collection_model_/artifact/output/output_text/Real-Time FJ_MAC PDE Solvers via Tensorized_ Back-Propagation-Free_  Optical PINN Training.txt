@@ -1,0 +1,153 @@
+Real Time FJ MAC PDE Solvers via Tensorized Back Propagation Free Optical PINN Training Yequan Zhao Xian Xiao Xinling Yu Ziyue Liu Zhixiong Chen Geza Kurczveil Raymond .
+Beausoleil Zheng Zhang University of California Santa Barbara Hewlett Packard Labs Hewlett Packard Enterprise Equal Contributions Abstract Solving partial differential equations PDEs numerically often requires huge computing time energy cost and hardware resources in practical applications.
+autonomous systems supersonic flows that have limited energy budget and require near real time response.
+Leveraging optical computing this paper develops an on chip training framework for physics informed neural networks PINNs aiming to solve high dimensional PDEs with fJ MAC photonic power consumption and ultra low latency.
+Despite the ultra high speed of optical neural networks training PINN on an optical chip is hard due to the large size of photonic devices and the lack of scalable optical memory devices to store the intermediate results of back propagation BP.
+To enable realistic optical PINN training this paper presents scalable method to avoid the BP process.
+We also employ tensor compressed approach to improve the convergence and scalability of our optical PINN training.
+This training framework is designed with tensorized optical neural networks TONN for scalable inference acceleration and MZI phase domain tuning for in situ optimization.
+Our simulation results of dim HJB PDE show that our photonic accelerator can reduce the number of MZIs by factor of with only and to solve this equation.
+This is the first real size optical PINN training framework that can be applied to solve high dimensional PDEs.
+Introduction Partial differential equations PDEs are used to describe numerous science and engineering problems.
+finite difference or finite elment normally requires huge amount of computing resources and run time due to the resulting large scale algebraic equations.
+As result traditional PDE solvers are often run on powerful workstation or HPC platform.
+Recently physics informed neural networks PINN have emerged as promising meshless approach to solve high dimensional or parametric PDEs in both forward and inverse problems.
+While PINN can overcome the curse of dimensionality caused by numerical discretizations training realistic PINN is still expensive in many cases limiting their applications in real time scenarios where repeated and fast training is required.
+For instance in safety verification and control of autonomous systems Hamiltonian Jacobi Issac HJI PDE or Hamiltonian Jacobi Bellman HJB PDE has to be solved repeatedly as the sensor data and avoidance specification updates.
+Training such PINN on powerful GPU can take over hours whereas there are strict requirements on the latency and energy cost of the embedded computing platforms.
+This prevents the real time safety aware decision making for autonomous systems.
+In medical imaging such as electrical property tomography th First Workshop on Machine Learning with New Compute Paradigms at NeurIPS MLNPCP .
+each training can take dozens of hours and the measured MRI data is private.
+It is highly desirable to speed up the training on local edge device.
+This motivates the training of PINNs on light edge devices to enable real time sensing and decision making.
+Optical neural network ONN accelerators provide promising solution for real time inference and training .
+However training PINNs on photonic chips is very challenging due to three constraints.
+Firstly photonic multiply accumulate MAC units such as Mach Zehnder interferometers MZIs are much larger of microns than CMOS transistors resulting in low integration density.
+real size PINN with model parameters can easily exceed the available chip size with the square scaling rule where an optical weight matrix requires MZIs .
+Secondly it is hard to realize on chip training on photonic chips.
+Several back propagationBPfree methods are proposed to circumvent the hardware unfriendly nature of error feedback in BP .
+Unfortunately these methods are also limited by their scalability issue.
+Thirdly the loss for PINN training includes higher order derivatives that require multiple BPs to accurately compute.
+Due to the inefficiency of in situ BP an alternative numerical method is needed for photonic implementation.
+Paper Contributions.
+This paper proposes the first optical training framework that can handle realistic large size PINNs on the integrated photonic platform.
+Our major contributions include We employ BP free approach using only additional inferences to calculate gradient and derivative estimation enabling training PINN and solving realistic PDEs on photonic chip.
+We utilize tensor compressed format to reduce the number of photonic devices and to improve the convergence of the BP free optical PINN training framework.
+We demonstrate numerical simulation of the optical PINN training method to solve dimensional HJB PDE.
+Our method is robust to hardware imperfection and achieves competitive performance while reducing MZI devices and requiring only and to solve this PDE.
+Our approach greatly advances the state of the art and it can handle optical training of fully connected networks with sizes up to .
+This work will pave the way for future real time and fJ MAC computing for solving complex high dimensional PDEs.
+The unitary matrices and are implemented by MZIs in Clements mesh .
+The parametrization of and is given by ij where is diagonal matrix and each dimensional rotator ij can be implemented by MZI containing two phase shifters and two splitters.
+We denoted all programmable phases as and is parametrized as .
+MZIs using the tensor train TT decomposition algorithm.
+Let be generic weight matrix in neural network.
+We factorize its dimension sizes as and fold into way tensor and parameterize with the TT decomposition .
+Here is the th slice of the TT core by fixing its nd index as and rd index as .
+The vector .
+is called TT ranks with the constraint .
+This TT representation reduces the number of unknown variables from Lk to .
+The detailed architecture of TONN can be found in .
+Physics Informed Neural Networks PINNs and Tensor compressed PINNs Consider the well posed initial value partial differential equation PDE problem described by Figure The overall architecture of the BP free optical training accelerator.
+where and are the spatial and temporal coordinates and denote the spatial domain and time horizon respectively is general nonlinear differential operator represents the initial condition is the solution for the PDE described above.
+In PINNs neural network parameterized by is substituted into PDE resulting in residual defined as .
+The parameters can be obtained by minimizing the loss where and are the residuals of the PDE and the initial or terminal condition respectively.
+To adapt PINNs to the edge with constraints in memory computation and energy introduced tensor compressed PINN framework where fully connected layers are decomposed into series of TT cores as in .
+BP Free Optical Training Accelerator for Tensor Compressed PINN Overall Architecture Figure TONN The designed tensor compressed optical inference accelerator based on the TONN architecture with wavelength and space multiplexing.
+The block diagram of our optical PINN training accelerator is shown in Fig.
+This accelerator does not perform any BP.
+Instead it repeatedly call an optical inference accelerator TONN to obtain some loss information.
+The collected loss information is process in digital control system and gradient information is estimated via zeroth order optimization to update PINN model parameters.
+Since propagations are not used intermediate results will not be computed or stored on the photonic chip.
+In the following we give the details of our TONN design and BP free training method.
+Tensor compressed Optical Inference Accelerator Design We present two designs of optical neural networks based on tensor train TT compression.
+The TT based optical neural network design can greatly reduce the number of photonic devices latency and energy cost.
+Furthermore it can reduce the number of on chip training variables and improve the convergence of the on chip training framework.
+The first design called TONN is illustrated in Fig.
+In this design the tensor multiplications between the input data and all tensor train cores the whole tensorized matrix are realized in single clock cycle by cascading the photonic tensor cores in the space domain and adding parallelism in the wavelength domain.
+The second design called TONN and shown in Fig.
+uses single wavelength parallel photonic tensor core with time multiplexing.
+Compared with TONN exhibits smaller footprint at the Figure TONN The designed inferexpense of higher latency and additional memory re ence accelerator using single wavelengthquirements.
+In each clock cycle the photonic tensor parallel photonic tensor core with time core with parallel processing in the wavelength domain multiplexing.
+is updated to multiply with the input tensor.
+Then the intermediate output data is stored in the buffer for the next cycle.
+Tensor Compressed BP Free PINNs Training We adopt the idea of to implement fully BP free PINN training method to mitigate the memory bottleneck of on chip photonic computing.
+In PINN training the BP process should be avoided in both the loss function evaluation and in the SGD type optimization step.
+BP free Loss Evaluation.
+The differential operator in involves first order and high order derivatives of with respect to .
+It is hard to compute these derivatives via BP process on photonic chip.
+Two methods can be used to address this issue.
+The first method is finite difference which calculates the derivatives by perturbing each element of .
+An alternative method uses sparsegrid Stein estimator .
+Both method only require few additional inferences with coordinate wise perturbed input data to estimate first and second order derivatives then compute .
+MZIs do not need to be re programmed when estimating the derivatives.
+BP free Gradient Estimation in SGD type Optimizers.
+Stochastic gradient descent SGD and its variants are the mainstream optimizer for neural network training.
+In our optical PINN training framework we use zeroth order gradient estimator Simultaneous Perturbation Stochastic Approximation SPSA to obtain randomized estimation of the gradient.
+Specifically given model parameterized by and loss function SPSA computes randomized gradient estimation .
+samples drawn from and is the sampling radius.
+In practice we further adopt the concept from signSGD and its ZO counterpart ZO signSGD to de noise the SPSA gradient estimation by preserving only the sign for each update.
+Specifically given learning rate the PINN model parameters are updated as sign Note that we fully leverage the benefits of the tensor compressed model in both inference and training.
+The neural network is parameterized by all programmable MZI phases in each photonic TT core .
+The photonic TT cores that approximate weight matrix are directly employed in the inference and updated in the training.
+Since the gradient variance of the SPSA method grows as the dimensionality of training variables increase the tensor compressed format can dramatically reduce the gradient estimation variance and improve the convergence of the ZO training framework.
+SPSA requires additional loss evaluations to estimate the gradients.
+During the training process after evaluating the digital control system generates perturbation vector and program all MZIs simultaneously.
+Then the same training data is shed into the inference accelerator again to conduct the additional inferences .
+After additional inferences the digital control system averages over the loss values and then estimates the gradient finally updates all MZIs with their updated value simultaneously.
+Experiments Results We evaluate our proposed BP free tensor compressed PINN training by training PINN arising from high dim optimal control of robots and autonomous systems.
+We consider the following dim HJB PDE .
+The exact solution is .
+The baseline neural network is layer optical neural network denotes the number of neurons in the hidden layer with sine activation.
+We approximate the solution by transformed neural network where is the base neural network or its TT compressed version.
+We remark that the transformed network is designed to ensure our approximated solution exactly satisfies the terminal condition.
+Numerical Simulation Results All numerical simulations are based on software implementation built upon PyTorch backend and TorchONN library to simulate the computational model of an optical computing platform.
+To show the effectiveness and robustness of our design we compared our method with different training paradigms.
+CPUs and GPUs then mapping the trained model to photonic devices.
+the input are computed by BP.
+phase shifters in MZIs on chip and trains from scratch.
+For off chip training we implemented hardware aware training that incorporates various hardware imperfections and its counterpart hardware unaware training that runs on an ideal computational model.
+The hardware aware training is hardware restricted learning problem where we considered phase shifter coefficient drift caused by fabrication variations and thermal cross talk between adjacent devices and phase bias due to manufacturing error and the objective became arg min .
+For on chip training we incorporate the same hardware imperfections to mimic the actual analog hardware.
+Table Software simulation results.
+Both ONN and TONN are three layer MLPs with sine activation.
+denotes off chip training On.
+denotes on chip training and noise denote hardwareunaware and aware training respectively.
+For off chip training we reported the validation loss after mapping to hardware with noise and the original validation loss in parentheses.
+For on chip training we reported the final validation loss.
+Network Neurons Params Off.
+Our results are provided in Table.
+the ground truth.
+After training our proposed BP free tensor compressed PINN training achieves validation loss of .
+indicating that the model fits the ground truth well.
+The tensor compressed ONN outperforms the un compressed ONN indicating that our tensor compressed training is capable of preserving the expressive power of wide ONN with greatly reduced model parameters fewer in this case.
+Off chip training achieves similar validation loss on the pre trained model.
+However after mapping to real photonic devices the performance greatly degrades due to the hardware imperfection.
+The hardware aware training does not help significantly as the imperfection model in software is not identical to real hardware.
+Our proposed method inherently circumvents this problem as it directly tunes on the fabricated hardware during on chip training thus demonstrating better robustness and better performance.
+System Performance The system performance for the accelerators based on ONNs and TONNs are evaluated and compared as shown in Table assuming the III on Si device platform .
+Since we only use several additional inferences to estimate the gradients and derivatives multiplication of number of inference and energy consumption or latency per inference indicates the energy and training efficiency respectively.
+For the TONN design the first two MLP layers are both factorized as with TT ranks as .
+The total number of wavelengths used is .
+The SVD implementation of the arbitrary matrices is considered in the calculation.
+Table Comparison of the of MZIs energy inference latency and photonic footprint Network Params of MZIs Energy Latency Footprint inference ns mm ONN .
+Energy Consumption The total energy of the accelerators is mainly consumed in the ADC DAC and digital control systems.
+Here we focus on the photonic energy consumption per forward which consists of five parts laser wall plug power microring modulator power MZI mesh power microring add drop filter power and PD receiver power.
+The conventional ONN has insurmountable optical loss due to the square scaling rule so the energy cannot be calculated.
+The TONN consumes slightly less energy per forward due to lower insertion loss even though it requires cycles.
+Latency The latency per inference in on chip training is calculated by inference cycle DAC tuning opt ADC DIG where DAC is the ADC conversion delay ns tuning is the metal oxide semiconductor capacitor MOSCAP phase shifter tuning delay ns opt is the propagation latency of optical signal ns for ONN ns for TONN and ns for TONN ADC is the DAC delay ns and DIG is the digital computation overhead ns for gradient calculation and phase updates.
+The TONN uses cycles for one inference while ONN and TONN only needs one cycle.
+Training Efficiency In our HJB example we need inferences for each loss evaluation and loss evaluations for gradient estimation.
+Suppose mini batch size of .
+inferences are required for one epoch.
+The energy consumption per epoch is estimated as .
+and the latency per epoch is estimated as ms for TONN .
+On average training reaches good solution after epochs which corresponds to and for solving HJB equation.
+Footprint Only the footprint of the photonic devices which occupy the major area of the accelerator is used for comparison.
+The photonic footprint includes the areas of hybrid silicon comb laser microring resonator MRR modulator arrays photonic tensor cores MRR add drop filters photodiodes and electrical cross connects.
+It can be seen that TONN occupies much smaller footprint than TONN at the expense of much higher computational latency.
+Conclusion In this work we have proposed the first optical training framework that can handle realistic large size PINNs on the integrated photonic platform.
+By introducing tensor compressed BP free training method we have implemented large scale optical inference accelerator with significant hardware and energy reductions and an on chip training framework that only requires additional inferences for gradient and derivative estimation leading to scalable and robust optical PINN training.
+Through numerical simulations on dimensional Hamiltonian Jacobi Bellman HJB PDE our method has shown impressive model size reduction fewer MZIs ultra low energy .
+and ultra high speed .
+Future research includes further scaling up our PINN training framework investigating high speed MZI tuning methods and demonstrating an electro photonic integrated system for fJ MAC high speed PDE solvers.

@@ -1,0 +1,415 @@
+Photon efficient optical tweezers via wavefront shaping Un .
+utait Christina Sharp Michael Horodynski Graham .
+Taylor and David .
+Phillips School of Physics and Astronomy University of Exeter EX QL.
+Institute for Theoretical Physics Vienna University of Technology TU Wien Vienna Austria EU.
+School of Physics and Astronomy University of Glasgow QQ UK.
+Optical tweezers enable non contact trapping of micro scale objects using light.
+Despite their widespread use it is currently not known how tightly it is possible to three dimensionally trap micro particles with given photon budget.
+Reaching this elusive limit would enable maximally stiff particle trapping for precision measurements on the nanoscale and photon efficient tweezing of lightsensitive objects.
+Here we solve this problem by customising trapping light field to suit specific particle with the aim of simultaneously optimising trap stiffness in all three dimensions.
+Initially taking theoretical approach we develop an efficient multi parameter optimisation routine to design bespoke optical traps for wide range of micro particles.
+We show that the confinement volume of micro spheres held in these sculpted traps can be reduced by one to two orders of magnitude in comparison to conventional optical tweezer of the same power.
+We go on to conduct proofof principle experiments and use wavefront shaping inspired strategy to suppress the Brownian fluctuations of optically trapped micro spheres in every direction concurrently thus demonstrating order of magnitude reductions in their confinement volumes.
+Our work paves the way towards the fundamental limits of optical control over the mesoscopic realm.
+The ability to remotely control the motion of small particles with laser light has become key tool in diverse range of scientific disciplines from tests of fundamental physics to applications in the life sciences .
+The most widely used approach is the optical tweezer first introduced by Arthur Ashkin in enabling threedimensional trapping of microscopic dielectric particles by tightly focusing single Gaussian laser beam onto the target object.
+Since their conception optical tweezers have found multitude of applications.
+They have been used to reveal the bio mechanics of molecular motors and protein DNA interactions to drive artificial micromachines to test the fundamental relationship between entropy and information and to suspend nano particles as their motion is cooled to the quantum ground state .
+Given the widespread use of optical trapping it may seem surprising that after more than years the most commonly employed spatial shape of laser beams used to create an optical tweezer is still the conventional Gaussian beam profile first suggested by Ashkin .
+Indeed Gaussian beams do come with many advantages they are straight forward to create and highly versatile operating in broadly similar manner over wide range of micro particle sizes and shapes .
+However this versatility comes at cost Gaussian beam is typically not the optimal shape of light field to tightly trap given micro particle.
+This drawback is ex These authors contributed equally to this work Electronic address .
+butaiteexeter.
+uk Electronic address Jonathan.
+phillipsexeter.
+uk acerbated for larger particles whose size is greater than the trapping wavelength.
+Such objects which include many types of biological cells are typically only weakly optically tweezed suffering from low trapping stiffness in Gaussian beam.
+straightforward way to overcome this issue is to crank up the laser power doubling the intensity of the trapping light in turn doubles the trapping stiffness in all dimensions thus confining particle more tightly.
+Unfortunately increasing the power focused onto the trapped object can lead to variety of undesirable effects excess photons can damage photosensitive biological systems heat the particle and its local environment and increase decoherence effects in quantum ground state experiments .
+In this article we explore an alternate paradigm we demonstrate to what extent it is possible to enhance trap stiffness without increasing laser power by instead tailoring the spatial profile of the laser beam.
+Optical fields have been previously shaped in plethora of different ways to exert targeted optical forces and torques on micro particles .
+As far as enhancing trapping stiffness is concerned various beam shapes have been tried in the past .
+An important step forward was taken by Taylor et al.
+in who demonstrated that carefully sculpting the incident optical field can deliver impressive one dimensional lateral stiffness enhancements of trapped micro spheres by up to factor of compared to conventional optical tweezers of the same power .
+It is possible to identify globally optimum structured fields that accomplish these stiffness enhancements using eigenvalue based approaches .
+However as we show in Supplementary Information SI these trapping enhancements place no constraints on stiffness in other dimensions and so do not FIG.
+optimised optical trapping.
+Confinement volume of an optically trapped micro particle in conventional violet and an optimised blue optical trap with simulated trajectories of the CoM shown.
+The confinement volume corresponding to the optimised trap is times smaller.
+Simulations showing the component of the optical force exerted on micro sphere as it is displaced laterally in the direction.
+An equivalent plot to but for the component of the optical force as the micro sphere is displaced axially.
+plot for the direction is available in SI .
+Schematic of the intensity of optimised optical trap here we have accentuated the field inside the particle to present its features more clearly.
+In this figure we model micro sphere of .
+in radius with refractive index of immersed in water .
+and illuminated from the negative direction with laser light of wavelength .
+through numerical aperture NA of .
+guarantee that particle is tightly trapped in or even stably trapped at all .
+It is not straightforward to extend such eigenvaluebased strategies to enhance multi dimensional optical trapping since the stiffnesses along different directions are not independent.
+Consequently the optimum trapping field will not simply be superposition of optimal trapping fields for the individual axes.
+Thus despite multiple decades of research into optical trapping an understanding of how to calculate the shape of optimal three dimensional optical traps or the level of multidimensional stiffness enhancement they may deliver has remained out of reach .
+Here we overcome these difficulties by designing bespoke trapping beams using an integrated multiparameter optimisation strategy guided efficiently to solution by the information held within the Generalised Wigner Smith GWS operator .
+Our approach allows all three dimensions to be considered simultane ously in terms of both stiffness enhancement and trap stability.
+Remarkably we predict that custom tailored trap shapes can hold micro spheres up to factor of times more tightly than Gaussian trap of equivalent power.
+To validate this concept experimentally we develop real time optimisation routine that iteratively adapts the trapping wavefront to the shape of the particle.
+We experimentally demonstrate order of magnitude improvements in how tightly it is possible to hold microspheres in three dimensions.
+Our work establishes that dramatic gains in optical trapping efficiency are possible by judiciously structuring light fields and presents new theoretical and experimental routes to achieve them.
+Designing bespoke optical traps When submerged in liquid trapped particle is constantly jostled around by collisions with surrounding molecules which are undergoing Brownian motion.
+But regardless of the direction in which the particle is displaced the laser light of the trapping field is deflected to generate near Hookean optical restoring force pulling the particle back towards its equilibrium position.
+For small displacements this force vector is given by opt where is element stiffness matrix encapsulating the translational trapping stiffness in any direction and vector describes the particle displacement from equilibrium .
+Thermal motion of the fluid thus drives the particle centre of mass CoM to stochastically explore small region around its equilibrium position.
+To quantify the size of this region we utilise the concept of the confinement volume see Fig.
+also referred to as the thermal ellipsoid .
+The shape of the confinement volume is typically prolate ellipsoid with its long axis parallel to the optical axis of the trapping beam reflecting the lower axial trapping stiffness arising from weaker intensity gradients in this direction.
+is given by and is such that the probability of finding the CoM inside it is .
+Here is Boltzmann constant is the absolute temperature of the surrounding fluid and are the eigenvalues of which represent the stiffnesses of the optical trap along the principal axes of the thermal ellipsoid see SI .
+Our aim in this work is to find the shape of light fields that minimise the particle confinement volume by maximising all eigenvalues of the stiffness matrix simultaneously.
+We begin by investigating the level of optical trapping enhancement possible from theoretical perspective.
+We use the matrix formalism see SI to model the interaction of shaped incident light field with microscopic particle in an optical tweezers setup.
+The incident field coefficients held in the column vector are defined at the pupil plane of the objective lens expressed in the Bessel beam basis see SI enabling us to explore the consequences of spatially shaping the intensity and wavefront of the trapping beam.
+We seek the power normalised complex values of that correspond to structured light field that maximises the trapping stiffness in three dimensions while also stably holding the particle.
+To this end we employ constrained numerical optimisation routine where we treat the desired relative stiffness in each dimension as tunable parameter yielding flexibility in the final aspect ratio of the particle confinement volume see Methods and SI .
+elements of is required in order to shape the light effectively.
+This makes the problem computationally demanding with previous examples of numerical trapping field optimisation taking on the order of days to converge .
+Therefore we hone the efficiency of our optimisation routine to significantly speed up this pro cess.
+The cornerstone of our approach is the GWS operators for optical force and trapping stiffness .
+These operators reduce the evaluation of force and stiffness along particular direction to single matrix equation.
+which incident light modes are scattered into which outgoing modes indicates partial derivative with respect to the position of the particle and indicates conjugate transpose.
+Equivalent expressions can be written down for any other degree of freedom including rotations.
+Crucially and only encapsulate properties of the particle and are independent of the incident field.
+As such they only need to be evaluated once before the optimisation routine commences significantly cutting down on computational time.
+Expressions for opt and are also readily differentiable with respect to providing access to analytical expressions for gradients and Hessians thus further speeding up the optimisation.
+See SI for more detail on and including our derivations of analytical expressions for calculating the derivatives in Eqs.
+This approach reduces the time scale for single trap design from days to minutes see SI allowing us to explore the enhancements achievable over wide range of different particles.
+Theoretical trapping enhancements An example of one such optimised trap can be seen in Fig.
+here designed for micro sphere of diameter times larger than the laser wavelength.
+Our modelling shows that the achieved confinement volume is times smaller than that of conventional optical trap carrying the same power as seen in Fig.
+Figure presents optical force curves of the optimised trap indicating that the trapping stiffness has been increased by factors of and in the and directions respectively.
+we see that inside the particle the optimised optical field tracks around the micro sphere surface in stark contrast to conventional Gaussian beam which typically focuses at its centre.
+at the interface between the particle and the surrounding medium for non absorbing homogeneous and isotropic particle as in this case.
+Thus our optimiser achieves three dimensional trapping stiffness enhancement by boosting the intensity of light at the particle boundaries as well as simultaneously ensuring stable trap by balancing momentum transfer due to specular reflections from the particle.
+Figure shows the theoretical optical trapping enhancements possible for scenarios involving spherical particles of different sizes in the range .
+in radius and refractive indices .
+We optimise the complex amplitude of spatial modes within each trapping beam.
+Figures show examples of the intensities of these bespoke optical traps in transverse and axial crosssections through the particles.
+We compare the theoretical performance of these optimised optical traps against conventional optical trap of the same NA in two ways we show the directional stiffness enhancement as the factor of improvement in the eigenvalues of in Fig.
+and the confinement volume reduction rel as the factor of improvement in Fig.
+Our simulations indicate that it is possible to achieve very substantial trapping enhancements in some cases of up to fold reduction in the confinement volume and with stiffness enhancements exceeding in all dimensions simultaneously for broad range of microsphere sizes and refractive indices.
+Equivalently these reductions in particle confinement volume can be translated into improvements in relative trapping efficiency rel the factor of reduction in trapping power needed to hold particle as tightly as conventional optical trap where rel see SI .
+Exploring optical trap enhancement as function of micro sphere size and refractive index.
+Simulated trapping stiffness enhancement when compared to conventional optical trap achieved simultaneously in each dimension as function of micro sphere radius and refractive index.
+Volume and power reduction resulting from these stiffness enhancements.
+Lavender shaded areas indicate particles which cannot be stably trapped along the axial direction in conventional optical tweezers.
+Note that are plotted on logarithmic scale to better reveal detail.
+Simulated stiffness achieved with our optimised traps note that by design stiffness is times greater than the stiffness see SI and follows the exact same trend.
+Examples of optimised trap intensity cross sections the light is propagating in the positive direction and the white red outline indicates the edges of the micro sphere.
+Here we used the same parameters as in Fig.
+that rel is over factor of ten for wide range of particles predicting that the same trapping performance as conventional optical tweezer can be achieved using less than one tenth of the laser power.
+We find that these enhancements are highly repeatable irrespective of the choice of initial values used for the complex optimisation variables see SI .
+This suggests we may be finding solutions that are close to the global optimum given the set of constraints that we have enforced.
+notable feature of our method is that it predicts an extension of the range of particle parameters over which optical trapping is possible conventional optical tweezers fail to create stable equilibria for high refractive index particles while we see in Fig.
+that stiff and stable optical trapping becomes possible in this high index regime by shaping the structure of the trapping field.
+Another dominant trend in these results is that large particles with low refractive indices benefit the most.
+The enhancements are lower for small dielectric particles radii because the diffraction limit restricts the extent to which the trapping light can be shaped within the footprint of the particle.
+Driven by typical experimental capabilities we also investigate enhanced optical trapping using phase only beam shaping rather than the intensity and phase control employed so far.
+We reformulate our numerical optimisation routine to incorporate this constraint see SI .
+We observe that the thermal volume compression achieved by phase only optimised traps is typically of that achieved with full field light shaping across the scenarios considered.
+Nonetheless our analysis shows substantial trapping enhancements over conventional optical tweezers are still possible with phase only light modulation.
+Live optimised optical trapping Encouraged by the predictions of our fully vectorial model we now investigate the experimental implementation of optimised optical trapping.
+We employ holographic optical tweezers and particle tracking platform shown schematically in Fig.
+The trapping field is shaped with liquid crystal spatial light modulator SLM conjugated with the pupil of the objective lens and the motion of trapped particles immersed in water is tracked in real time at up to kHz using highspeed stereo microscopy delivering nano metric precision in three dimensions .
+See Methods for more detail.
+number of specific challenges arise when seeking to FIG.
+Experimental results of live optimised optical trapping.
+Schematic of the holographic optical tweezers system used for the experiments presented here.
+Experimental data showing the thermal volume explored by radius silica micro sphere with projections of position probability distributions of the CoM.
+Example of the progression of the live optimiser in experiment.
+Typical stiffness enhancements obtained for range of particle radii as quoted by manufacturers and corresponding volume reduction factors.
+We also simulate the ideal performance of live optimisation points shown in grey in .
+See SI for discussion of errors.
+apply numerically pre designed trapping field in realworld experiment.
+Commercially available colloids exhibit statistical variation in size and our modelling shows SI that the optimal trap shape is highly dependent on the exact physical properties of the target particle.
+The volumetric trapping fields must also be generated with extremely high fidelity since the mechanical response of the particle is highly sensitive to small variations in the applied trapping field.
+The creation of pre designed fields is influenced by factors including the imperfect response of the SLM the precise action of the objective lens and the configuration of the oil glass water interfaces that light passes through on its way to the target particle even after in situ aberration correction is performed with the SLM .
+The combined effect of the above factors means that employing pre designed optimised traps is very challenging.
+We therefore devise new experimental strategy compatible with these challenges we take inspiration from the field of wavefront shaping which has emerged as powerful way to optimise coherent light transport in unknown complex scattering environments .
+We implement live iterative optimisation routine that au tomatically tailors the trapping field to the unknown properties of target particle.
+The optimisation is conducted using real time measurements of the threedimensional trapping strength as inferred from the stochastic trajectory of the particle.
+Crucially our approach does not require priori knowledge of the properties of the target particle or the optical characteristics of optical tweezers platform itself since the optimisation is conducted based purely on experimentally measured metrics.
+See Methods for detailed description of our algorithm.
+Figure displays measured point clouds representing the confinement volume explored by the CoM of radius silica micro sphere trapped in water using conventional optical tweezers left and an optimised trap right.
+We see that the thermal ellipsoid has shrunk in all dimensions in this case reducing in volume by factor of rel .
+We validate our live optimisation strategy on silica micro spheres ranging in size from in radius.
+Figure shows typical progression of the live optimiser.
+Figure shows examples of trapping stiffness enhancements for these different micro sphere sizes.
+In all cases we observe that stiffness enhancement factors in the and dimensions exceed those in the dimension .
+Cases where the stiffness enhancement is larger result in concomitant reduction in the and enhancements as highlighted for the trap optimisation targeting the .
+radius micro sphere points enclosed by dashed ellipse.
+Figure shows the confinement volume reduction factors rel for each micro sphere size.
+Our experimentally optimised traps deliver about an order of magnitude reduction in the confinement volume across all tested particles.
+the same trapping stiffness as conventional optical tweezers can be achieved using only of the laser intensity.
+Traps optimised for larger micro spheres tend to yield higher enhancements consistent with our expectations from theory and simulations.
+For the smallest and largest micro spheres we perform five optimisation runs on different particles within the sample to demonstrate the repeatability of our live optimisation strategy see SI despite variation in particle size and the presence of significant measurement noise.
+Discussion We have shown the first experimental demonstrations of optical traps specifically customised to enhance microparticle confinement in all three dimensions simultaneously.
+Our proof ofprinciple experiments reach of these values rel .
+We attribute these differences mainly to the reduced search space available to the live optimiser see Methods for detailed discussion of this effect.
+Figure shows the anticipated reduction in confinement volume based on these simulations grey circles.
+By comparison our experiments reach of these values.
+Residual differences are due to real world SLM diffraction losses that occur as the complexity of the displayed patterns increases see SI and the presence of minor system aberrations that break the circular symmetry of the trapping field neither of which feature in our simulations.
+In the future it may be possible to develop faster and more sophisticated live optimisation algorithms with improved resilience to noise .
+Furthermore we anticipate it will become feasible to directly experimentally deploy pre optimised traps following high fidelity system and sample calibration so that the trap design algo rithm accurately captures the capabilities of the experimental platform.
+SI shows direct comparison of our experimental results with all simulated optimisation approaches highlighting the future potential of such customised optical trapping.
+We now consider the advantages and trade offs of enhanced optical trapping more broadly.
+Our optimised trap design algorithm is efficient and versatile capable of full field or phase only optimisation compatible with microscopes of any numerical aperture up to solid angle of thus including counter propagating dual beam trapping and can be readily extended to optimise beams with spatially varying polarisation and to multi spectral light control.
+Additional optimisation criteria such as prescribed optical forces or optical torques about any axis can also be specified using the GWS operators .
+Here we have focused on the discovery of new traps for homogeneous and isotropic micro spheres.
+However these design techniques can be applied to optimise traps for particles of arbitrary geometry by first pre calculating the shape matrix in these cases the optimised trapping fields will depend upon particle orientation.
+We have shown how high refractive index particles previously considered untrappable have the potential to be stably held using appropriately shaped beams.
+Furthermore our design algorithm can also generate new forms of optimised bottle beam or dark optical tweezers capable of stably holding objects of lower refractive index than the surrounding medium.
+Current dark trap design methods struggle with extended low index particles that are significantly larger than the diffraction limit challenge our optimiser can overcome as shown in SI .
+It is important to note that trapping stiffness enhancements tend to come at the expense of reduction in the energy barrier preventing particle from escaping the trap as also observed previously for optimised traps .
+This effect is noticeable in Fig.
+where the stiffness at the origin is many times higher for the optimised trap red curve yet the trapping range as well as the maximum restoring force are reduced see also extended plots in SI .
+In practice this means that the beam must carry enough power to counteract the thermal motion of the particle and prevent it from jumping out of the trap and this effect becomes more acute for traps optimised for particles of high refractive index see SI .
+Our concept relies on being able to shape the incident field across the footprint of the target object.
+Therefore dielectric particles of diameter close to the diffraction limit and smaller do not benefit from dramatic stiffness enhancements over conventional optical tweezers although we note that sub diffraction limited super oscillating beams may offer new opportunities for tightly trapping smaller particles .
+In addition lossy metallic particles cannot presently be treated by our fast optimiser in its current form due to its reliance on fluxconservation.
+Recently efficient single parameter numerical optimisation of force or torque on metallic nanoparticles was demonstrated pointing to way forward in this regime.
+Finally we note that holographic beam shaping has previously been used to adapt the intensity of light to match the shape of trapped particles an approach capable of holding irregularly shaped objects at desired positions and orientations which can be viewed as optimising the trapping stability .
+Our concept is fundamentally different we aim to optimise trapping stiffness which entails shaping light fields to create high intensity gradients on the boundaries of homogeneous particle rather than projecting uniform intensity throughout its volume.
+Recent work has also begun to explore new ways to identify regions of high refractive index gradients within large inhomogeneous particles in order to exert higher optical forces by focusing light onto these areas .
+Conclusions In summary we have shown there is plenty of scope to enhance optical trapping through wavefront shaping and that order of magnitude improvements in particle confinement are now within reach.
+In the future we envision union of customised light fields applied in concert with specifically engineered micro particles will lead to new ultra stiff and high force optical traps with specialist capabilities .
+The areas of optical trapping that we expect to benefit most from these advances are those that require ultra precise manipulation of microparticles or feature samples intolerant of high optical intensities.
+Examples include optical traps used to isolate particles as their motion is cooled to the quantum ground state where excess photons result in additional heating and quantum decoherence precision positioning of microscopic sensors automated optical assembly of micro scale structures and the study of photo sensitive biological systems .
+The work we have presented here offers new routes towards the optimal transfer of momentum from the photonic to the micromechanical regime pushing towards the fundamental limits of passive far field optical control over matter.
+METHODS Simulated optimisation of optical traps Our modelling framework is built upon the freely available Optical Tweezers Toolbox OTT with several custom modifications to integrate the GWS operators which allow fast optical force and stiffness calculations.
+For the optimisation itself we used MATLAB fmincon function with the interior point algorithm which is designed for non linear constrained optimisation.
+We note that the fmincon function is not capable of dealing with complex numbers so we split into its real and imaginary parts to perform the optimisation.
+We set as the objective function to be maximised and then to make sure that the solution light field possess the desired stiffness and stability requirements we set the following constraints.
+Mimicking the properties of the conventional optical trap we want the transverse stiffness to be isotropic so we require that .
+And to further cement this property and avoid solutions which preferentially treat the or direction we also require that .
+lower stiffness axial trapping and require that .
+We do note however that any desired aspect ratio between the stiffnesses along different dimensions can be specified see SI .
+We further require that there is no optical force acting on the particle at the origin so as to ensure existence of stable equilibrium.
+And lastly we require normalised power such that .
+We also note that some of these constraints can be removed if the basis in which is expressed is itself limited to certain symmetries as for example is the case for our phase only optimiser.
+Live experimental optimisation In our experimental optimisation routine we aim to minimise the number of optimisation variables in order to converge to solution as rapidly as possible.
+We achieve this by exploiting knowledge of the symmetries of target particles and the optical system itself.
+We mimic the Bessel basis used in simulations by splitting our SLM screen into evenly radially spaced rings and aim to determine the relative phase that should be imparted to light reflecting from each ring.
+In this geometry use of circularly polarised light limits the search space to cylindrically symmetric fields well matched to the spherically shaped target particles.
+The phase of each ring is optimised as follows.
+At the start of each iteration the optimiser randomly selects half of the rings and adds small phase change to them.
+The particle CoM is then tracked for time to accumulate enough data for evaluating the trap stiffness using the Equipartition theorem .
+Next is subtracted from the same set of rings and is evaluated.
+We then also perform the stiffness evaluation on the initial phase configuration this way we avoid the optimiser getting stuck in noise induced false high stiffness configuration.
+From the three phase configurations the one with the best stiffness is selected this completes one iteration and the process is then repeated.
+The best field within each iteration is determined as the one that increases and does not decrease or vice versa and we rely on the symmetries of the rings the spherical particle itself and circularly polarised light to ensure that does not diverge significantly from .
+Substantial measurement times are required for precise and accurate measurements of trap stiffness due to the stochastic nature of Brownian motion .
+In order not to wait too long per iteration we use the shortest time that still enables successful optimisation which means the convergence process is inherently noisy as shown in Fig.
+The phase step size tested at each iteration must be small enough to ensure that any trial fields projected onto the particle will not eject it from the trap and end the experiment.
+At the same time needs to be large enough so that the change in stiffness is detectable above the thermal noise for the chosen measurement time .
+Typical values in our experiments were and .
+We also avoid abrupt jumps in the phase profile displayed on the SLM which lead to higher loss in diffraction efficiency by linearly interpolating the phase between the rings.
+Our live optimisation algorithm is designed to be relatively tolerant of noisy experimental measurements .
+However in comparison to the optimiser used to pre design optical traps live optimisation has reduced search space due to the need to maintain trap stability at all steps throughout the optimisation pathway.
+This constraint limits the enhancements that live optimisation can deliver when compared to the pre designed traps even in noiseless conditions see SI .
+Holographic optical tweezers with tracking Our holographic optical tweezers setup is schematically detailed in Fig.
+It is based on modified version of the cube optical tweezers platform presented in ref.
+nm continuous wave diode pumped solid state laser Quantum VentusIR is expanded to fill liquid crystal spatial light modulator Boulder Nonlinear Systems XY series resolution which is in turn re imaged onto the back of .
+NA oil immersion objective Olympus using imaging system.
+sample slide holding dilute suspension of silica micro spheres microParticles Gmbh is placed in the front focal plane of the objective where the micro spheres can be manipulated using wavefrontshaped optical traps.
+We implement stereoscopic vision for particle tracking.
+The sample is back illuminated with two red LED sources forming twin views of the sample from different angles.
+The two images are collected by the same objective lens and later passed through two spatially adjacent prisms positioned in the Fourier plane of the sample to separate the two eyes of the stereo vision system.
+Finally the two spatially separated views of the sam ple are imaged side by side onto high speed camera Mikrotron EoSens CL.
+centre of symmetry based real time tracking in each image enables reconstruction of micro sphere trajectories using parallax with nanometric axial precision see SI .
+The system is operated using the LabVIEW based Red Tweezers software which is modified to incorporate stereovision tracking.
+For this work we made further changes to implement our custom live optimisation routine.
+The optical traps used in the experiments presented here were generated using the first diffraction order from the light shaped by the SLM.
+We found that using the full NA of the objective lens resulted in higher levels of aberration.
+To combat this we reduce the NA of our system from to by including circular aperture on the phase masks displayed on the SLM thus only light reflecting from within the aperture is transmitted to the first diffraction order cutting out light from the edges of the SLM.
+This circular aperture was used for all Gaussian and optimised trapping experiments to ensure an identical NA in all cases.
+ACKNOWLEDGEMENTS DBP acknowledges the financial support from the European Research Council Grant no.
+and the Royal Academy of Engineering.
+UGB acknowledges financial support from EPSRC EP .
+MH and SR are supported by the Austrian Science Fund FWF through project No.
+and acknowledge access to the Vienna Scientific Cluster VSC.
+JMT acknowledges the Royal Society of Edinburgh sabbatical grant.
+We used the Scientific Colour Map suite for our figures Fig.
+was produced using the Matlab VOXview function .
+CONTRIBUTIONS UGB JMT and DBP conceived the idea for the project and developed it with all other authors.
+DBP and JMT supervised the project.
+UGB led the development of the optimiser and performed all simulations with support from CS.
+MH and SR developed the theory of the GWS operators and derived the gradients and Hessians used in the optimisation.
+JMT derived the analytical expressions for the differential of the scattering matrix.
+GMG and CS built the optical setup with support from DBP and MJP.
+UGB and CS modified the experimental control software.
+CS performed the experiments and data analysis with support from UGB and DBP.
+UGB CS JMT and DBP wrote the manuscript with editorial input from all other authors.
+Optical Tweez ers Principles and Applications Cambridge University Press .
+Optical trapping in vivo theory practice and applications.
+Nanophotonics .
+Optical tweezers in single molecule biophysics.
+Nature Reviews Methods Primers .
+Observation of single beam gradient force optical trap for dielectric particles.
+Optics Letters .
+Bead movement by single kinesin molecules studied with optical tweezers.
+Optical tweezers analysis of dnaprotein complexes.
+Chemical Reviews .
+revolution in optical manipulation.
+Indirect optical trapping using light driven micro rotors for reconfigurable hydrodynamic manipulation.
+Nature Communications .
+Experimental verification of landauer principle linking information and thermodynamics.
+Maximizing power and velocity of an information engine.
+Proceedings of the National Academy of Sciences .
+Cooling of levitated nanoparticle to the motional quantum ground state.
+Quantum control of nanoparticle optically levitated in cryogenic free space.
+Inhomogeneous and anisotropic particles in optical traps Physical behaviour and applications.
+Jour nal of Quantitative Spectroscopy and Radiative Transfer .
+Optical tweezers Phototoxicity and thermal stress in cells and biomolecules.
+Micromachines .
+Laserinduced heating in optical traps.
+Biophysical Journal .
+Optical alignment and spinning of lasertrapped microscopic particles.
+Generation of beam with dark focus surrounded by regions of higher intensity the optical bottle beam.
+Optics Letters .
+Optically driven micromachine elements.
+Applied Physics Letters .
+Sorting meso scopic objects with periodic potential landscapes Optical fractionation.
+Physical Review .
+Optical forces arising from phase gradients.
+Physical Review Letters .
+Shaping the future of manip ulation.
+Nature Photonics .
+Tweezers with twist.
+Na ture Photonics .
+Experimental demonstration of optical transport sorting and self arrangement using tractor beam.
+Nature Photonics .
+Advanced optical trapping by complex beam shaping.
+Laser Photonics Reviews .
+Taylor .
+Enhanced optical trapping via structured scattering.
+Nature Photonics .
+Preece .
+Optical disassembly of cellular clusters by tunable tug of war tweezers.
+Light Science Applications ee .
+Controlled transfer of transverse orbital angular momentum to optically trapped birefringent microparticles.
+Nature Photonics .
+Structured transverse orbital angular momentum probed by levitated optomechanical sensor.
+Determination of the force constant of single beam gradient trap by measurement of backscattered light.
+Applied Optics .
+Optical tweezers with increased axial trapping efficiency.
+Journal of Modern Optics .
+Gibson .
+Particle tracking stereomicroscopy in optical tweezers control of trap shape.
+Phillips .
+Optimizing the optical trapping stiffness of holographically trapped microrods using highspeed video tracking.
+Journal of Optics .
+Millington .
+Wright .
+Accurate position tracking of optically trapped live cells.
+Particle manipulation beyond the diffraction limit using structured super oscillating light beams.
+Light Science Applications ee .
+Optical eigenmodes exploiting the quadratic nature of the energy flux and of scattering interactions.
+Taylor .
+Optimizing phase to enhance optical trap stiffness.
+Scientific Reports .
+Brown .
+Femtosecond optical tweezers for in situ control of twophoton fluorescence.
+Focusing inside disordered media with the generalized wigner smith operator.
+Physical Review Letters .
+Optimal wave fields for micromanipulation in complex scattering environments.
+Nature Photonics .
+Roadmap for optical tweezers chapter .
+Journal of Physics Photonics .
+Thermal motion of holographically trapped spm like probe.
+Nanotechnology .
+An optically actuated surface scanning probe.
+Phillips .
+Force sensing with shaped dielectric micro tool.
+EPL Europhysics Letters .
+Symmetry unitarity and geometry in electromagnetic scattering.
+Physical Review .
+Optical tweezers computational toolbox.
+Journal of Optics Pure and Applied Optics .
+Barton .
+Theoretical determination of net radiation force and torque for spherical particle illuminated by focused laser beam.
+Journal of Applied Physics .
+Enhanced optical tweezing from hydrody namic micro manipulation to optimised optical trapping .
+thesis University of Glasgow .
+Lower limit for the energy derivative of the scattering phase shift.
+Physical Review .
+Smith .
+Lifetime matrix in collision theory.
+Physical Review .
+Phillips .
+Shape induced force fields in optical trapping.
+Nature Photonics .
+Gibson .
+Phillips .
+Four directional stereo microscopy for particle tracking with real time error evaluation.
+Modelbased compensation of pixel crosstalk in liquid crystal spatial light modulators.
+Horsley .
+Phillips .
+Highdimensional spatial mode sorting and optical circuit design using multi plane light conversion.
+APL Photonics .
+Effect of apodization on axial resolution with high aperture objective.
+In Three Dimensional Mi croscopy Image Acquisition and Processing III vol.
+Sheppard .
+Aberrations in high aperture conventional and confocal imaging systems.
+Applied Optics .
+Booth .
+Vectorial adaptive optics.
+Correcting spherical aberrations induced by an unknown medium through determination of its refractive index and thickness.
+In situ wavefront correction and its application to micromanipulation.
+Na ture Photonics .
+Focusing coherent light through opaque strongly scattering media.
+Optics Letters .
+Roadmap on wavefront shaping and deep imaging in complex media.
+Journal of Physics Photonics .
+Shaping the propagation of light in complex media.
+Nature Physics .
+Noise tolerant wavefront shaping in hadamard basis.
+Sharp .
+Horsley .
+Phillips .
+Threading light through dynamic complex media.
+Acceleration and trapping of particles by radiation pressure.
+Physical Review Letters .
+Optical macro tweezers trapping of highly motile micro organisms.
+Journal of Optics .
+Efficient generation of optical bottle beams.
+Nanophotonics .
+Optical trapping in dark focus.
+Physical Review Applied .
+Johnson .
+Computational inverse design of nonintuitive illumination patterns to maximize optical force or torque.
+Tomographic active optical trapping of arbitrarily shaped objects by exploiting refractive index maps.
+Nature Communications .
+Yatish Rohrbach .
+Towards non blind optical tweezing by finding refractive index changes through off focus interferometric tracking.
+Nature Communications .
+Antireflection coating for improved optical trapping.
+Journal of Applied Physics .
+Nanonewton optical force trap employing anti reflection coated highrefractive index titania microspheres.
+Nature Photonics .
+Simultaneous ground state cooling of two mechanical modes of levitated nanoparticle.
+Nature Physics .
+Nanoscale temperature measurements using non equilibrium brownian dynamics of levitated nanosphere.
+Nature Nanotechnology .
+Assembly of multicomponent structures from hundreds of micron scale building blocks using optical tweezers.
+Microsystems Nanoengineering .
+High performance reconstruction of microscopic force fields from brownian trajectories.
+Gibson .
+compact holographic optical tweezers instrument.
+Review of Scientific Instruments .
+Red tweezers Fast customisable hologram generation for optical tweezers.
+Computer Physics Communications .
+Shephard .
+The misuse of colour in science communication.
+Nature Communica tions .
+Retrieved April .
+MATLAB Central File Exchange.
+Retrieved April .

@@ -1,0 +1,157 @@
+Chandra uncovers hidden Low Luminosity AGN in the radio galaxy Hydra Rita .
+Sambruna George Chartas and Michael Eracleous The Pennsylvania State University Department of Astronomy and Astrophysics Davey Lab State College PA email rmsastro.
+Nousek The Pennsylvania State University Department of Astronomy and Astrophysics Davey Lab State College PA ABSTRACT We report the detection with Chandra of Low Luminosity AGN LLAGN in the Low Ionization Emission Line Region LINER hosted by Hydra nearby powerful FR radio galaxy with complex radio and optical morphology.
+In ks ACISS exposure during the calibration phase of the instrument point source is detected at energies keV at the position of the compact radio core embedded in diffuse thermal ray emission kT keV at softer energies.
+The intrinsic absorption corrected luminosity is keV erg .
+These results provide strong evidence that an obscured AGN is present in the nuclear region of Hydra .
+We infer that the optical UV emission of the AGN is mostly hidden by the heavy intrinsic reddening.
+In order to balance the photon budget of the nebula we must either postulate that the ionizing spectrum includes UV bump or invoke and additional power source shocks in the cooling flow or interaction with the radio jets.
+Using an indirect estimate of the black hole mass and the ray luminosity we infer that the accretion rate is low suggesting that the accretion flow is advection dominated.
+Finally our results support current unification schemes for radio loud sources in particular the presence of the putative molecular torus in FR Is.
+These observations underscore the power of the rays and of Chandra in the quest for black holes.
+Subject Headings Galaxies active galaxies individual Hydra rays galaxies.
+Kormendy Richstone possibly accreting at sub Eddington luminosities Fabian Rees .
+About of nearby early type galaxies exhibit signs of mild nuclear activity in the form of weak non thermal radio cores Sadler et al.
+and Low Ionization Emission Lines LINERs Heckman Ho Fillippenko Sargent .
+Thanks to their high penetrating power rays provide an optimal window to search for weak nuclear activity.
+Indirect clues are provided by ASCA spectral constraints heavily absorbed power law component is often measured at energies keV with intrinsic luminosities keV erg photon indices keV and narrow Fe emission line at keV in few cases suggestive of LLAGN Makishima et al.
+starburst or ray binaries.
+Unambiguous evidence for nuclear activity would be provided by the detection of point source at the galaxy center.
+With its unprecedented angular resolution wide band coverage keV and high sensitivity Chandra is uniquely suited to this task.
+In this Letter using recent Chandra calibration observations we discover LLAGN in the LINER harbored by the nearby cD galaxy Hydra .
+Host of the powerful FR radio source Hydra is the dominant member of the poor cluster of galaxies and famous for its twin jet radio morphology Taylor et al.
+The nuclear region contains emissionline nebula Baum et al.
+and disk of star formation McNamara Melnick Gopal Krishna Terlevich .
+At the position of the nucleus LINER like optical and UV spectrum is observed Hansen Jrgensen Nrgaard Nielsen which together with the powerful lobe radio emission led to the classification of Hydra as Weak Line Radio Galaxy Tadhunter et al.
+The ray emission from Hydra in previous Einstein ROSAT and ASCA images is dominated by the cluster and the inner cooling flow with cluster keV erg David et al.
+In the following we assume Friedman cosmology with km Mpc and .
+At the luminosity distance of Hydra Mpc kpc.
+Observations and Data analysis Hydra was observed with Chandra ACIS for ks on November at the aimpoint of in faint telemetry mode with CCDs turned on.
+The data were analyzed using the EventBrowser tool at Penn State and the CIAO software provided by the Chandra ray Center.
+Only events for ASCA grades and were accepted.
+The background was rather stable during the observation.
+Spectral analysis was performed within XSPEC .
+using response files appropriate for the aimpoint and for the epoch of the present observation rmf scmiddle.
+The spectra were rebinned over the energy range keV to have minimum of counts in each bin to validate the use of the statistics.
+With total count rate of pileup is not concern.
+At this time of writing there appears to be an uncertainty of the order of in the total effective area of the telescope mirror in the keV energy range.
+Fortunately for the present analysis the energy range of interest for the nuclear properties is restricted to energies above keV where the AGN component dominates.
+The errors in the on axis effective area above keV are of the order of Jerius et al.
+Hydra was also observed with ACIS for ks in October after the CCDs suffered radiation damage resulting in degradation of the gain and spectral resolution.
+To improve the signal to noise ratio we extracted the ACIS spectrum of the nucleus in region of similar size as for the ACIS data and analyzed the data using position dependent spectral response including an empirical CTI correction.
+The keV ACIS spectrum of the nucleus was fitted simultaneously to the ACIS data leaving the intercalibration factors free to vary giving ratio of the two normalizations of ACIS .
+Results Figure shows the image of the central regions of Hydra in keV with the VLA radio contours overlayed Taylor et al.
+The ACIS data were adaptively smoothed using Gaussian function with kernel of and shifted by to align the ray and radio core and the other ray radio morphology to better than .
+This shift is well within the range of uncertainties on the astrometry measured in several other ACIS observations during the orbital activation and check out phases.
+ray emission from the compact radio core is readily apparent embedded in diffuse soft ray emission.
+In the keV band counts are detected within from the position of the radio core and the radial profile of the ray source is extended.
+At energies keV the radial profile is point like and total of counts are collected in keV within or of the total encircled energy.
+The hard ray point source is also present in the ks ACIS exposure.
+Thus with Chandra we were able to detect point like ray source for the first time in Hydra at hard energies indicating that the core radio emission is due to hidden AGN.
+Interestingly no ray emission is detected from either the jets or lobes Fig.
+On the contrary the extended radio structures appear to occupy regions relatively deficient in ray photons.
+This is opposite to what recently detected with Chandra in the FR II radio galaxy Harris et al.
+Figure shows the inner region around the nucleus in contour form in keV.
+The nuclear point source is apparent together with extended faint emission elongated by in direction.
+Note the extension in the same direction in the radio contours Fig.
+At roughly this distance spot of enhanced blue emission was observed in previous and band images identified as the bluest edge of star forming disk McNamara Melnick et al.
+total of counts are detected within over the keV band for this region.
+The study of the starburst and of the large scale ray emission in Hydra are beyond the scope of this paper and will not be discussed any further see McNamara et al.
+The nuclear ray spectrum was extracted from circular region with radius .
+The background was extracted in an annulus centered on the nucleus with inner and outer radii and respectively.
+The cluster contribution in an area similar to the nuclear region is small while the instrumental and cosmic background is negligible ph arcsec .
+The spectrum was fitted with two component model including an absorbed power law at energies keV and Raymond Smith thermal plasma at softer energies.
+This model is very good description of the ACIS data with for degrees of freedom.
+The data and residuals are shown in Figure .
+All spectral components in the fit were absorbed by the Galactic column density Gal cm Dickey Lockman .
+The fitted parameters of the absorbed power law are rest frame column density int .
+cm and photon index .
+uncertainties are confidence for one parameter of interest .
+This is the spectrum of the hard ray point source coincident with the radio core in Figure .
+The slope is consistent within with the average value measured with ASCA for other Weak Line Radio Galaxies WLRGs keV and dispersion Sambruna et al.
+The intrinsic absorption corrected luminosity is keV erg at the high end of the distribution for WLRGs and LINERs.
+The data require thermal component at soft energies with fitted temperature kT .
+keV consistent with the value measured for other radio sources with ROSAT and ASCA Worrall Birkinshaw Sambruna et al.
+The abundance was fixed to the best fit value solar.
+possible origin of the thermal component is the halo of the host galaxy.
+Indeed the intrinsic luminosity is keV erg consistent with the values measured for elliptical galaxies.
+Alternatively the thermal component could be due to the cooling flow.
+Discussion and Conclusions Hydra is the second powerful radio galaxy observed with Chandra and the second instance where nuclear ray point source is detected.
+luminous AGN was also discovered in an ACIS ks image of the FR II radio galaxy Harris et al.
+with and keV erg .
+As in Hydra the AGN in resides in cooling flow.
+These results confirm that optically weak narrow emission line radio sources harbor true AGNs as their brighter broademission line Seyfert like counterparts.
+Thanks to Chandra detailed study of the central engines of these systems becomes possible for the first time.
+The large ray column density we measure in the nucleus of Hydra int cm implies an optical extinction assuming galactic gas to dust ratios Bohlin Savage Drake .
+This means that the optical and UV continuum from the AGN are strongly factor suppressed accounting for why the AGN was not previously detected at these wavelengths.
+The weak UV continuum detected in archival IUE spectra Hansen et al.
+and our own inspection of an unpublished spectrum cannot be due to the AGN most likely candidates are the starburst and or the cooling flow.
+Future HST observations should detect only an extended thermal component to the UV light.
+We now turn to the issue of whether the LLAGN is capable of photoionizing the emissionline nebula identified with the nucleus Baum et al.
+To make this assessment we first evaluate the total reddening to the nuclear emission line source .
+Ho Filippenko Sargent leading to an estimate of .
+With this value of the reddening and the flux measured by Hansen et al.
+we obtain the rate of emission of photons from the nebula as .
+If the emission is the result of case recombination then atomic physics implies ion Osterbrock where ion is the ionizing photon rate from the active nucleus.
+Thus the observed flux requires that ion where is the covering fraction of the source by the nebula.
+In contrast the observed ionizing photon rate assuming that the ray power law spectrum extends all the way through the UV band is ion which falls short of the required rate by considerable factor even if In fact if we model the spectral energy distribution SED of Hydra after those observed in LINERs and other LLAGN some of which are radio loud Ho the problem persists.
+In order to balance the photon budget of the nebula we must either postulate that the ionizing spectrum includes UV bump or invoke and additional power source.
+If we assume there is UV bump we can parameterize it following Mathews Ferland and normalize the SED This is considerably higher than given by Hansen et al.
+based on the Ly ratio.
+have probably underestimated the reddening because the Ly flux was measured in the large IUE aperture which very likely includes contribution from the circumnuclear starburst region.
+according to the Chandra ray spectrum.
+We then find an ionizing photon output rate of ion which is more than enough to power the emission lines.
+On the other hand one or more other power sources may contribute to the ionization of the nebula.
+Another possibility is mechanical interaction of the emission line gas with the radio jets which is particularly relevant since the images of Hansen et al.
+show superpositions of radio and emission line knots.
+To get handle on the nature of the accretion flow we compared the ray luminosity to the limiting Eddington luminosity through rough estimate of the central black hole mass in Hydra BH .
+The apparent magnitude of the host galaxy in Hydra Sandage and Figure of Magorrian et al.
+The Eddington luminosity is thus Edd erg .
+total the luminosity relative to Eddington is total Edd .
+powerful diagnostic of the accretion flow structure in Hydra will be afforded by future higher sensitivity ray observations such as delivered by XMM.
+The EPIC spectrum will allow us to study in more detail the nuclear ray properties in particular whether an Fe line is present at keV.
+Finally we note that the nuclear ray absorption in Hydra is much larger factor than the optical UV extinction to the emission line nebula see above and consistent with the column measured in the radio toward the core Taylor .
+This suggests that the ray absorber lies further in than the emission line regions close to the central black hole.
+possible candidate is the molecular torus on parsec scales postulated by unification models Urry Padovani .
+Indeed the radio and optical observations indicate an edge on geometry for Hydra Taylor et al.
+such that the torus intercepts the line of sight to the nucleus.
+Our results thus support current unification models for radio loud sources and in particular the presence of an obscuring torus in FR radio galaxies.
+Clearly large unbiased samples are needed to reach firmer conclusions which we anticipate from Chandra in the next few years.
+RMS acknowledges support from NASA contract NAS.
+We are grateful to Gordon Garmire and the ACIS team for making these observations possible.
+We thank Joe Pesce for help with Figure Niel Brandt for the ASMOOTH routine and Pat Broos and Scott Koch for assistance with data retrieving and for the TARA software.
+Finally we are grateful to the referee Yuichi Terashima for his prompt and thoughtful comments and suggestions.
+ApJ David .
+Forman .
+in The Physics of LINERs in View of Recent Observations ASP Conference Series No.
+Harris .
+ApJ in press astro ph Heckman .
+ApJ Ho .
+ApJ Ho .
+ApJ Ho .
+ApJ Ho .
+XRCF Phase Testing Analysis Results Technical Report Smithsonian Astrophysical Observatory in preparation http hea www.
+AJ Mathews .
+Gopal Krishna Terlevich .
+in The Theory of Black Hole Accretion Disks eds.
+Pringle Cambridge University Press astro ph Osterbrock .
+Astrophysics of Gaseous Nebulae and Active Galactic Nuclei Mill Valley University Science Books Ptak .
+in Proc.
+of the ray Astronomy Meeting held in Bologna Italy September Astrophysical Letters and Communications in press astro ph Sambruna .
+Fosbury .
+MNRAS Taylor .
+ApJ Taylor .
+PASJ Urry .
+PASP Worrall .
+ApJ This preprint was prepared with the AAS Figure Captions Figure Chandra ACIS image in keV of the central regions of Hydra in ks calibration exposure.
+Radio VLA contours at cm are overlayed Taylor et al.
+The ACIS image was adaptively smoothed using Gaussian function with kernel of and shifted by in declination to align the ray and radio core.
+ray emission from the compact radio core is apparent embedded in diffuse halo while the jets and lobes occupy regions deficient of rays.
+Figure Contours of the inner region of Hydra at keV.
+North is up and East is to the left.
+The intensity scale is logarithmic with contour interval or factor in intensity.
+The nuclear point source is apparent.
+faint extended structure is also present at of the nucleus roughly at the position of the star formation region previously detected in optical images McNamara Melnick et al.
+Figure The Chandra spectrum of the nuclear region in Hydra extracted in region of radius .
+The top panel shows the data convolved with the best fit model highly absorbed power law at energies keV and soft thermal component dotted lines.
+The bottom panel are the residuals in the form of ratio of the data to the model.

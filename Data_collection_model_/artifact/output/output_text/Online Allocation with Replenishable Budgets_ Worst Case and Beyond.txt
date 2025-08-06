@@ -1,0 +1,565 @@
+Online Allocation with Replenishable Budgets Worst Case and Beyond JIANYI YANG University of California Riverside United States PENGFEI LI University of California Riverside United States MOHAMMAD .
+ISLAM University of California Riverside United States SHAOLEI REN University of California Riverside United States This paper studies online resource allocation with replenishable budgets where budgets can be replenished on top of the initial budget and an agent sequentially chooses online allocation decisions without violating the available budget constraint at each round.
+We propose novel online algorithm called OACP Opportunistic Allocation with Conservative Pricing that conservatively adjusts dual variables while opportunistically utilizing available resources.
+OACP achieves bounded asymptotic competitive ratio in adversarial settings as the number of decision rounds gets large.
+Importantly the asymptotic competitive ratio of OACP is optimal in the absence of additional assumptions on budget replenishment.
+To further improve the competitive ratio we make mild assumption that there is budget replenishment every decision rounds and propose OACP to dynamically adjust the total budget assignment for online allocation.
+Next we move beyond the worst case and propose LA OACP Learning Augmented OACP novel learning augmented algorithm for online allocation with replenishable budgets.
+We prove that LA OACP can improve the average utility compared to OACP when the ML predictor is properly trained while still offering worst case utility guarantees when the ML predictions are arbitrarily wrong.
+Finally we run simulation studies of sustainable AI inference powered by renewables validating our analysis and demonstrating the empirical benefits of LA OACP.
+CCS Concepts Theory of computation Online algorithms .
+Additional Key Words and Phrases Online Allocation Replenishable Budget Learning Augmented Algorithm ACM Reference Format Jianyi Yang Pengfei Li Mohammad .
+Online Allocation with Replenishable Budgets Worst Case and Beyond.
+ACM Meas.
+org INTRODUCTION Online allocation subject to resource or budget constraints models sequential decision making problem where the agent needs to allocate resources without violating the available budget constraint at each round.
+It is central problem of critical importance in numerous applications such as revenue management online advertising computing resource management among many others.
+For example Internet companies need to select advertisements based on online user arrivals subject Authors addresses Jianyi Yang jyangucr.
+edu University of California Riverside University Ave.
+Riverside California United States Pengfei Li pliucr.
+edu University of California Riverside University Ave.
+Riverside California United States Mohammad .
+edu University of California Riverside University Ave.
+Riverside California United States Shaolei Ren srenece.
+edu University of California Riverside University Ave.
+Riverside California United States.
+Permission to make digital or hard copies of all or part of this work for personal or classroom use is granted without fee provided that copies are not made or distributed for profit or commercial advantage and that copies bear this notice and the full citation on the first page.
+Copyrights for components of this work owned by others than the author must be honored.
+Abstracting with credit is permitted.
+To copy otherwise or republish to post on servers or to redistribute to lists requires prior specific permission and or fee.
+Copyright held by the owner author.
+Publication rights licensed to ACM.
+org Proc.
+ACM Meas.
+Publication date March .
+to advertisers budget constraints cloud operators need to dynamically allocate user requests to available machines subject to resource constraints and edge devices need to dynamically optimize its battery energy usage while intermittently harvesting energy from the surrounding environment.
+As such the problem of online allocation and its variants have received rich attention in the past few decades .
+Online allocation decisions are temporally coupled due to total budget constraints thus requiring complete offline information to obtain the optimal solution.
+Nonetheless the availability of only online information in practice makes online allocation extremely challenging.
+To meet budget constraints in online settings commonly considered approach is Lagrangian relaxation which includes weighted budget constraints as regularizer for online decision making where the weights are dual variables and can be interpreted as the budget resource price .
+Consequently by adjusting the resource price the agent budget consumption is also governed so as to meet the budget constraint.
+For example there have been variety of approaches to updating the dual variables online .
+Despite these efforts and advances in various relaxed settings such as stochastic utility functions optimizing the total utility subject to strict budget constraints still remains challenging problem in adversarial settings where the utility functions can be arbitrarily presented to the agent.
+In fact competitive online algorithms for adversarial settings have only been proposed very recently.
+More concretely online resource allocation with single inventory constraint and multi inventory constraint are two of the very few known competitive online algorithms with finite number of decision rounds under the assumption that the utility functions of each inventory are separable.
+In an online allocation algorithm that adjusts the dual variable is proposed achieving bounded asymptotic competitive ratio in adversarial settings when the length of each problem instance is sufficiently long.
+Nonetheless these studies are crucially limited in the following aspects.
+First and foremost the total budget constraint is fixed without allowing replenishment online .
+In fact these algorithms explicitly assume that budgets are not replenishable which would otherwise void their competitive analysis.
+dynamic energy harvesting see Section for additional examples.
+While some studies have considered budget replenishment they typically focus on independent and identically distributed budget replenishment.
+In contrast arbitrary budget replenishment in adversarial settings naturally provides additional power to the adversary thus creating significantly more challenges.
+Worst case performance only.
+Second the studies only focus on the worst case performance in terms of the competitive ratio.
+As result the conservativeness needed to address the worst possible problem input significantly limits their average case performance for most typical problem inputs.
+Online algorithms based on machine learning ML models have been considered for various problems including online resource allocation .
+Nonetheless unlike the hand crafted online algorithms ML based online optimizers may not offer worst case performance guarantees and can result in significantly bad results when for example the training testing distribution differs.
+Even though heuristic techniques such adversarial training can empirically mitigate the lack of performance robustness to some extent it is still challenging to provably guarantee the worst case performance of ML models.
+Thus it remains an open problem to achieve the best of both worlds improving the average utility while offering the worst case robustness in the presence of budget replenishment.
+In fact as highlighted above there even do not exist competitive online algorithms that address budget replenishment in adversarial settings let alone learning augmented algorithm that can improve the average performance while provably offering worst case performance guarantees.
+ACM Meas.
+Publication date March .
+Online Allocation with Replenishable Budgets Worst Case and Beyond Algorithm Budget replenishment Budget cap Worst case robustness Average utility bound CR Pursuit NA DMD NA OACP our work OACP our work LA OACP our work Table .
+Comparison between our work and recent online competitive allocation algorithms for adversarial settings.
+Algorithms for non adversarial settings are discussed in Section and not shown in the table.
+In this paper we address the above points and consider online allocation with replenishable budgets where the agent receives budget replenishment on the fly and needs to choose irrevocable online decisions to allocate resources.
+The goal of the agent is to maximize the total utility over rounds subject to per round available budget constraints where the per round utility is function in terms of the online allocation decision.
+resource pricing online to regulate the agent budget allocation and achieves an asymptotic competitive ratio as .
+The key insight of OACP is that we treat the uncertain budget replenishment differently than the initially assigned fixed budget and set the resource price in conservative manner which encourages the agent to be more frugal while still allowing the agent to opportunistically utilize the replenished budgets when applicable.
+Most importantly we prove in Theorem that OACP achieves the same asymptotic competitive ratio bound as the state of the art optimal bound in that does not address budget replenishment.
+In our setting with replenishable budgets the adversary naturally has more power than the setting of fixed known budget as it can arbitrarily present budget replenishments to the agent.
+Therefore achieving the same asymptotic competitive ratio as that of the state of the art algorithm for fixed budget allocation highlights the benefit of OACP in terms of addressing additional uncertainties of replenished budget.
+Next we propose OACP to utilize the budget replenishment more efficiently under mild assumption that the budget is replenished at least every decision rounds.
+Specifically OACP divides the whole episode of rounds into frames of unequal lengths and performs frame level budget assignment online and round level online budget allocation within each frame.
+To account for the maximum budget cap new threshold based budget assignment strategy is proposed to decide the assigned budget for each frame.
+Given the assigned budget for each frame we apply OACP for round level budget allocation while deferring all the budget replenishment to future frames.
+We prove that OACP achieves higher asymptotic competitive ratio than OACP if the total budget replenishment is positive in every rounds Theorem .
+Last but not least we move beyond the worst case and aim to maximize the average utility while still offering worst case utility guarantees.
+We propose novel learning augmented algorithm called LA OACP Learning Augmented OACP that integrates trained ML predictor with OACP .
+online allocation decision by the ML based optimizer and expert decision from OACP or OACP as advice and judiciously combine them.
+The key novelty of LA OACP is to introduce new reservation utility that produces constrained decision set within which all decisions can meet the worst case utility constraint defined with respect to OACP or OACP .
+Meanwhile LA OACP ensures that the online decisions are chosen from the constrained decision set while being close to ML predictions so as to exploit the benefits of Proc.
+ACM Meas.
+Publication date March .
+ML predictions to improve the average utility.
+We rigorously prove that LA OACP can improve the average utility compared to OACP when the ML predictor is properly trained while still offering worst case utility guarantees see Theorems and .
+Finally we run simulation studies of sustainable AI inference to maximize the total utility subject to energy constraints with renewable replenishment.
+Our results validate the analysis of OACP and LA OACP demonstrating the empirical advantage of LA OACP in terms of the average utility over OACP and OACP as well as other baseline algorithms.
+We highlight the main difference between our algorithms and recent online allocation algorithms that consider adversarial settings in Table .
+Our major contributions are also summarized as follows .
+First we propose two novel online algorithms OACP and OACP that achieve bounded asymptotic competitive ratios for online allocation with replenishable budgets in adversarial settings Theorem and Theorem .
+To our knowledge the proposed provably competitive algorithms advance the existing competitive online algorithms to address budget replenishment in adversarial settings for the first time .
+Second we move beyond the worst case and propose novel learning augmented algorithm LA OACP that probably improves the average utility compared to OACP or OACP Theorem while still offering worst case utility guarantees for online allocation with budget replenishment for any problem instance Theorem .
+PROBLEM FORMULATION In this section we present the problem formulation for online allocation with replenishable budgets.
+Notations For the convenience of presentation we first introduce the common notations used throughout the paper.
+Unless otherwise noted we use to denote the set for positive integer .
+if the condition is true and otherwise and are dimensional non negative and strictly positive real number spaces respectively.
+For vector denotes its the element and is its norm by default.
+for all and use to denote element wise product.
+min denotes the element wise minimization.
+We also use min and max where the capping and rectifying operators are applied for each element when is vector.
+For sequence of variables we use to denote the subsequence for we have if .
+problem instance includes consecutive rounds and involves sequential allocation of types of resources based on online information.
+agent is endowed with an initial resource budget where is the initial resource budget for type resource with being the per round average budget initially assigned to the agent for .
+Moreover we have max where max represents the maximum budget cap.
+The inclusion of max is both practical and general max captures practical constraints such as battery capacity for energy resources space constraint for product inventory among others and the budget cap can be effectively voided when setting large max for to which case our design also applies.
+At the beginning of each round the agent is presented with utility function where is the allocation decision.
+Additionally the agent also receives potential budget replenishment resulting in total budget of min max Proc.
+ACM Meas.
+Publication date March .
+Online Allocation with Replenishable Budgets Worst Case and Beyond available for allocation at round where is the remaining budget at the end of round .
+In other words due to the budget cap the actual budget replenishment is min max at round .
+The agent allocation decision for round is where with representing the maximum allocation for each resource type at each round.
+Note that we have max since otherwise the maximum budget cap is more stringent while the maximum allocation constraint is never binding.
+Given the budget replenishment and the agent allocation decision the budget evolves as min max for round .
+Thus the information revealed to the agent at the beginning of each round can be summarized as while all the information for sequence can be written as where denotes the space of all possible episodic information.
+When the context is clear we also use to denote sequence.
+Any remaining budgets at the end of an sequence are wasted without rolling over to the next sequence.
+If an algorithm is used to solve the problem with information the total the total utility is denoted as .
+and min max Next we make the following standard assumptions on the utility function for .
+Assumption Utility function .
+For any the utility function is assumed to be non negative have subgradients at each point of .
+In addition we assume and sup for and .
+The assumptions are standard in the literature on online allocation with budget constraints .
+Note that we do not require concavity of the utility functions making our algorithms applicable for wide range of applications.
+Performance Metrics With complete information provided to the agent at the beginning of sequence the problem in can be efficiently solved via subgradient methods for constrained optimization .
+If the utility functions are concave subgradient methods such as the projected subgradient method and the primal dual subgradient method have provable convergence guarantees .
+Nonetheless in practice the agent only has access to online information before making its decision at round adding substantial challenges.
+Our goal is to design an online algorithm that maps available online information to decision subject to the budget constraint at each round .
+To measure the decision quality of an online algorithm we use the following metrics that capture the worst case and average case performance respectively.
+Definition Asymptotic competitive ratio .
+The asymptotic competitive ratio of an online algorithm is if lim sup where is the total utility of algorithm and is the optimal utility obtained by the oracle given offline information.
+ACM Meas.
+Publication date March .
+Definition Average utility .
+Given an online algorithm the average utility is defined as where the expectation is over the sequence information .
+Both competitive ratio and average utility are important in practice characterizing the robustness of an online algorithm in terms of its utility ratio to the optimal oracle and its quality for typical problem instances respectively.
+Here we consider an asymptotic competitive ratio in the sense of because of the intrinsic hardness of our problem even for online allocation of fixed budget without replenishment only an asymptotic competitive ratio is attainable in the state of the art .
+We shall design in Section online allocation algorithms to address the worst case robustness while we will consider the average performance subject to worst case robustness constraint in Section .
+Application Examples We now provide few examples as motivating applications to make our model more concrete.
+Online advertising with budget replenishment.
+Online advertisement serves as prominent if not the most prominent source of revenue for Internet companies .
+Advertisers need to dynamically set biding budget which will then be used by the publisher to maximize profits or the number of impressions for advertisers per their contracts with the publisher.
+Meanwhile they can also increase budgets anytime they like.
+Thus by viewing the bidding budget as an online decision this problem fits nicely into the online allocation of replenishable budgets.
+Sustainable AI inference.
+Nowadays the rapidly increasing demand for artificial intelligence AI inference especially large language models has resulted in large carbon emissions .
+To achieve sustainable AI inference it is important to exploit renewable generation to replenish on site energy storage.
+eight different GPT models each having distinct model size to offer flexible tradeoff between accuracy performance and energy consumption.
+However the renewables are known to be time varying and unstable.
+maximizing the accuracy given available energy constraints .
+Online inventory management with dynamic replenishment.
+Manufacturers need to dynamically dispatch available inventory to different distributors based on market demands.
+Meanwhile they will also replenish the inventory through newly manufactured products.
+market demands and supply chain situation to which our model is well suited.
+OACP OPPORTUNISTIC ALLOCATION WITH CONSERVATIVE PRICING In this section we address the worst case robustness in adversarial settings and design an asymptotically competitive online algorithm called OACP that conservatively updates the dual variable based on mirror descent and opportunistically allocates replenished budgets.
+Using novel technique OACP provably offers the optimal worst case performance guarantees for adversarial settings of online allocation with replenishable budgets Theorem .
+Then by making an additional assumption on the minimum budget replenishment we extend OACP to OACP which offers an improved asymptotic competitive ratio Theorem .
+To solve the online allocation problem in one can equivalently relax the budget constraints using Lagrangian techniques.
+dual variable with each entry corresponding to one resource budget constraint.
+The Proc.
+ACM Meas.
+Publication date March .
+Online Allocation with Replenishable Budgets Worst Case and Beyond Algorithm Opportunistic Allocation with Conservative Pricing OACP Require Initialize dual variable and budget for to do Receive utility function and potential budget replenishment .
+Get the actual replenished budget min max Pre select action based on arg max if then and for conservative pricing else and end if Update budget Dual mirror descent arg min where is the Bregman divergence in which is strongly convex reference function Assumption end for interpretation of is that it can be viewed as the resource price higher price encourages resource conservation to meet the budget constraints and vice versa.
+If we were able to optimally set for we could optimally solve while satisfying the per round budget constraints.
+Nonetheless like in the original problem finding the optimal for requires the complete offline information at the beginning of an episode but this information is clearly lacking for online allocation.
+Despite this challenge the interpretation of the dual variable as the resource price at round provides us with inspiration for the design of OACP .
+Specifically in view of the dynamic budget replenishment we propose to conservatively update the price to higher value for each round as if does not exist and then opportunistically use the actually available budget .
+Our algorithm called OACP is described in Algorithm .
+Competitive Algorithm Design At each round given and online information we solve the following relaxed optimization problem arg max .
+Next we check if satisfies the current budget constraint we set if the budget constraint is satisfied and otherwise.
+Then we update the dual variable based on mirror descent arg min where is descent arg min where is the Bregman divergence defined with respect to reference function .
+The goal of mirror descent is to update the dual variable such that it can set resource price that reflects the current budget level while staying not too far away from the current dual variable as regularized by in terms of Bregman divergence.
+In particular the usage of mirror descent to update dual variables for online constrained optimization has begun to be explored recently .
+Nonetheless the prior studies on online allocation under adversarial settings have only considered fixed budget without dynamic budget replenishment .
+Key insight.
+The key insight of OACP lies in how we set and choose in Lines and of Algorithm .
+measures the overuse of the current allocation compared with reference per round budget .
+ACM Meas.
+Publication date March .
+When is smaller the degree of budget overuse is greater and tends to be greater in the mirror descent step encouraging the agent to use fewer resources at round .
+Under the setting of no budget replenishment it is natural to set the per round budget to evaluate the degree of over consumption for each round.
+Nonetheless in the presence of budget replenishment we cannot simply use as the reference to incorporate new replenishment in resource pricing.
+The reason is that the sequence of can be arbitrary and the future replenishment is unknown.
+As result aggressively using as the reference per round resource consumption can result in an unnecessarily low resource price .
+Instead OACP still sets the reference per round budget as if no budget replenishment were received.
+Consequently the resource price tends to be higher than using otherwise encouraging the agent to be more frugal in resource consumption.
+On the other hand the budget replenishment can be still used opportunistically by increasing the actual available budget from to Line .
+while still opportunistically using budget replenishment in actual allocation decisions .
+Next to make Algorithm self contained we specify the following assumptions on the reference function used in the mirror descent step.
+Assumption Reference function .
+for any .
+Assumption is standard in the analysis of mirror descent based algorithms .
+Along with Assumption on the utility function it essentially ensures that there is always unique solution in the mirror descent step in Line of Algorithm .
+Importantly this step can recover common gradient based update algorithms by proper choice of the reference function.
+For example with log the update in Line of Algorithm becomes exp and captures multiplicative weight updates where the operator is the element wise product for the update rule becomes and recovers online sub gradient descent method .
+Performance Analysis We proceed with the analysis of OACP in terms of its worst case performance.
+Our result highlights that OACP is asymptotically competitive against the offline oracle generalizing the prior results on the allocation of fixed budget to replenishable budgets.
+Theorem .
+For any episode and by Algorithm the utility of OACP satisfies OACP where max is the maximum per round average budget initially assigned to the agent at round is the maximum per round resource allocation constraint convex reference function with arg min is the Bregman divergence between and if Line of Algorithm where and the initial dual variable is always true and otherwise such that given the strongly is standard dimensional unit vector.
+Furthermore by optimally setting we have lim sup OACP lim Proc.
+ACM Meas.
+Publication date March .
+OACP achieves an asymptotic competitive ratio of against .
+min The proof of Theorem is deferred to Appendix to keep the main body of the paper more concise for better readability.
+Our proof relies on technique specifically designed for budget replenishment.
+DMD in stops allocation whenever any resource type in the initial budget is exhausted.
+In contrast OACP continues allocation until the end of an episode due to new budget replenishment.
+To account for this we introduce group of rounds that each has budget violation event and bound the total utility for rounds that are not in .
+Theorem can be interpreted as follows.
+Without optimally setting by rearranging the terms in we have OACP in we have .
+That is for any episode OACP can obtain total utility of at least times the optimal oracle utility minus per round utility bound achieves an asymptotic competitive ratio bound of and term related to the convergence of as .
+The parameter max OACP measures how stringent the initially assigned per round budget is with respect to the agent own maximum allocation constraint.
+the initial budget is relatively more limited lower competitive ratio bound.
+Moreover the asymptotic competitive ratio bound in Theorem matches the optimal bound for online allocation of fixed budget .
+We also note that with the added uncertainties due to budget replenishment the optimal offline resource price can also be time varying while the optimal resource price is fixed when without budget replenishment .
+Consequently even if we aggressively update the resource price by directly incorporating replenished budgets at each round there is still no hope to learn the optimal dynamic resource price with sublinear regret or an asymptotic competitive ratio of instead we can incur additional utility losses due to aggressive but potentially incorrect tracking of in an adversarial setting.
+Therefore OACP utilizes the design of conservative pricing while using opportunistic allocation for actual decisions.
+It adds to the literature by generalizing the state of the art asymptotically competitive online algorithm for the setting of fixed budget to replenishable budgets.
+In our setting with replenishable budgets the adversary naturally has more power than the setting of fixed budget as it can adversrially present budget replenishments to the agent.
+Thus achieving the same optimal asymptotic competitive ratio as that of state of the art DMD for fixed budget allocation demonstrates the merit of OACP in terms of addressing additional uncertainties of replenished budget.
+Importantly our asymptotic competitive ratio is optimal in the adversarial budget replenish OACP achieves an asymptotic competitive ratio bound of Importantly our asymptotic competitive ratio is optimal in the adversarial budget replenish ment setting.
+Specifically in the adversarial case it is possible that there is zero budget replenishment or the budget replenishment only arises in the last decision round and the utility function for this round is chosen as zero by the adversary.
+As consequence the replenished budget cannot be utilized to improve the utility and our setting essentially reduces to the no budget replenishment setting in the worst case.
+This means that without further assumptions on the budget replenishment one cannot find higher competitive ratio than the optimal bound for online allocation with fixed budget .
+Extension to OACP with Minimum Budget Replenishment Assumption In the unrestricted adversarial budget replenishment case there can be zero budget replenishment and hence one cannot expect higher asymptotic competitive ratio than that of the optimal bound for fixed budget allocation.
+ACM Meas.
+Publication date March .
+Algorithm Opportunistic Allocation with Conservative Pricing OACP Require Unit frame length and initial budget for frame to do Initialize set learning rate assign the budget as Eqn.
+and where .
+for to do Receive utility function .
+Pre select action based on arg max if then and else and end if Update budget and the actual remaining budget Update dual arg min .
+end for end for the asymptotic competitive ratio we make mild assumption on the minimum budget replenishment every rounds referred to as unit frame and propose new algorithm called OACP.
+The Design of OACP .
+As discussed in the key insight of Algorithm aggressively setting for resource pricing cannot improve the competitive ratio since is arbitrary and is not reliable reference per round budget in the adversarial case.
+On the other hand higher fixed budget means that the online allocator is less starved and hence can increase the competitive ratio .
+Thus this provides us with an inspiration to improve the competitive ratio of OACP Batching the budget replenishment and allocating it later as if we had higher fixed budget.
+Concretely we design new two level online allocation algorithm called OACP which divides an entire episode of rounds into frames and batches the budget replenishment in frame for resource allocation in frame .
+Then within each frame OACP views the effective budget replenishment subject to frame level budget allocation to be specified in Eqn.
+in the previous frame as if it were fixed resource and allocates it online.
+OACP is described in Algorithm where we introduce unit frame of length rounds during which minimum amount of budget is replenished see Definition .
+Note that OACP only needs the information of but does not know the minimum budget replenishment within rounds.
+Within each frame starting from round to round we initialize the dual variable assign the budget as the initial budget for frame and set the reference per round budget .
+Then by considering that all the budget replenishment in frame is deferred for allocation in frame Line of Algorithm we apply OACP with fixed assigned frame level budget to choose actions for all rounds in frame .
+The dual variable is updated based on the reference per round budget and learning rate for frame .
+Note that in Line we make sure the allocation is not larger than the remaining frame budget which is part of the fixed assigned frame level budget .
+This means that the new budget replenishment in frame is not incorporated in the resource pricing or used for allocation in frame .
+The remaining frame level budget and the actual remaining budget are updated simultaneously in Line .
+ACM Meas.
+Publication date March .
+Online Allocation with Replenishable Budgets Worst Case and Beyond By batching the budget replenishment in frame and deferring it for allocation in frame OACP can allocate more resources as if it had higher fixed budget in frame .
+Nonetheless to improve the competitive ratio there are two key challenges in the design of OACP frame construction and frame level budget assignment which we address as follows.
+An intuitive way of frame construction is to divide the entire episode of rounds uniformly into frames each with rounds which is the length of unit frame.
+By doing so OACP incurs an additional term of in the reward bound of each frame by Theorem and hence total additional term of which grows linearly with .
+Thus to avoid the additional linear term OACP utilizes doubling frame construction as follows.
+Specifically the entire episode of rounds is divided into log frames where is the length of unit frame.
+The th frame starts from round and ends at round where .
+In other words assuming the first frame has length of rounds the length of frame is doubling the length of its previous frame .
+For each frame the additional term incurred by OACP is the sum of which is still sublinear with respect to keeping the asymptotic competitive ratio independent of the choice of the initial dual in each frame.
+It remains to set the frame level budget for each frame given uncertain future budget replenishment.
+The initial fixed budget is proportionally divided into frames the frame level budget for each frame includes fixed budget where is the length of frame .
+Additionally the assigned frame level budget also includes an additive budget which comes from the budget replenishment and unused budgets assigned in previous frames.
+max we can directly set as the actual budget accumulation where is the actual remaining budget at the beginning of frame and is the sum of the fixed budget assignment reserved for the remaining frames including frame .
+Thus by combining the fixed budget and replenished budget including unused assignments from previous frames the assigned total budget for frame is .
+However if the maximum budget cap max exists it can restrict the actual budget replenishment.
+Thus if we assign all the actually accumulated budget for frame it can happen that little additional budgets other than the fixed budget can be used for frame .
+the inner product of and .
+Suppose that the remaining budget at the beginning of the second frame which has length rounds is as large as max .
+This is possible if there is large budget replenishment during the first frame.
+As result new budget replenishments cannot be accumulated due to the budget cap max unless some budgets have been consumed.
+Assume that the budget replenishment and context parameter for the second frame are as follows.
+In the first rounds of the second frame the budget replenishment is and the context is in the following rounds of the second frame the budget replenishment for each round is and the context parameter is sufficiently large.
+In this example OACP will not consume any resource during the first rounds and instead consume all of the assigned budget during the remaining rounds.
+th frame starts from round and ends at the last round .
+For the convenience of presentation we assume to be consistent with the previous frame ending round .
+ACM Meas.
+Publication date March .
+due to the maximum budget cap.
+If we still assign the frame budget as if there were no budget cap the remaining budget at the beginning of the third frame will be and the assigned total budget for the third frame will be resulting in zero additive budget for the third frame other than the fixed budget assignment .
+It remains to design proper threshold for frame level budget assignment.
+Naturally if the budget cap max becomes larger the threshold should be set higher also should increase with the length of the frame.
+We set the threshold as max where the operator is the element wise product max and is hyper parameter indicating the level of conservativeness to balance between the aggressive budget assignment for the next frame and conservative budget reservation for subsequent future frames.
+where min with max for and .
+When max is sufficiently large such that the threshold is not activated the assigned budget becomes which reduces to the budget assignment without maximum budget cap and shows the flexibility of our design of frame level budget assignment.
+Performance Analysis.
+In this section we give the asymptotic competitive ratio of OACP to highlight the benefits of budget replenishment.
+To avoid the adversarial case which can reduce to the no budget replenishment setting we first define the minimum replenishment min for unit frame with length and then provide the asymptotic competitive ratio relying on min .
+The assumption of minimum budget replenishment in each unit frame is reasonably mild in practice especially for large .
+For example it is reasonable to assume that minimum amount of solar renewables are replenished each day .
+Note that min is decided by the environment and OACP does not need the knowledge of min .
+Definition Minimum budget replenishment .
+min inf where is the budget that would be replenished at round if max is the index of unit frame and min .
+Theorem .
+If the learning rate for frame is chosen as max with max where max and max OACP achieves an asymptotic competitive ratio against as OACP min where is the maximum per round allocation of type resource and is the improvement due to budget replenishment.
+Specifically if max holds for resource we have min max with the optimal choice of max and if max Proc.
+ACM Meas.
+Publication date March .
+Online Allocation with Replenishable Budgets Worst Case and Beyond holds for resource we have min max min max with the optimal choice of max .
+min we have and the asymptotic competitive ratio OACP reduces to the one in Theorem .
+The proof of Theorem is deferred to Section .
+The key challenge is to lower bound the assigned frame level budget in Eqn.
+To do so we construct an effective additive budget for frame given any in and prove that is the infimum of the additive budget by OACP for any .
+Then by selecting the worst case per round effective reference budget for each frame and optimizing it by choosing we obtain the per round budget .
+At last by summing up the utility bounds of all the frames the difference between the optimal utility and OACP are two finite constants in Appendix is bounded as OACP .
+This is then translated to the asymptotic competitive where max and ratio in Theorem .
+Different from the competitive ratio of OACP which relies on the fixed per round budget the competitive ratio of OACP utilizes the effective per round budget which includes the fixed part and the additional part due to replenishment subject to the maximum budget cap max .
+Importantly is positive if the minimum replenishment over unit frame min resulting in higher asymptotic competitive ratio than OACP .
+When min there is no guarantee of minimum budget replenishment for each unit frame.
+Hence the asymptotic competitive ratio of OACP reduces to the one achieved by OACP in the worst case since we cannot rule out the case in which there is no budget replenishment at all.
+Thus the improvement of the competitive ratio by OACP does not conflict with the optimality of the competitive ratio achieved by OACP for general cases which includes the case of no budget replenishment.
+The insights of the asymptotic competitive ratio of OACP are further explained as follows.
+The improvement of the competitive ratio compared with OACP depends on which is lower bounded by the minimum of two terms.
+The first term min indicates the effect of the minimum amount of budget replenishment within unit frame.
+Naturally larger minimum budget replenishment can make the problem less resource constrained and lead to higher competitive ratio.
+The second term in the minimum operation shows the effect of the maximum budget cap max on constraining the actual budget replenishment following .
+The second term has different expression for resource with max because small max can result in less space for replenishment.
+No matter whether max holds higher budget cap max allows more budgets to be replenished thus leading to higher competitive ratio.
+If the budget cap max is large enough it does not constrain the budget replenishment any more and the competitive ratio improvement only depends on the minimum budget replenishment min .
+In addition the best choices of threshold hyper parameter increases with max .
+This is consistent with the intuition that with larger budget cap max the threshold of the additive budget in Eqn.
+can be set larger to assign the frame level budget more aggressively.
+These observations all confirm the intuition that larger budget cap can utilize the budget replenishment more effectively increasing the asymptotic competitive ratio.
+LA OACP LEARNING AUGMENTED ONLINE ALLOCATION While OACP and OACP have provable worst case performance guarantees in terms of asymptotic competitive ratio they may not perform well on average due to their conservativeness in resource pricing in order to address the worst case uncertainties in budget replenishments.
+In this section we go beyond the worst case and propose novel learning augmented approach LA OACP that Proc.
+ACM Meas.
+Publication date March .
+integrates an ML based online optimizer with OACP or OACP to improve the average performance Theorem while still being able to guarantee the worst case performance Theorem .
+Average Utility Maximization with Worst Case Utility Constraint We first present our optimization objective of designing learning augmented online algorithm as follows maximizing the average utility subject to worst case utility constraint.
+OACP or OACP have been proved to ensure the asymptotic competitive ratios we guarantee the worst case utility of the learning augmented online algorithm by comparing it with the utility of competitive algorithm.
+OACP or OACP in our case and indicates the additive slackness in the utility constraint.
+utility function in because for within an sequence can still be arbitrary in our problem in potential replenishment .
+The parameters and can be viewed as worst case robustness requirement with respect to OACP or OACP denoted as for the convenience of presentation.
+Concretely when increases and or decreases the online algorithm is closer to in terms of the worst case utility and vice versa.
+Moreover as itself has performance guarantees and is asymptotically competitive against the optimal oracle Theorem and Theorem the constraint in also immediately translates into provable asymptotic competitiveness of the online algorithm with respect to .
+That is given the asymptotic competitive ratio achieved by the constraint leads to lim sup lim sup guaranteeing an asymptotic competitive ra tio of for .
+In fact considering baseline algorithm for worst case robustness is also common practice in existing learning augmented algorithms .
+Thus in the following it suffices to consider to achieve the best of both worlds maximizing the average utility while bounding the worst case utility directly with respect to OACP or OACP and also indirectly with respect to .
+Unlike OACP or OACP that is particularly designed to address the worst case robustness an ML model can readily exploit statistical information of based on history instances.
+Thus one may want to use pure ML based online optimizer to maximize the average utility for solving .
+training testing distributional shifts.
+In fact even by assuming perfect ML based optimizers maximizing the average utility alone does not necessarily guarantee the worst case robustness in .
+The reason is that maximizing the average utility needs to prioritize many typical problem instances while the worst case robustness needs to address those rare but possible corner cases.
+In general the trade off between average utility and worst case robustness is unavoidable and well known for online optimization problems thus spurring the emerging field of learning augmented online algorithms that leverage both Proc.
+ACM Meas.
+Publication date March .
+for studies in other online problems.
+Algorithm Design We now present the design of LA OACP novel learning augmented algorithm for online allocation with replenishable budgets under an additional mild assumption of Lipschitz utility functions.
+Assumption Lipschitz utility .
+we have where and is norm operator.
+The Lipschitz assumption implies bounded utility change given bounded action change which is reasonable for real applications and commonly assumed in online problems.
+Remember that to guarantee competitive ratio OACP in Algorithm and OACP in Algorithm conservatively set their resource prices in two different conservative manners.
+Thus the key goal of LA OACP is to overcome the conservativeness of competitive algorithms like OACP and OACP by exploiting the distribution of to improve the average utility while bounding the worst case utility loss with respect to OACP .
+Towards this end LA OACP utilizes an ML policy predictor denoted as well as competitive algorithm denoted as that output their decisions as advice and then judiciously chooses the actual online decisions.
+Naturally always following the decisions of competitive algorithm satisfies the worst case utility constraint in but fails to utilize ML for average utility improvement.
+On the other hand blindly following the ML policy can potentially improve the average performance but the worst case utility constraint is not guaranteed.
+OACP and OACP in our case as online advice .
+To address this challenge given and that represent the allocation decisions by the ML policy and the competitive algorithm respectively LA OACP chooses the actual decision using novel reservation utility which we introduce as follows.
+In the following to be consistent with the literature we also refer to the ML policy decision as ML predictions.
+Constrained decision set.
+To ensure that an online algorithm satisfies the worst case utility constraint for any sequence it might seem sufficient to guarantee for each round .
+Nonetheless even though the constraint is satisfied for round it may not be guaranteed at round thus potentially violating the worst case utility constraint at the end of the sequence.
+Let us now consider an illustrative example to explain this point.
+Suppose that the algorithm satisfies but allocates more resources than up to round .
+Then in future rounds it is possible that there is very little budget replenishment and the algorithm can still allocate resources to gain higher utility whereas the algorithm does not have enough resources to match the utility of .
+In other words if uses more resources than up to round the satisfaction of utility constraint by in terms of is just temporary and can still be violated in the future.
+To address such uncertainties in the future we introduce novel reservation utility into the utility constraint for each round where means the remaining budget for the type resource at the end of round .
+The For notational simplicity we use LA OACP to represent our learning augmented algorithm noting that the competitive algorithm used by LA OACP can also be OACP.
+ACM Meas.
+Publication date March .
+Algorithm Learning Augmented Online Allocation with Replenishable Budgets LA OACP Require ML policy and the competitive algorithm OACP or OACP for to do Receive reward function and potential budget replenishment .
+where Update budgets for LA OACP and for end for interpretation of is to bound the maximum potential utility advantage scaled by obtained by in future rounds if has more remaining budgets compared to at the end of round on the other hand if the algorithm has even more resources available than there is no need to add the reservation since can always roll back to the decision of in the future without worrying about budget shortages.
+Here we simply use for the convenience of presentation while suppressing its dependency on other terms such as .
+Thus by adding we now have new constraint on the decision as follows which if satisfied at round guarantees the existence of at least one feasible decision that can still satisfy the constraint.
+In other words if the decisions are chosen out of the constrained set for round worst case utility constraint can be satisfied at the end of any sequence .
+uses pre determined threshold for dynamically switching between ML prediction and the worst case robust action .
+Next we describe the online optimization process of LA OACP in Algorithm .
+runs independently for the purpose of bounding the worst case utility constraint and the ML predictor takes the actual online information including the actual remaining budget and replenishment as its input and generates its prediction as advice to LA OACP .
+Then is projected into constrained decision set to find the actual decision that guarantees the worst case utility constraint.
+The purpose of the projection in LA OACP is to ensure that is both close to the ML prediction to exploit its potential for improving the average utility while still staying inside the constrained decision set for worst case utility constraint .
+Up to this point we have assumed that the ML predictor policy has been provided to LA OACP for online optimization.
+Next we discuss how to train used in Algorithm .
+ACM Meas.
+Publication date March .
+Online Allocation with Replenishable Budgets Worst Case and Beyond In the context of online optimization the ML based predictor policy is typically trained offline and then applied online for inference .
+Here we adopt this standard practice for LA OACP .
+recurrent neural network for online sequential decision making with each base network parameterized by the same weights .
+We train the ML model by optimizing the expected utility obtained by Algorithm .
+Denote LA OACP as the algorithm LA OACP with the ML model .
+The training objective is expressed as max LA OACP where LA OACP is the total utility of LA OACP for the sequence .
+To train the ML model we apply the state of the art backpropagation while noting that differentiation of the projection operator which itself is constrained optimization problem with respect to the ML prediction is needed and can be performed based on implicit differentiation techniques .
+Performance Analysis We now present the performance analysis of LA OACP in terms of its worst case utility as well as its average performance.
+As formally stated below our results highlight that LA OACP guarantees the worst case utility constraint for any sequence and meanwhile is able to exploit the benefits of ML predictions to improve the average utility.
+Worst Case Utility.
+We first present the worst case utility of LA OACP.
+Theorem .
+For any and given any ML predictor and by the design LA OACP in Algorithm always guarantees the worst case utility constraint for any sequence .
+The proof of Theorem is available in Appendix and shows that based on the design of if is satisfied for round then there must always exist feasible solution satisfying for round .
+Theorem guarantees that the worst case utility constraint is always satisfied for any sequence regardless of how bad the ML predictions are.
+Thus even when the training testing distributions differ and or the ML predictions are adversarially modified LA OACP can still offer worst case utility guarantees with respect to the competitive algorithm OACP or OACP.
+Average Utility.
+consistency under the assumption that ML predictions are perfect and offline optimal for any sequence .
+The consistency metric measures how closely learning augmented algorithm can follow the perfect ML predictions in the worst case.
+However an ML model in practice is typically not perfect and instead is trained to maximize the average performance in practice.
+Thus to measure the capability of LA OACP for following ML predictions we directly bound the average utility of LA OACP and compare it with the average utility of the optimal unconstrained ML model arg max that provides the best average performance.
+As such given an optimally trained ML model we measure the average case consistency of LA OACP with respect to the optimal unconstrained ML model in terms of the average utility difference between LA OACP and .
+Our consideration of an optimal ML model essentially parallels the assumption of perfect ML Proc.
+ACM Meas.
+Publication date March .
+prediction for worst case consistency analysis of learning augmented algorithms while noting that our optimality is in the average sense subject to our designed constrained decision set .
+arg max LA OACP where LA OACP outputs the actions satisfying given the ML prediction and show the average utility bound of LA OACP in the next theorem.
+Theorem .
+For any and the average utility of LA OACP with the optimal ML model is bounded by LA OACP max where min max indicates the maximum cumulative decision difference between the action of OACP or OACP and the action of the optimal unconstrained ML predictor and is the Lipschitz constant of the utility function Assumption .
+The proof of Theorem is available in Appendix .
+The key idea is to translate the constraint into new distance constraint between and .
+Thus if is sufficiently close to for each round we guarantee the worst case utility constraint .
+Meanwhile by considering the optimal unconstrained ML predictor arg max we find the closest distance between and the ML prediction subject to the distance constraint between and use this as feasible online algorithm.
+The bound of such closest distance requires an analysis of the remaining budget perturbation depending on the non linear budget dynamics in due to the maximum budget cap.
+Next by optimality of used by LA OACP to explicitly maximize the average utility satisfying our constraint we obtain the bound in Theorem .
+Theorem shows that the average utility of LA OACP with the optimal ML model is no worse than that of the competitive algorithm OACP or OACP which is the second term in the maximum operator.
+The reason is that the competitive algorithm is one of the decision policies with actions in the constrained decision sets whereas LA OACP is the optimal policy satisfying the decision constraints .
+This indicates that while providing the worst case performance guarantee LA OACP can still improve the average utility compared with the competitive algorithm OACP or OACP .
+The improvement relies on the first term in the maximum operator which bounds the average utility difference between LA OACP and the optimal unconstrained ML model .
+The first term in the maximum operator in Theorem provides the key insight into the tradeoff between the worst case performance and average performance.
+Specifically with smaller and or greater the worst case utility constraint is less stringent and hence provides more flexibility for LA OACP to exploit the benefits of ML predictions for higher average utility and vice versa.
+In particular when is large enough or is small enough the worst case utility constraint in is so relaxed that it does not affect average utility maximization.
+In such cases LA OACP approaches the average utility of the optimal unconstrained ML predictor.
+increasing or in Theorem it is natrually more difficult to follow the ML predictions while still staying close to the competitive algorithm for worst case utility unless we lessen the worst case utility constraint by decreasing and or increasing .
+ACM Meas.
+Publication date March .
+Online Allocation with Replenishable Budgets Worst Case and Beyond Theorem gives the bound of average utility by assuming an optimal ML model which parallels the assumption of perfect ML prediction for the worst case consistency analysis in existing learning augmented algorithms .
+However if the ML model in LA OACP is not optimally trained we can define the ML prediction imperfectness as where arg max LA OACP is the optimal ML model for LA OACP .
+The imperfectness can come from variety of sources including finite model capacity and potential training testing distributional shifts.
+Then the average utility bound with respect to can be obtained by subtracting the ML imperfectness from the average utility bound in Theorem .
+Nevertheless even when the average utility of LA OACP is always bounded by where is the average utility of the competitive algorithm OACP or OACP used by LA OACP .
+This is natural byproduct of Theorem which guarantees the worst case utility constraint of LA OACP with respect to the competitive algorithm.
+for discussions on smoothed online convex optimization.
+Nonetheless although it remains an open problem to achieve the best tradeoff our result in Theorem provides the first characterization of such tradeoff in the context of learning augmented algorithms for online allocation with budget replenishment.
+In fact even competitive online algorithm with budget replenishment is lacking prior to our design of OACP and OACP.
+SIMULATION STUDY In this section we run simulation study on sustainable AI inference powered by renewables.
+First we present the experimental setup followed by the comparative analysis of the results from our algorithms with existing baselines.
+We show that LA OACP has improved performance in terms of average utility while still being able to offer good worst case utility.
+Setup This section presents our problem setting dataset baseline algorithms and ML model architecture.
+Edge data centers are becoming major platform for AI inference thanks to their proximity to end users.
+To achieve sustainable AI inference on the edge it is important to exploit renewable generation to replenish on site energy storage.
+This can significantly lower the carbon emissions caused by the surging demand for AI inference .
+For instance there are eight different GPT models each with distinct model sizes providing flexible balance between accuracy and energy consumption.
+However the renewable sources are known for their time varying and unstable nature.
+Thus we can use intermittent renewables to replenish the energy budgets and schedule an appropriate AI model for inference in an online manner to maximize the utility given available energy budget constraints .
+batteries for AI inference.
+The initial energy budget is .
+At each round the time varying renewable energy is replenished to the energy storage subject to the maximum capacity constraint max .
+Each problem instance has rounds.
+If served by the full AI model the energy consumption for inference is which also measures the total demand.
+Nonetheless the resource manager can decide an AI model at each round which consumes energy .
+If smaller AI model is chosen then is also smaller but the inference accuracy is potentially lower.
+Here we use utility function to denote the reward by consuming energy for serving the demand.
+Specifically Proc.
+ACM Meas.
+Publication date March .
+we model the utility of serving each unit of AI inference demand as log min where the min operator means that over using energy beyond the maximum demand does not offer additional utility.
+Next by using the total demand to scale the demand we have utility function of log min at time .
+Note that choosing means that the inference demand is not processed by the edge and routed to cloud data centers beyond our scope.
+The remaining budget in the energy storage is then updated according to .
+The goal of the resource manager is to maximize subject to the energy budget constraint.
+In our experiment the inference demand comes from the GPU power usage of the BLOOM model large lanugage model API running on Nvidia GPUs .
+The budget replenishment harvested renewable energy is constructed based on the renewable dataset from California Independent System Operator which contains hourly solar renewables.
+The values are scaled down to our setting.
+We extend the BLOOM trace data by data augmentation to construct training dataset consisting of problem instances each with hours.
+Then the entire dataset is divided into training and testing sets with ratio.
+To compare our results we consider the following baseline algorithms.
+OPT is the optimal oracle algorithm that solves based on complete offline information.
+Thus OPT has the highest utility for any problem instance.
+DMD Dual Mirror Descent updates the dual variable by mirror descent .
+With replenishable budgets DMD updates the dual variable based on subgradient .
+ML uses standalone ML predictor to yield online allocation decisions subject to per round budget constraints.
+Such ML based online optimizer empirically have superior average performance in variety of online problems when training testing distributions are consistent but cannot guarantee worst case utility bounds.
+The hyperparameters for these algorithms if applicable are tuned based on our validation dataset to achieve the maximum utility.
+While it is not possible to compare our algorithms with all the existing baselines in the literature our choice of baseline algorithms is representative in the sense that they cover the strongest OPT naive Greedy state of the art competitive online algorithm DMD as well as state of the art ML based online optimizers.
+Thus we do not consider other competitive algorithms than state of the art DMD or other algorithms that focus on average performance but do not have as empirically good performance as ML.
+Importantly our design of OACP or OACP is provably competitive and LA OACP can provably satisfy the worst case utility constraint with respect to any available online algorithm by using it to replace OACP or OACP as in Algorithm .
+ML model architecture.
+We implement the ML model based on neural network with hidden layers each having width of with ReLu activation.
+To train the model we use the Adam optimizer for epochs with batch size of and learning rate of .
+The same ML architecture is also used in LA OACP.
+Results In this section we present comparative analysis of different baselines with our proposed algorithms in terms of the average utility and empirical competitive ratio.
+The average utility is empirically calculated as the average utility of the testing samples and is normalized by the optimal average utility.
+The competitive ratio is empirically calculated as the minimum ratio of an online algorithm utility to the optimal utility among the testing samples.
+Because of the provably better asymptotic Proc.
+ACM Meas.
+Publication date March .
+Online Allocation with Replenishable Budgets Worst Case and Beyond Table .
+Comparison of average utility AVG and empirical competitive ratio CR.
+LA OACP indicates LA OACP with .
+In and OOD mean in distribution and out of distribution respectively.
+Bold values represent the best for the respective metrics.
+competitive ratio of OACP we use OACP in LA OACP and set in by default.
+All the utility values are normalized with respect to that of OPT.
+Comparison with baselines.
+We first compare OACP and LA OACP with the baseline algorithms in Table under an in distribution case where the training testing instances are drawn from the same distribution.
+Our results show that ML has the highest average utility among the considered online algorithms while LA OACP and OACP outperform other baselines DMD Greedy and Equal in terms of the average utility.
+Importantly by setting .
+and .
+the average utilities of LA OACP are both improved compared to OACP and OACP and closer to that of ML.
+For the in distribution testing case the empirical competitive ratio of ML is also the best although ML does not have guaranteed competitive ratio.
+Besides OACP and OACP both have higher competitive ratios than other baselines DMD Greedy Equal demonstrating their advantages in competitive ratio guarantees.
+Note that the empirical competitive ratios of OACP are higher than that of DMD which sets its resource price more aggressively showing the benefit of conservative pricing in OACP .
+Moreover while the empirical competitive ratios of LA OACP are lower than ML they have provable competitive ratio which is scaled down by compared to that of OACP.
+Training testing distributional shifts.
+The above results consider that the training and testing instances are drawn from the same distribution.
+Now we consider an out of distribution OOD testing case by adding perturbation noises to of the testing instances and show the results in Table .
+OOD is commonly seen in practice making ML predictions potentially untrusted.
+Since the testing distribution shifts compared to the training distribution under the OOD setting the performances of ML in terms of both average utility and competitive ratio decrease and become worse than OACP and OACP .
+Still OACP and OACP outperform the other baselines DMD Greedy and Equal in terms of the empirical competitive ratio again showing their benefits in the worst case competitive guarantee.
+The learning augmented algorithm LA OACP improves the competitive ratio of ML with large showing its effects in providing the ML with guaranteed competitiveness.
+Next we show in Fig.
+the impact of on LA OACP in terms of the average utility.
+We see that under the in distribution setting when increases the average utility of LA OACP can decrease due to the increasingly more stringent worst case robustness constraint .
+Interestingly LA OACP can achieve higher average utility than ML under some .
+This is due to the fact that OACP used by LA OACP can correct the ML predictions for some problem instances in which the original ML predictions do not perform well.
+For the OOD setting the average utility of ML is lower due to the distribution shift.
+By integrating OACP with ML LA OACP is more beneficial in terms of improving the average utility.
+This confirms our analysis of LA OACP in Theorems and .
+We show the empirical competitive ratios under different in Fig.
+In practice it is difficult to evaluate the competitive ratio empirically since the adversarial samples for the algorithms under evaluation may not exist in the actual testing dataset under evaluation.
+As result few Proc.
+ACM Meas.
+Publication date March .
+Constraint violation rate of ML Competitive ratio LA OACP Average utility of LA OACP Fig.
+Average utility of LA OACP with varying Empirical competitive ratio of LA OACP with varying dotted lines represent the theoretical competitive ratio bounds Utility constraint violation probability by the pure ML predictor.
+unfavorable instances can affect the empirical competitive ratio significantly.
+Our results show that LA OACP has an empirical competitive ratio higher than the theoretical bound in Theorem dotted line in Fig.
+which is also very common in practice.
+Finally we show in Fig.
+the worst case utility constraint violation probability for the pure standalone ML predictor.
+Naturally when increases the worst case utility constraint in becomes tighter making the pure ML predictor violate the constraint more frequently.
+This highlights the lack of worst case utility guarantees of pure ML as well as the necessity of LA OACP to safeguard the ML predictions.
+Thus although ML empirically can have good competitive ratio against OPT as shown in Table for the in distribution case this empirical advantage is not always guaranteed.
+RELATED WORKS Online constrained allocation is classic problem extensively studied in the last few decades.
+For example some earlier works solve online allocation by estimating fixed Lagrangian multiplier using offline data while other studies design online algorithms by updating the Lagrangian multiplier or resource price in an online manner .
+Likewise online algorithms have also been proposed for online stochastic optimization with distributional information .
+Online algorithms that allow budget violations are also available .
+In the context of network optimization Lyapunov optimization can address various resource constraints by introducing resource queues equivalent to the Lagrangian multiplier but the extension to adversarial settings with strict budget constraints is challenging .
+Online allocation with budget constraints in adversarial settings is very challenging and has not been fully resolved yet.
+Concretely for online allocation with inventory constraints competitive online algorithms are designed by pursuing pseudo optimal algorithm but the utility function either takes single scalar or is separable over multiple dimensions .
+recent study considers online allocation with more general convex utility function and proposes dual mirror descent DMD to update the Lagrangian multiplier given stochastic inputs at each round while the extension to adversarial settings has been considered more recently in and extension to uncertain time horizons is studied in .
+Nonetheless these studies do not apply to online budget replenishment which we address by proposing provably competitive OACP and OACP.
+ML predictors policies have been emerging for exploiting the distributional information of problem inputs and hence improving the average performance of various online optimization problems .
+For example online scheduling resource management and classic secretary problems have all been considered.
+Nonetheless major drawback of these standalone Proc.
+ACM Meas.
+Publication date March .
+Online Allocation with Replenishable Budgets Worst Case and Beyond ML based optimizers is that they do not have worst case performance guarantees and may have very high or even unbounded losses in the worst case.
+As consequence they may not be suitable for mission critical applications.
+unknown cost utility functions and typically focus on the average constraint rather than worst case utility constraint for any problem instance.
+LA OACP is relevant to the emerging field of learning augmented algorithms .
+The goal of typical learning augmented algorithms is to improve the worst case competitive ratio when the ML prediction is perfect while bounding the worst case competitive ratio when ML predicition is arbitrarily bad.
+While it has been considered in variety of settings learning augmented algorithm for online allocation with replenishable budgets is still lacking.
+Thus LA OACP addresses this gap and is the first learning augmented algorithm for online allocation with replenishable budgets that offers worst case utility guarantees for any problem instance.
+CONCLUSION In this paper we study online resource allocation with replenishable budgets and propose novel competitive algorithms called OACP and OACP that conservatively adjusts dual variables while opportunistically utilizing available resources.
+We prove for the first time that OACP and OACP both achieve bounded asymptotic competitive ratios in adversarial settings as the number of decision rounds .
+In particular under the mild assumption that the budget is replenished every rounds OACP can improve the asymptotic competitive ratio over OACP .
+Then to address the conservativeness of OACP we move beyond the worst case and propose LA OACP novel learning augmented algorithm for our problem setting.
+LA OACP can provably improve the average utility compared to OACP and OACP when the ML predictor is properly trained while still offering worst case utility guarantees.
+Finally we perform simulation studies using online power allocation with energy harvesting.
+Our results validate our analysis and demonstrate the empirical benefits of LA OACP compared to existing baselines.
+ACKNOWLEDGEMENT This work was supported in part by the NSF under grants CNS and CNS .

@@ -1,0 +1,374 @@
+Draft version October Preprint typeset using TEX style emulateapj .
+PHYSICAL PROPERTIES OF WHITE LIGHT SOURCES IN THE FEB SOLAR FLARE .
+Kerr and .
+Draft version October ABSTRACT White light flares WLFs are observational rarities making them understudied events.
+However optical emission is significant contribution to flare energy budgets and the emission mechanisms responsible could have important implications for flare models.
+Using Hinode SOT optical continuum data taken in broadband red green and blue filters we investigate white light emission from the .
+We develop technique to robustly identify enhanced flare pixels and using knowledge of the RGB filter transmissions determined the source color temperature and effective temperature.
+We investigated two idealized models of WL emission an optically thick photospheric source and an optically thin chromospheric slab.
+Under the optically thick assumption the color temperature and effective temperature of flare sources in sunspot umbra and penumbra were determined as function of time and position.
+Values in the range of were found corresponding to blackbody temperature increase of few hundred kelvin.
+The power emitted in the optical was estimated at ergs .
+In some of the white light sources the color and blackbody temperatures are the same within uncertainties consistent with blackbody emitter.
+In other regions this is not the case suggesting that some other continuum emission process is contributing.
+An optically thin slab model producing hydrogen recombination radiation is also discussed as potential source of WL emission it requires temperatures in the range and total energies of ergs .
+Subject headings Sun chromosphere Sun flares Sun photosphere INTRODUCTION solar flare with emission in the visible continuum is classified as white light flare WLF Svestka Neidig .
+WLF enhancements in the optical continuum against the photospheric background are typically few tens of percent Matthews et al.
+Chen Ding although it has been suggested that the WLF observed by Carrington had an intensity double that of the quiet photosphere Metcalf et al.
+The relative difficulty of observing small localized enhancement against the bright photospheric background led to the notion of WLFs as unusual occurrences Neidig .
+Though still difficult to observe it is now clear that WLFs are not as rare as previously thought and are not just big flare phenomenon.
+WLFs have been observed down to GOES class .
+using TRACE data and recently the superposed epoch analysis of Kretzschmar suggests that most flares from GOES classes to exhibit continuum enhancement.
+The optical continuum can account for significant proportion of the total energy budget in flare Woods et al.
+though with significant uncertainties particularly in small events Kretzschmar .
+Thus optical emission is key to understanding flare physics and particularly flare energetics.
+Identification of the emission mechanisms could shed light on energy transport in solar flares in general.
+To be classified as WLF an event must exhibit enhancement in the optical continuum .
+Roughly speaking WLFs have enhancements in the continuum at wavelengths Machado et al.
+That is WLFs are enhancements in the Paschen con .
+research.
+uk tinuum with contributions from part of the Balmer continuum .
+The intensity contrast tends to be most pronounced in the blue Svestka reported WLF ribbons as having blueish white color and in many cases declines towards longer wavelengths Svestka Neidig .
+Contrasts in the red part of the visible spectrum can be three times smaller Neidig .
+In some WLFs the Balmer jump at can be observed indicating hydrogen recombination radiation Aller Osterbrock Ferland .
+Type WLFs exhibit Balmer jump while Type II do not Machado et al.
+Three spectra from different WLFs shown in Neidig Wiborg illustrate that not all WLF spectra have the same properties with the September WLF having Balmer jump Hiei the August WLF having no such jump Machado Rust and the April WLF Neidig having very smoothed out jump near but not at the Balmer jump location Neidig .
+There are insufficient broadband optical spectra to conclude whether the Balmer jump is common feature.
+Fang Ding investigated three WLFs with HXR emission two of which were considered Type and one of which was Type II and noted several differences between them as well as noting that there are WLFs which present as combination of the two Types.
+The most noteworthy was that peak emission in the continuum of Type WLFs correlate well in time with the peak emission in hard ray HXR and microwave emissions from the flare whereas Type II WLF emissions are not seen to coincide with discrepancy of several minutes in this case during the impulsive phase but also reported Kerr Fletcher in the gradual phase.
+The TRACE RHESSI flares discussed by Fletcher et al.
+showed strong tendency for good spatial and temporal correlations between white light and HXR enhancements as is also the case with recent Hinode flares Watanabe et al.
+The close association in these cases between HXR and optical sources and timing suggests strongly that the non thermal electrons that generate flare footpoint HXR emission are also responsible for the WLF emission.
+There is no consensus on the height of WLF emission in the solar atmosphere.
+Different models involved the upper chromosphere the temperature minimum region TMR and the photosphere Hudson Aboudarham Henoux Fletcher et al.
+among others.
+There are two main mechanisms proposed for the generation of WLF emission chromospheric free bound emission and ii enhanced photospheric continuum emission.
+Mechanism ii should show spectral properties consistent with blackbody need not show this.
+Free bound emission occurs when hydrogen which is over ionized during the flare by accelerated electrons or other means recombines Hudson et al.
+The Balmer and very weak Paschen jumps have been observed in WLFs Machado et al.
+This continuum would be optically thin property which has been demonstrated in one flare by Potts et al.
+An enhancement in the photospheric continuum due to an increase in opacity following photospheric heating would provide an enhanced blackbody spectrum.
+However significant problem is how to heat this region.
+In the context of the standard electron beam model an electron energy on the order of keV is required to reach the lower chromosphere Aboudarham Henoux and around few MeV in order to reach the level.
+It has also been proposed that the photosphere is heated by radiation originating in the chromosphere or above radiative backwarming.
+Aboudarham Henoux suggested that both emission mechanisms play role in different wavelength domains and that radiative backwarming would produce modest heating of the photosphere and temperature minimum region with Balmer continuum or UV photons responsible for an increase in the temperature of the TMR of few hundred kelvin.
+So heating and ionisation in the chromosphere leading to the hydrogen free bound continua can also produce photospheric radiation enhancement.
+It may be the case that combination of these mechanisms produces WLF emission with the strength of each component varying from flare to flare.
+In this paper we carry out an analysis of WLF emission and interpret it in the context of two idealized models of WL emission optically thick radiation of photospheric origins and an optically thin slab emitting freebound radiation.
+In Section we describe the observations used and Section the data reduction.
+The processing necessary to detect and characterise the optical flare sources is explained in Section and the energetics calculations in .
+Model calculations are presented in Sections and we end with Discussion and Conclusions.
+OBSERVATIONS The .
+flare SOL occurred in NOAA active region .
+It was the first flare of Cycle and was well observed by various space telescopes.
+Several studies of the event have been performed using data from the Solar Dynamics Observatory SDO Pesnell et al.
+and the Ramaty High Energy Solar Spectroscopic Imager RHESSI Lin et al.
+Using measurements in the extreme ultraviolet EUV from the Extreme Ultraviolet Variability Experiment EVE on SDO Milligan et al.
+found that the free bound continuum at EUV wavelengths was well correlated with keV RHESSI lightcurves and suggested chromospheric origin.
+reported HXR footpoint sources either side of the polarity inversion line which appear to follow the two flare ribbons.
+We focus on optical observations with the Hinode Solar Optical Telescope SOT Suematsu et al.
+Figure shows the GOES and RHESSI lightcurves for this flare.
+RHESSI and GOES lightcurves for the event The SOT Broadband Filtergram Imager BFI observations between UT and UT captured the peak of the event.
+The pixel size of the BFI is arcseconds and observations were made in the red green and blue continuum filters at and respectively as well as in the Ca ii line at .
+The BFI records sequentially at different wavelengths and cycling through the three continuum wavelengths and emission lines gives cadence per filter of around .
+Table displays summary of the continuum data analyzed.
+Level data were downloaded from the Hinode Data Centre and calibration was performed using the standard SOT routines in SolarSoft Freeland Handy .
+The flare occurs in rotating sunspot group with complicated structure that includes penumbral fibrils with twisted appearance umbra only partly surrounded by penumbra and light bridges all seen in Figure .
+The penumbra umbra and large scale features in White light sources in the Feb flare Red Green Blue Wavelength Start Time UT End Time UT Exposure Time TABLE Summary of Feb Level Continuum Fig.
+Calibrated Hinode SOT image made in the red contin uum the photospheric images have similar appearance across the three continuum wavebands.
+Transient features are likely to be emissions associated with flare footpoints or with granulation.
+The granulation causes noticeable variation to the background intensity which must be dealt with carefully when identifying the flare sources.
+cosmic rays using median filter.
+The counts DN px were divided by the exposure time for each frame to give intensity measured in DN px .
+Typical exposure times are given in Table but vary slightly from frame to frame on the order of .
+Ca ii images were also pre processed using this routine.
+For quantitative analysis of the impulsive flare properties we require intensity in physical units and the observed DN px must be corrected for the telescope response function.
+Conversion factors from DN to absolute specific intensity in units of cm sr were provided by Dr.
+These calibrations by Dr.
+Tarbell were calculated as follows.
+The average solar disk spectrum given by the Brault Neckel Spectral Atlas available from Hamburg Observatory FTP site Neckel was convolved with the wavelengthdependant instrument response in each SOT channel.
+Note the instrument response function from SSW is normalised so the absolute response is then obtained by comparing the numerical value of the convolution with the observed quiet Sun disk centre intensity as measured on February .
+This calibration was performed av eraging over many images of the quiet sun at disk centre so the observed intensity DN px should correspond accurately to solar spectral atlas cm sr at disk centre.
+This gives the power per unit area per unit solid angle over the bandpass of the channel for each waveband.
+Intensities and conversion factors are given in Table .
+Image frames were co aligned with the UT frame using the small pore at just north of the leading spot.
+This was done in two steps.
+First correction for the larger image jumps was done manually by overlaying contours of each frame in each waveband and Ca ii onto the base image and shifting until the contours lined up with the pore.
+The images were then cropped and each crudely coaligned waveband set was cross correlated using the SSW routine fg rigid align to remove remaining small jitter.
+Visual inspection showed that coalignment was accurate to within pixels.
+Locating White Light Flare Pixels Locating the newly flaring sources in each frame in the SOT continuum images is challenging due to the bright photospheric background and difference imaging must be used in order to identify the transient localized flaring sources.
+However granulation in the SOT continuum means that base differencing introduces significant and growing non flaring signals to the difference images.
+This is somewhat removed by doing running differences and we use running differences as compromise between reducing granulation noise and identifying clearly the flare changes.
+However there is still some signal from the granulation as can be seen in Figure so that applying simple threshold to the difference images would still flag many non flaring pixels.
+In order to further reduce the appearance of granulation before differencing the data were filtered using log unsharp filter.
+If is the logarithm of the original image the log unsharp filtered image is filter smooth where we used pixel boxcar smoothing.
+This filter enhances the edges of features which helped to highlight the flaring sources as required.
+It also enhances the cell edges but since granulation variability in the cell centers is larger than the edges differencing these filtered images effectively suppressed granulation noise.
+Figure shows the result of this process and an differenced image made from the filtered data in Figure shows that both flare ribbons can be seen clearly whereas the western flare ribbon was not so well defined in Figure .
+mask created from the Ca ii emission seen in Figure in which flare ribbons can easily be identified using an intensity threshold then further isolated flare brightenings.
+masked filtered difference image is shown in Figure .
+The flare enhancements were most pronounced and most readily identified in the red filter images so the flare pixel selection is made based on the red images.
+The reason that red sources were more identifiable in the difference images is likely due to granulation noise in the background.
+The red channel difference images were less noisy than green or blue channel difference images though the reason for this is unknown.
+It is typically the blue wavelengths that show Kerr Fletcher Waveband Av.
+SOT Int.
+Conversion Factor Wcm sr DN px Red Green Blue TABLE Disk intensities from the Brault Neckel spectral atlas Average SOT intensities measured on Feb and the resulting SOT conversion factors Dr.
+Difference image Filtered image Difference of filtered image Ca ii emission Masked difference Masked difference Fig.
+Image processing steps for frame in the red continuum difference image made by subtracting frame illustrating the granulation noise.
+Difference image of the filtered frames and .
+The Ca ii flare ribbons used as mask.
+The mask applied to image .
+Examples of the pixel groups.
+Groups were then associated with either the eastern ribbon or the western ribbon White light sources in the Feb flare greater enhancement Neidig and this indeed observed in the eastern ribbon for this flare but not the western .
+Section .
+For the subsequent temperature and intensity analyses the same pixel locations are used in the co aligned green and blue filters.
+Groups of WLF pixels were thus identified and boxes drawn around the pixel groups Figure illustrates three such pixel groups and the mean and standard deviation of the processed masked filtered difference images inside the each of the boxes were calculated.
+Pixels within each box with values greater than the local mean plus standard deviations were identified as WLF pixels where was allowed to take values or to see the effects of different flare pixel detection criteria.
+Upon visual comparison to the difference images it was decided that the detection threshold was too high many flare pixels visible to the eye were not automatically identified.
+The WL emission appears as ribbon like structures which are subset of the Ca ii ribbons in Figure .
+The WL sources identified were assigned to ribbon East or West depending upon their location in the image in order to analyse the WL ribbons as separate structures seen Figure .
+Figure shows the flare foopoints overlaid on the continuum data where the color represents time.
+These pixels are identified using the criterion that their intensity is above the mean in the processed data.
+There are three main ribbon sections.
+The eastern ribbon ER between and above is apparently split in two being visible in the spot umbrae but not in the lightbridge area though this may be simply due to low contrast in the lightbridge making detection difficult.
+The eastern ribbon moves to the north.
+The western ribbon WR is split in two with one section WR in the western sunspot and the other WR in small portion of umbra centred at .
+The western ribbon moves to the south into the umbra.
+WR was more difficult to observe and less data was collected in this region again this could be due to contrast issues.
+Note that not every frame contained newly brightened WLF pixels and that after UT no new WLF sources were identified.
+Uncertainties on the intensity in any one frame are present due to uncertainties in identifying WLF pixels pixel .
+This can originate from both mis identification of flare pixels locations and misalignment of frames.
+The size of pixel was estimated from the spread in intensities obtained by shifting the WLF pixel mask by pixels in each direction resulting in values for each shift including the shift in each case.
+The standard deviation of the intensities resulting from this shifts is pixel .
+The values of pixel were added in quadrature with photon counting error phot providing the total uncertainty in WL intensity .
+Optical Lightcurves As described in Section we have identified the newly brightened pixels in each frame.
+those that first brighten in Frame the temporal evolution of these WLF sources was measured with the intensity defined by summing the intensity of the WLF pixels divided by the number of flaring pixels.
+In subsequent analysis we refer to the sources by the frame in which they initially brighten.
+Flare excess lightcurves are shown in Figure east ribbon and Figure western ribbon that is the source background subtracted source intensity.
+Typical error bars are shown in the corner of each panel.
+Background subtraction for early frames was difficult because the flare had already began before SOT started making observations and post flare observations were not available.
+However since the flare progresses through the field of view it was possible to get an estimate of background intensity for sources that brighten in later frames.
+Some frames display ambiguous behaviour particularly in the western ribbon and in early frames for which good background is not available however around the peak of the HXR emission frames to the excess lightcurves show clear flare signatures with contrast of few tens of percent observed.
+All three wavebands increase simultaneously within the cadence of each filter though it is interesting to note that in some frames the red continuum passband seems to peak shortly before the green and blue the reason for this is unknown and is presently under investigation.
+The rise is rapid with the impulsive peak lasting around minutes and is followed by long decay.
+This is similar to the profiles associated with heating Hudson Qiu et al.
+Matthews et al.
+noted similar timings for other WLFs.
+The regions remained enhanced for significant period of time following the peak.
+The survey of Yohkoh WLFs by Matthews et al.
+showed similar contrasts for energetic flares with footpoints in the penumbra or umbra similar to our event.
+longwards of the Balmer jump and previous observations suggest that lower contrasts occur there than wavelengths shortward of the Balmer jump where contrasts have been seen Neidig .
+Due to the relatively low cadence of the data it is also possible that the peaks have been smoothed reducing the maximum intensity and the measured contrast.
+Type WLFs are typically associated with the impulsive phase whereas Type II WLFs can be associated with the gradual phase Fang Ding and comparing with the HXR curves in Figure we see that all WLF enhancement occurs within the impulsive phase of the emission suggesting Type WLF.
+Section which discusses the WL energy output from the flare uses all of the identified WL emission.
+However this WLF was difficult to detect and was reasonably weak WL emitter evidenced by how difficult it was to detect which could explain some of the features in the lightcurves and so for the subsequent analysis of the physical properties of WLF emission Section and Section we present one set of flaring source from each ribbon that displays unambiguous behaviour.
+We select sources identified in Frame from the eastern ribbon and sources identified in Frame from the western ribbon.
+MEASURED OPTICAL POWER Using the time history of each identified WL pixel we investigated the power radiated and the total energy released in each WL channel over the observation period.
+The background subtracted intensity was used to Kerr Fletcher Fig.
+White light flare footpoints overlaid on red continuum image.
+measure the WLF instantaneous power in each passband .
+is defined as the flare excess intensity emitted at over unit solid angle per unit area across the width of the passband .
+Assuming isotropic radiation the power emitted is then In each frame the WLF pixels were identified and using Equation the power of each pixel was calculated over the duration of the SOT observations.
+Integrating over time returned the energy produced by that pixel over the course of the observations.
+Summing the energy from each identified pixel gave the total energy emitted in each SOT passband over the almost minutes of observations.
+Table shows energies on the order of ergs in each passband.
+The passbands are around wide so scaling up to whole WL range of the total energy in WL would be expected to be around three orders of magnitude greater .
+on the order ergs.
+If background subtraction is not carried out an energy per SOT channel is typically ergs over the minutes observed.
+No SOT observations beyond UT were available but the lightcurves show long decay phase that could extend for much longer.
+Additional energy may have been emitted as WL for an unknown period following the available observational time window increasing the total energy.
+report EUV emission in this flare with decay that lasts for over an hour after the end of the SOT observations.
+OPTICALLY THICK MODELING We now return to the main topic of investigating the properties of the WL sources using Frame from ER and Frame from WR.
+The first model considered was that of an optically Energy ergs Red Green Blue threshold TABLE Energy emitted in the SOT red green and blue channels between to .
+Rows correspond to values obtained setting different thresholds for identification of the flaring pixels.
+thick blackbody source.
+patch of local temperature enhancement would produce an increase to the WL radiation emitted by that patch from enhanced opacity.
+We do not address the source of the required heating.
+Source Temperature The temperature of the WL sources was determined in two ways.
+The color temperature was obtained using filter ratios and the RGB intensity values were also fitted to blackbody curve to determine the effective temperature eff .
+If WL emission was from blackbody then all of these temperatures should be consistent within errors.
+In this analysis the pre flare background was not subtracted from the flare sources consistent with the assumption of an optically thick source the temperature of which increases during the flare.
+Filter Ratio Method The Planck function hc exp khc hc White light sources in the Feb flare Fig.
+Lightcurves showing flaring emission from ER sources.
+The frame number refers to the frame in which sources were first identified.
+The typical error bar size in each frame is shown.
+Lightcurves showing flaring emission from WR sources.
+The frame number refers to the frame in which sources were first identified.
+The typical error bar size in each frame is shown.
+White light sources in the Feb flare Fig.
+The variation of the SOT blue to green filter intensities as function of blackbody temperature illustrating the filter ratio method for determination of source temperature was used to calculate model emission at and .
+These are and respectively at temperatures in the range .
+The observed intensities are the convolution of the Planck function with the filter passband function however as the width of the passbands for each of the filters is the same and they are narrow and symmetric we can assume that the intensity does not vary significantly across the passbands this assumption was tested against gaussian filters which are good approximations to the filter shapes which resulted in differences of much less than .
+With three filters two independent ratios can be calculated BG BR East ribbon temperature West ribbon temperature Fig.
+Temperatures of WL sources from Frame ER and Frame WR determined using the filter ratio method and the blackbody fitting method.
+Coloured crosses show the colour temperatures while black diamonds show the effective tempera ture.
+mean but results were similar using or thresholds.
+Figure shows the color temperature for each filter ratio measurement and the associated errors.
+Temperature increases of Kelvin were observed.
+The filter ratio results suggest that to within the uncertainty in the data the color temperatures were consistent in both the eastern and western ribbons though the curve BG is shown in Figure with the observed filter ratios at number of time steps overlaid.
+As images in each filter were not simultaneous the ratios were made with the closest in time pairs with RGB channels separated by .
+The error time in the measured ratio due to this lack of simultaneity was estimated by assuming that the intensity in each filter varied linearly between exposures separated by providing an estimate of the maximum variation of intensity over the seconds offset between exposures in different filters.
+The timing error and the error on intensity are summed in quadrature and used to calculate the error on the filter ratios.
+Using the upper and lower estimates of the filter ratios an error on the colour temperature was measured.
+These uncertainties are large and are mostly due to systematic errors which are the pixel detection and timing offset.
+It is hoped that flare will be observed with WL sources that are easier to identify can help to reduce these systematic errors in order to clarify the results.
+Using these measured filter ratios the temperature of the emitting region could be determined by comparing the results to the model filter ratios.
+This was done using threshold for identifying the sources of above the Kerr Fletcher temperatures obtained from BR were generally slightly higher than those from GB in the eastern ribbon and vice versa in the western ribbon.
+This could correspond to the sources not being strictly blackbody but having temperature and opacity structure.
+For discussion of the consistency with effective temperature see Section .
+Kretzschmar performed similar analysis with full Sun fluxes using blue and green passbands and found WLF colour temperature larger than we observe with this flare compared with .
+The reason behind the difference between these temperature values is unknown though we note that the flare analysed in our paper though very strong flare in HXR was not very strong WL emitter as evidenced by difficulty of detecting the WL pixels.
+The WLFs identified by Kretzschmar from full sun fluxes were likely to be have been very much stronger being observable over the full Sun background.
+stronger WL emitter would presumably be at higher temperature certainly if blackbody source.
+Additionally Watanabe et al.
+investigated WLF occurring on Janurary using Hinode SOT and measured similar temperature to our results.
+Blackbody Fitting Effective temperatures characterizing the SOT data were determined by fitting the Planck function calculated for each of the SOT filters over the range and minimising the statistic Fig.
+The power emitted by ER Frame and WR Frame based on calculated blackbody temperatures.
+areas thresholded at intensity levels above the mean the power eff was calculated for the three cases.
+This would be the energy emitted by WL sources per unit time during the impulsive phase.
+Figure shows the blackbody power of WL sources Frame in eastern ribbon and Frame in western ribbon based on temperatures derived in the previous section which are typically ergs .
+We compare the observed power of these WL sources with those calculated using the blackbody model with the effective temperatures.
+From the specific intensity per pixel the total WLF instantaneous power in each passband was measured via Equation and shown in Figure for the ER and WR.
+The total error on intensity is described in Section .
+background flare enhancements was used in order to compare to the blackbody model.
+Power was typically on the order ergs in each SOT filter.
+The power emitted over the whole WL spectrum would then be expected to be on the order of ergs .
+This is consistent with values obtained from the blackbody model.
+HYDROGEN FREE BOUND RADIATION simple chromospheric slab model was also investigated which assumes that WL emission is produced from an optically thin source sitting above the photosphere and that no radiative backwarming of the photosphere was present.
+Subtracting the pre flare intensities from the flare sources then determines the flare enhancements.
+This optically thin source was modelled simply as slab with thickness uniform electron density and isothermal temperature .
+Following Aller Kowalski and Hiei the hydrogen free bound intensity fb ergs cm sr is the product of the emission coefficient fb ergs cm sr and the slab thickness cm.
+Where was the error on intensity.
+Figure shows the results of this black diamonds plotted with the filter ratio results for comparison.
+Errors on these temperatures are the blackbody temperatures for the upper and lower values of intensity.
+The eastern ribbon for the most part shows good consistency between the two filter color temperatures and the effective temperature.
+While the magnitude of effective temperature is lower the values are within the error of the colour temperatures.
+eff determined for the western ribbon shows the same overall behavior at late stages but is not as large as the temperatures measured using the filter ratios.
+The western ribbon might not be emitting as blackbody or perhaps blackbody emission may be weak component in combination with another source such as free bound emission.
+Alternatively the flare position on the boundary of umbra penumbra place it in location of high temperature gradient flare enhancement not withstanding so that single temperature is poor characterization of the overall source.
+The reason for the difference between the behaviour of and in the western ribbon behaviour prior to flare onset is not known but could be due to noise in the data enhanced when dividing the intensities.
+WL Power Optically Thick Assumption Stefan Boltzmann law eff was used to find the total integrated flux emitted by blackbody at the temperatures eff obtained from the data.
+Using source White light sources in the Feb flare .
+Parameter Constraints There are three unknown parameters in Equation the temperature density and slab thickness.
+Our assumption is that fb is the background subtracted intensity which is known for three SOT channels.
+Equation is rearranged to Equation fb .
+The instantaneous power emitted in WL calculated using dataset.
+and for each of the observed fb values of were calculated for range of temperatures .
+These will be referred to as obs the errors on the red green and blue intensity measurements were as described in previous sections.
+Examples of these values are plotted in Figure .
+An overlapping section of the curves corresponding to the red green and blue filters indicates common region of and constrained by all three filters.
+In the example shown at temperatures above there are no values of and for which the curves overlap.
+For all frames temperatures were typically in the range but could go as high as and low as .
+The temperatures bounding this overlap region were recorded as was the temperature that had the closest overlap this point of overlap was not always as close as in Figure .
+It should be noted that this model produced overlap regions when the intensity excess was suitably large usually around the flare onset.
+Prior to the first detection the flare in each frame this method was not as accurate and sometimes no overlap regions were present.
+This could indicate that the WL emission at certain stages was not well described by this free bound model.
+The values of temperature bounding this overlap are the upper and lower limits permitted by both the model and observed intensity.
+Plotting values of model cal culated from range of densities and slab thicknesses against slab thickness and overlaying the minimum and maximum value of obs for reasonable temperatures in Figure indicates the range of possible values of density and slab thickness.
+Figure shows curves of model plotted for range of values and shows that for temperatures allowed by the model cm depending on slab thickness.
+It is likely that the slab is in the thinner range of values plotted suggesting lower limit of around cm for slab few hundred km thick and an upper limit of around cm for thickness km or less.
+According to models such electron densities are found only low in the atmosphere in non flaring chromospheres.
+However they could be generated by complete ionisation of the middle chromosphere.
+Electron densities of cm have previously been found by Cheng et al.
+using ions with characteristic formation temperature of and the inferred higher density and lower temperature we find is not inconsistent with this.
+WL Power Optically Thin Assumption For each value of temperature within the overlap region in Figure the upper and lower estimates of obs In Equation is the wavelength is the density cm is the temperature and is the principal quantum number of the energy level in the hydrogen atom to which the electron recombines in our case.
+This expression assumes ionisation equilibrium Maxwellian velocity distribution that and the Gaunt factor is .
+These assumptions should be kept in mind when interpreting results.
+Example of temperature constraints in the simple free bound slab model.
+Area of overlap highlights the range of possible values for and is bounded by the upper and lower estimate of temperature.
+Range of possible values of model as function of slab thickness.
+Curves are labelled according to the density used in the calculation.
+Horizontal lines show the maximum and minimum observed values for obs from sensible temperature range based on Figure .
+the value of obs along the continuous white lines were used in Equation to produce model free bound optically thin continuum spectra over wavelength range .
+This was repeated for each time step.
+An example free bound spectrum is shown in Figure .
+Example of Hydrogen free bound spectrum.
+In this figure intensity has been normalized and temperature set to .
+Integrating these spectra over wavelength at each time step yields the instantaneous energy flux fb ergs cm sr .
+In the optically thin model radiation emitted within the flaring slab is not attenuated so the instantaneous power was calculated by multiplying the emitting area by fb and by to account for emission in all directions.
+fb AF fb was calculated at each time step for each temperature value and for the upper and lower limits providing range of possible power values since the actual temperature of the emitting slab was not known.
+This range is plotted in Figure .
+The power was measured as being fb ergs somewhat higher than the values determined assuming blackbody source.
+Figure shows the evolution of temperature and of instantaneous power of two sources we have been studying.
+The temperature plotted is the value for which the overlap of constraints from the red green and blue channels was closest but it should be remembered that there was range of temperatures allowed as described above which is represented as error bars in this plot.
+Power is presented as upper and lower limits since the density and slab thickness were not known.
+These plots exhibit the same general trends as observed previously with the temperature in the western ribbon again being more ambiguous.
+DISCUSSION AND CONCLUSIONS We have analysed the event SOL February using Hinode SOT BFI continuum data and RHESSI HXR data.
+Isolating flare footpoints in SOT red green and blue continuum filters and using reference spectra White light sources in the Feb flare Fig.
+The most probable temperature of WL sources with ranges plotted as error bars using the simplified free bound model.
+The upper and lower limits of instantaneous power from the free bound model to provide the absolute SOT calibration as described in Section we determine the flare intensity optical luminosity and footpoint temperature under the assumption of blackbody emission from the photosphere and ii hydrogen recombination radiation from an optically thin slab.
+We investigated one set of WL sources identified as first brightening in Frame from the eastern ribbon and one set of WL sources identified as first brightening in Frame in the western ribbon in order to show typical WLF characteristics in this event.
+Under assumption we find temperature increases of approximately whereas ii leads us to conclude slab temperature in the range with at the peak .
+In the eastern ribbon color temperatures and effective temperature agree within errors consistent with blackbody interpretation with the western ribbon showing some ambiguity.
+We have also calculated the flare optical power radiated under model assumptions and ii finding an instantaneous power emitted by the newly brightened sources in the range ergs for blackbody source and ergs for the free bound slab.
+The observed radiated power was measured to be consistent with the blackbody model and the total energy emitted by WL over the course of the observations was found to be on the order of ergs.
+photospheric origin for flare WL emission is difficult to explain but is nonetheless implied by the consistency of color and effective temperatures in the eastern ribbon and by considering the observed power output compared to model power output.
+Previous observations of continuum enhancement near opacity minimum in the near infra red Xu et al.
+support source in the lower atmosphere and Watanabe et al.
+recently reported finding WL sources with similar temperature increase as we observe here suggesting photospheric origin though with the different SOT channels separated in height.
+Hiei proposed an upper photospheric origin for flare optical emission following observations of temperature increase of few hundred kelvin consistent with our observations and temperature minimum heating is also implied by analysis of spectral line profiles Metcalf et al.
+and Watanabe et al.
+demonstrated that with an electron beam cutoff around keV there is sufficient power in electrons to explain the flare WL emission.
+But the power law spectrum means that the beam energy is concentrated around the cutoff and such electrons certainly cannot reach the photosphere.
+Our second model is an optically thin slab producing an enhanced free bound continuum as result of heating or possibly direct collisional ionisation with beam electrons but without allowing this continuum to produce backwarming of the photosphere.
+Our constraints suggest density of cm typical of midchromosphere.
+However the temperature we find means this region must be heated.
+From the temperature constraints total power and energy integrated across the free bound continuum could also be estimated.
+The energy required is about an order of magnitude higher than those required by the optically thick model but in terms of beam transport mid chromosphere source is less challenging to explain than is photospheric source.
+An alternative source of midchomosphere heating may be by Alfven wave damping as explored by Emslie Sturrock and more recently by Russell Fletcher who found it to be viable heating mechanism for the temperature minimum region.
+model combining the radiation from free bound source and its radiative backwarming of the photosphere is possibility that we have not considered here.
+suggests that core and halo structure in footpoints as observed also by Xu et al.
+is consistent with such model.
+Inspecting our flare pixels identified using thresholds and above non flaring levels shows that the brightest WL footpoint locations are in the middle of the larger area results illustrated in Figure .
+The implication could be that the main energy deposition is into small Kerr Fletcher note that the decay timescales are similar to models of photospheric cooling which would seem to favour the model of photospheric blackbody enhancement.
+It is essential that we obtain deeper understanding of white light flares in particular that we conclusively identify the primary emission mechanism of the energetically dominant optical and UV continuum radiation.
+WL enhancements are not simply Big Flare Syndrome and are not unusual events and we need to understand the low energy continuum emission to fully appreciate flare energy transport mechanisms.
+This will require both imaging and spectroscopic observations of chromospheric flare emission and numerical modelling of the radiative transfer.
+comparison of the different thresholds colored contours are data and the black lines are contours drawn using data.
+central area of each flare footpoint.
+The flare peak duration is around one minute and the flare excess decays over the minutes following the flare peak for which the optical data are available.
+Similar time profiles were observed by Xu et al.
+who find typical cooling time of seconds followed by second stage lasting several minutes in their second cadence data and around minutes again followed by longer second stage in their minute cadence data.
+Our timings seem largely consistent.
+Acknowledgments The authors would like to thank the anonymous referee for comments that have improved the clarity and quality of the paper Dr.
+Ted Tarbell for calculating the Hinode SOT response for us and Drs.
+Hugh Hudson and Petr Heinzel for useful discussions.
+This research was improved following discussions between participants at an International Space Science Institute ISSI team meeting on Chromospheric Flares held at ISSI in Bern Switzerland.
+GSK acknowledges financial support of postgraduate research scholarship from the College of Science and Engineering at the University of Glasgow.
+LF acknowledges financial support by the European Commission through HESPE FP SPACE and from STFC grant ST .
+Hinode is Japanese mission developed and launched by ISAS JAXA collaborating with NAOJ as domestic partner NASA and STFC UK as international partners.
+Scientific operation of the Hinode mission is conducted by the Hinode science team organized at ISAS JAXA.
+We are grateful to the data team for the open data policy.
+Astrophysics.
+The atmospheres of the sun and stars nd edn.
+Ronald Press Carrington .
+Sturrock .
+Metcalf .
+Metcalf .
+in Astronomical Society of the Pacific Conference Series Vol.
+The Physics of Chromospheric Plasmas ed.
+Handy .
+in Astronomical Society of the Pacific Conference Series Vol.
+The Physics of Chromospheric Plasmas ed.
+Astron.
+Wolfson .
+Metcalf .
+Isobe .
+PASJ Jess .
+PhD thesis University of Washington Kretzschmar .
+in The lower atmosphere of solar flares .
+Matthews .
+Metcalf .
+ApJ Metcalf .
+Canfield .
+Metcalf .
+ApJ Metcalf .
+Canfield .
+Astrophysics of Gaseous Nebulae and Active Galactic Nuclei nd edn.
+Unversity Science Books Pesnell .
+Thompson .
+ApJ White light sources in the Feb flare Suematsu .
+ApJ Woods .
+Geophys.
+Chamberlin .
+Journal of Geophysical Research Space Physics Xu .

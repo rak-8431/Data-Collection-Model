@@ -1,0 +1,193 @@
+Budget Allocation for Power Networks Reliability Improvement Game Theoretic Approach Hamzeh Davarikia Electrical and Computer Engineering Department Louisiana State University Baton Rouge LA USA Masoud Barati Electrical and Computer Engineering Department University of Pittsburgh PA USA Yupo Chan Systems Engineering Department University of Arkansas at Little Rock Little Rock AR USA Kamran Iqbal Systems Engineering Department University of Arkansas at Little Rock Little Rock AR USA Abstract Budget allocation for power system reliability improvement is considered among the sophisticated problems because of its nonlinear nature.
+This nonlinearity makes the problem intractable for large scale power systems.
+This paper compares two approaches for budget allocation for power system reliability improvement.
+The first method is the traditional one which suffers from the non convexity and nonlinearity.
+In the second approach linear zero sum mixed strategy game is proposed where limited budget is allocated among the network elements based on the game variables along with an iterative algorithm to find the solution.
+Both models are applied to the modified RTBS system.
+The results show that while each strategy adopts different tactic for reliability improvement both strategies improve the system reliability to the same level for given budget.
+Keywords Power system reliability game theory budget allocation model natural hazards.
+NTRODUCTION Electric power network is among the most sophisticated systems that have been evolved by engineering design.
+The power system is always encountered the risks including the physical intrusion and the natural disasters treats imposed from the nature of the power networks like the dynamic instability oscillation of the grid connected renewable generation resources or other sort of components that are always threaten the networks .
+Different approaches including data security enhancement optimization operational procedure and design of new approaches to mitigate and protect counter measures are used to improve the reliability and resiliency of the power grids .
+Innovative and effective protective algorithm and damping controller is proposed to mitigate the oscillation of renewable generation resources in the vicinity of series compensated lines in .
+While there is wealth of research dealing with optimization in grid operation through the stochastic or deterministic approaches but there is little attraction to improve power system resilience or the reliability through the optimization approaches.
+al evaluated the automated substation reliability with different configuration.
+The power system resilience improvement sought through network reconfiguration in which can be considered as cost effective redeem for bulk power system.
+This approach can be utilized in case of extreme event or crafted attack to facilities the power restoration as cost effective approach.
+Improving power systems reliability against such risks can be achieved through the resource allocation models which seek to maximize statistical reliability of the system .
+The system statistical reliability is the probability that source tosink path exists in system at particular time instant given the network is only subject to statistical failures .
+The interpretation of this concept in the power systems context is to define the probabilities that alternate paths between loads and generators are available.
+To this end we developed two optimization models where network planner can recognize the most invulnerable elements and allocate his limited resource in the right place to improve network reliability.
+Similar to our work authors in consider the power network as the extensive system consisting of subsystems connected in series and parallel.
+Power system reliability improvement sought through forming trees of power flow paths which facilitate improving subsystem reliability.
+An integrated optimization and simulation method is proposed in that nominates the facilities for the reliability improvement considering the limited budget.
+The elaborate Monte Carlo simulation approach along with an instance of the Genetic Algorithm makes their model computationally expensive particularly in the case of large scale power networks.
+nonlinear approach to power system reliability indices improvement is discussed in .
+While the nonlinearity is the most prominent challenge of their model ant colony optimization method is employed to find solutions.
+two player non cooperative game is proposed by where the router and attacker are the players.
+While the attacker targets the most critical link in the network router seeks to minimize the system cost by changing the operation strategies.
+Similarly proposed game theoretic approach where the author recognizes the essential power network facilities which are vulnerable to attack.
+While investment planning against deliberate attack is quite essential and attracts considerable amount of attention among researchers there is dearth of work in investment planning against natural hazards in the power network which happen frequently .
+In this paper we propose models for improving network resiliency to address the natural hazards problems.
+In particular our paper considers two analytical models one traditional improvement model and two game theoretic model.
+In the first approach nonlinear model is proposed to allocate the limited budget to the elements to maximize power system statistical reliability.
+While this method can distribute the budget efficiently among the components the nonlinearity results in an inefficient or perhaps intractable model for the large scale power network.
+The second approach is linear programming mixedstrategy zero sum game which assigns portion of the budget to the most vulnerable elements with an iterative algorithm.
+The algorithm will continue until the budget is exhausted or system reaches the desired reliability level.
+The modified RTBS test system is employed to test the model performance and the results illustrate that with the same budget the two approaches improve the network reliability to the same level albeit with different strategies.
+The rest of this paper organized as follows section II proposes the traditional reliability improvement model and explains the model with an illustrative example.
+Section III discusses the game theoretic model forming the payoffs matrix the steps of algorithms and presents the case study.
+Finally Section IV gives the conclusion.
+RADITIONAL ELIABILITY MPROVEMENT ODEL The traditional nonlinear reliability improvement model is proposed in this section.
+shows the modified RTBS system where the reliability of generators and lines demonstrated beside each element.
+This grid can be interpreted as the network with multiple origins and multiple destinations or Multi OD network in short.
+In this case the sources are generators and the destinations are loads and power traverses the paths between each OD.
+where is the reliability of path .
+For example the paths between and are Then according to reliability between generator and load is As can be seen in the abovementioned simple calculations power can traverse through four different paths from to .
+While each track is not highly reliable the is relatively reliable because the paths are in parallel.
+Based on this concept we propose resource allocation based Multi OD reliability improvement model where system planner can allocate his limited budget to improve power network resiliency against natural hazards and hence improve system reliability.
+max subject to rg Fig.
+Modified RTBS system To calculate the statistical reliability between generators and lodes the possible routes between ODs is first enumerated.
+Since the paths between an OD are in parallel the OD reliability of the system with paths are calculated with the following equation In the above equations is the number of total ODs in our case study is the statistical reliability between origin and destination is the components reliability after improvement added to the initial reliability is the cost of reliability improvement for element which are considered as for the lines and for the generators is the set of paths between origin and destination is the reliability of path between origin and destination is the set of system components is the set of generators or origins is the set of loads or destinations In the traditional model the nonlinear equation is used to calculate reliability between each load generation OD while serves as an index to measure the overall reliability of the power system.
+Further is the reliability improvement constraint and is the budget constraint for the reliability improvement.
+Finally the reliability of each OD is ensured to be in range by .
+The modified RTBS reliability test system shown in Fig.
+is employed in this section to show the model performance.
+The first step is to enumerate all the paths between generators and loads.
+Table shows the paths between generators and loads in the RTBS system which forms the components of sets .
+Table II displays the statistical reliability between generators and loads in each path shown in Table and Table III demonstrates the overall reliability of each load and generator before improvement or when .
+The objective function before improvement is .
+This is the normalized summation of all ODs reliability which is an ranged index and stands for the power system reliability.
+Sensitivity of system reliability to budget increment TABLE II.
+TATISTICAL RELIABILITY OF OD PATHS BEFORE IMPROVEMENT Generator Load TABLE III.
+OD RELIABILITY BEFORE IMPROVEMENT To examine the model performance reliability budget is gradually increased from to with an interval of .
+depicts the trend of system reliability improvement when the budget is increasing.
+As can be seen the system reliability increased considerably when the budget is ranging from to .
+shows sensitivity of each OD pair to the budget increment.
+In this figure the sharpest reliability increment belongs to the where there is only one element on its path.
+While each path has its own trend the interesting characteristic of this figure is that the reliability of the paths that originate from one generator has almost the same trend.
+Sensitivity of OD reliabilities to budget increment Fig.
+shows the reliability improvement for each element in different budget.
+As can be seen and got the reliability improvement in the various amount of budget.
+One can say these components are among the important elements within the system.
+Interestingly which has the lowest reliability in the system did not receive any improvement through the proposed model.
+Element reliability improvement in different budget After this illustrative example the next section proposes linear game theoretic model for reliability budget allocation model III.
+ELIABILITY MPROVEMENT ODEL AME THEORETIC PPROACH While the model proposed in Section II allocates the budget to the proper component the nonlinearity of may cause an intractable problem for the large scale power network.
+In this section game theoretic approach is proposed which helps the system planner to recognize the most vulnerable elements against natural hazards.
+To this end two player zero sum mixed strategy game between Blue network planner and Red Mother Nature is established here where Blue can improve network resiliency with spending budget and players can only target one component at time.
+Suppose that the overall network statistical reliability before improvement is .
+If Red destroys element the statistical reliability will decrease to and the associated damage to the system reliability is .
+This damage is ranging from to since the is less than or equal to .
+In order to improve system resiliency we need function that may evaluate the invulnerability of the system.
+This can be achieved by defining damage utility function as which is ranged function that measures system invulnerability resulting from Blue decision.
+The game payoffs depicted in Fig.
+the payoff allowed when Red and Blue each pick specific row and column strategy respectively.
+Let us introduce the game variable as the percentage of total portion of budget consumed on component in game.
+The percentage of time Blue should adopt the strategy to improve reliability of component is attributed to row of the game matrix.
+In the payoff matrix each row is the Blue strategy while each column indicates Red decisions.
+Blue protects and Red tampers the component in the th row and th column respectively.
+Accordingly the diagonal elements are those for which Blue has already made hundred percent reliability improvement strategies and hence they are totally invulnerable to damage while the off diagonal elements in column indicate the damage utility function when Red tampers component .
+Payoff matrix for game theoretic model From the game matrix the game value can be obtained by calculating the expected value of each Red strategy.
+For example the expected value for the Red tampers on element corresponding to column is .
+Based on the above explanation shows the game theoretic model where is the value of the game which is equal to statistical reliability of the system.
+max subject to Constraint is the game constraints as explained above and enforces the game variables sum to promising mixedstrategy defensive game.
+The proposed game should repeat iteratively to allocate the total budget to the elements or in order to reach the desired reliability level.
+To this end our proposed algorithm is described as per the following steps.
+Step set the iteration counter .
+Calculate system reliability using and obtain payoff matrix .
+Run the LP model to obtain .
+Pump the budget until the first element reaches to perfect reliability using the following equation .
+Step calculate the remaining budget by If the total budget is not exhausted or the desire system reliability is not achieved go to Step otherwise return the system reliability .
+The modified RTBS system is employed to demonstrate the algorithm performance.
+The target is to have perfect reliability based on .
+Table IV shows one iteration of the proposed model.
+Column shows the reliability degradation as result of damaging component which is needed to calculate damage utility function shown in column .
+According to Step are the game variables obtained from LP problem .
+Now we can pump the budget based on the equation shown in Step .
+To this end the budget is increased until the first element reaches its desired reliability.
+In this case by increasing the budget to the is the first elements that reaches to the perfect reliability of meanwhile there are some reliability improvement for and based on their game variable.
+At the end of iteration the system reliability jumped from to .
+This procedure is repeated six times consuming total budget and the system reliability reaches to the perfect value of .
+shows the cumulative reliability improvement for the six iterations.
+As an instance while the second iteration allocates the budget equal to the associated budget in the figure is which is summation of in the second iteration and in the first iteration.
+As can be seen while the budget and system reliability target are similar to the case shown in Fig.
+the game theoretic model employed different strategy rather than the traditional model.
+The improvement results are clearly visible in Fig.
+where comparison between both models is provided for each element.
+TABLE IV.
+NSTANCE OF ONE ITERATION OF THE PROPOSED METHOD Element Power system reliability improvement is among the most sophisticated problems because of its nonlinear nature.
+This nonlinearity makes the problem considerably complicated for large scale power systems.
+We define the reliability as the availability of paths between loads and generators and propose an index for overall system reliability based on the normalized summation of all the routes between demands and sources.
+Then we introduce two budget allocation models for power grid reliability improvement where the first model follows traditional approach to reliability improvement and the second model is game theoretic linear programming model.
+In the first model the limited budget is allocated to the elements to maximize system reliability by nonlinear programming.
+However this approach is highly non convex and non linear for large scale problems which commonly result in an inefficient solution.
+In the second method we propose linear two player zerosum mixed strategy game for the budget allocation problem.
+This game should repeat iteratively using the proposed algorithm until the budget is exhausted or the reliability reaches the desired level.
+The second approach is linear and hence convex and promotes effective solutions even for the large scale power systems.
+The case studies run on the modified RTBS systems shows the two approaches result in the same reliability level for given budget albeit with different strategy.
+For the future work one may apply the model to large scale power network as well as further improve the algorithm used in the game theoretic approach.
+Moreover Mother Nature causes damage to an electric grid as matter of randomness.
+She is not an adversary and does not cause damage deliberately.
+The zero sum game used in this paper treated her as an adversary which is conservative consideration.
+One may address this issue using other than zero sum game like non cooperative game which will fit Mother Nature role more accurately.
+Inctance of one iteration of the proposed method DAVARIKIA Hamzeh and Masoud BARATI.
+tri level programming model for attack resilient control of power grids.
+Journal of Modern Power Systems and Clean Energy .
+Identification of coherent groups of generators based on synchronization coefficient.
+In Power and Energy Society General Meeting PESGM pp.
+Modularity clustering based detection of coherent groups of generators with generator integrity indices.
+In Power Energy Society General Meeting IEEE pp.
+Iqbal Real Time Integrity Indices in Power Grid Synchronization Coefficient Based Clustering Approach in Power Energy Society General Meeting IEEE pp.
+Matsuo and .
+Lee Detection of Sub Synchronous Control Interaction SSCI Using Modal Identification Analysis and FFT North American Power Symposium NAPS Fargo ND USA pp.
+filter less robust controller for damping SSCI Fig.
+Inctance of one iteration of the proposed method oscillations in wind power plants.
+In Power Energy Society General Meeting IEEE pp.
+Zhou and .
+Lee Development of Real Time Web Based Power Monitoring system for the substation of petrochemical facilities IEEE IAS th Industrial and Commercial Power Systems Technical Conference CPS Niagara Falls ON pp.
+Lee Arc Flash Study in large scale industrial plant with internal generation and complex interconnected network IEEE IAS Electrical Safety Workshop ESW Reno NV pp.
+Ettefagh Multibody Dynamics of Floating Wind Turbine Considering the Flexibility Between Nacelle and Tower Int.
+Fathi and .
+Ettefagh TLP structural health monitoring based on vibration signal of energy harvesting system Lat.
+Solids Struct.
+Ettefagh Energy harvesting from sea waves with consideration of airy and JONSWAP theory and optimization of energy harvester parameters .
+Orooji Marmar and Gerald .
+Improving Suppression to Reduce Disclosure Risk and Enhance Data Utility.
+IIE Annual Conference.
+Proceedings.
+Institute of Industrial and Systems Engineers IISE .
+Orooji Marmar and Gerald .
+Novel Microdata Privacy Disclosure Risk Measure.
+IIE Annual Conference.
+Proceedings.
+Institute of Industrial and Systems Engineers IISE .
+Mixed integer programming of stochastic hydro self scheduling problem in joint energy and reserves markets.
+Electric Power Components and Systems no.
+Optimal Power Flow with Disjoint Prohibited Zones New Formulation and Solutions.
+Ramp Rate Effect on Maximizing Profit of Microgrid Using Gravitational Search Algorithm.
+In Proceedings of The.
+Optimal tilt angle and orientation for solar collectors in Iran.
+In Diagnostics for Electrical Machines Power Electronics and Drives SDEMPED IEEE th International Symposium on pp.
+Time Decomposition and Coordination Strategy for Power System MultiInterval Operation.
+Reliability assessment of automated substation and functional integration.
+In Industry Applications Society Annual Meeting IEEE pp.
+Quantifying power system resilience improvement through network reconfiguration in cases of extreme emergencies.
+Maintaining Electric System Safety through An Enhanced Network Resilience.
+IEEE Transactions on Industry Applications .
+Enhancing electric safety by improving system resiliency in face of extreme emergencies.
+In Electrical Safety Workshop ESW IEEE IAS pp.
+Chan Network throughput and reliability Preventing hazards and attacks through GamingPart Modeling in Game Theoretic Analysis of Congestion Safety and SecurityAnonymous Springer pp.
+Chan and .
+Head Improving information network performance reliability versus invulnerability Iie Transactions vol.
+epin Assessment of Power System Reliability Methods and Applications.
+Springer Science Business Media .
+Sacaan et al Improving power system reliability through optimization via simulation in PowerTech IEEE Manchester pp.
+Massim et al Optimal design and reliability evaluation of multi state series parallel power systems Nonlinear Dyn.
+Mahadevan Game Theoretic Approach to Network Reliability Assessment IEEE Trans.
+Investment plan against malicious attacks on power networks multilevel game theoretic models with shared cognition.
+University of Arkansas at Little Rock .
+Mancarella Modeling and evaluating the resilience of critical electrical power infrastructure to extreme weather events IEEE Systems Journal .
+Bharath .
+Ramamoorty.
+Reliability modelling of power system components through electrical circuit approach.
+Journal of Electrical Engineering .

@@ -1,0 +1,461 @@
+IEEE TRANSACTIONS ON MOLECULAR BIOLOGICAL AND MULTI SCALE COMMUNICATIONS VOL.
+All Optical Cochlear Implants Stylianos .
+Trevlakis Student Member IEEE AlexandrosApostolos .
+Boulogeorgos Senior Member IEEE Nestor .
+Chatzidiamantis Member IEEE and George .
+Karagiannidis Fellow IEEE Abstract In the present work we introduce novel cochlear implant CI architecture namely all optical CI AOCI which directly converts acoustic to optical signals capable of stimulating the cochlear neurons.
+First we describe the building blocks BBs of the AOCI and explain their functionalities as well as their interconnections.
+op tical path loss and external implanted device stochastic pointing errors and the cochlear neurons biological properties.
+Addition ally in order to prove the feasibility of the AOCI architecture we conduct link budget analysis that outputs novel closed form expressions for the instantaneous and average photon flux that is emitted on the cochlear neurons.
+Likewise we define three new key performance indicators KPIs namely probability of hearing probability of false hearing and probability of neural damage.
+The proposed theoretical framework is verified through respective simulations which not only quantify the efficiency of the proposed architecture but also reveal an equilibrium between the optical transmission power and the patient safety as well as the AOCI BBs specifications.
+Finally it is highlighted that the AOCI approach is greener and safer than the conventional CIs.
+Index Terms Average photon flux biomedical communica tions cochlear implants feasibility study link budget optoge netics transdermal optical communications.
+OMENCLATURE ABR Auditory brainstem response AOCI All optical cochlear implant CCI Conventional cochlear implant CI Cochlear implant CL Coupling lens DSP Digital signal processing FBG Fiber Bragg grating GL Guided lens KPI Key performance indicator LD Laser diode LED Light emitted diode LS Light source MEM Microelectromechanical MPE Maximum permissible exposure OF Optical fiber PDF Probability density function PMF Probability mass function RF Radio frequency SNR Signa to noise ratio TOL Transdermal optical link The authors are with the Department of Electrical and Computer Engineering Aristotle University of Thessaloniki Greece.
+Boulogeorgos is also with the Department of Digital Systems University of Piraeus Greece.
+The work of .
+Manuscript received revised .
+NTRODUCTION Over half million patients worldwide suffering from mildto severe hearing loss regain their speech perception with the aid of cochlear implants CIs .
+Conventional CIs CCIs consist of an external device that converts the audio into radio frequency RF signals and emits them to an implanted device.
+The latter processes the received signals in order to convert them into electrical ones which stimulate the acoustic nerve.
+The main bottlenecks of the CCIs are twofold The poor coding of spectral information due to the wide spread of electric current from each electrode which results in broad excitation of the cochlear neurons and ii The bandwidth scarcity on the RF spectrum that significantly constraints the achievable data rate hence the faithful reproduction of the neural stimulus .
+State Of The Art and Motivation In order to surpass the electrical stimulation constraints great amount of research effort has been directed toward alternative neural stimulation mechanics.
+One of the most promising concepts is the excitation of the neurons via optical signals .
+This approach is widely known as optogenetic stimulation and utilizes optical radiation in the wavelengths from to nm.
+Optogenetic interfaces are characterized by increased spatial resolution in comparison with electrical ones and present higher tolerance for unwanted stimulation artifacts that interfere with the desir able stimulation .
+Aspired by this in the authors experimentally verified that optogenetic cochlear stimulation achieves increased temporal fidelity with low light intensities.
+This reveals that optogenetics can be used to develop CIs with improved restorative capabilities.
+Likewise in the narrow light spread in the cochlea was revealed and it was indicated that excitation can be achieved with optogenetic stimulation with emitter intensities in the order of mW.
+Note that the CCI requires transmission power of approximately mW .
+Specifically as reported in optically evoked auditory responses can be successfully measured with stimulations as low as mW while higher light intensity will result in increased amplitude and decreased latency.
+In and it was proven that light in the range of nm can be transmitted through optical fibers with diameter of some decades of and cause neural stimulation.
+Moreover in the authors explored the fundamental requirements for developing light delivery system for the cochlea and provided practical implementations.
+Finally in the state of the art on the emerging concept of optogenetic stimulation of the auditory pathway was presented while the need for engineering novel multi channel optical implants was highlighted.
+In order to deal with the limitations of the RF band the optical wireless CI OWCI architecture was introduced IEEE TRANSACTIONS ON MOLECULAR BIOLOGICAL AND MULTI SCALE COMMUNICATIONS VOL.
+In the same contribution the authors prove that OWCIs are capable of significantly improving the reliability spectral and power efficiency by replacing the transdermal RF with an optical link.
+In addition the OWCI can achieve capacity in the order of Mbps with only few in contrast to the CCI which requires at least few mW in order to achieve the same capacity.
+Finally the utilization of the optical frequency band provides large amounts of unexploited non standardized almost interference free bandwidth with increased safety for the human organism.
+This approach relied on several prior published works that had experimentally proven the feasibility of the transdermal optical link TOL .
+In particular in TOLs were used to establish transdermal high data rate links.
+In the key design parameters of transdermal OWC systems and their interactions were identified accompanied by several design tradeoffs.
+evaluated the performance of TOLs utilized for clinical neural recording purposes in terms of data rate and transmission power.
+In the same work the characteristics of the receiver were investigated with regard to its size minimization and the signal to noise ratio SNR maximization.
+Despite the excellency in transmission data rate that OWCIs provide they cannot fully counterbalance the poor coding of spectral information in the acoustic nerve since they carry the constraints of the electrical stimulation units.
+Likewise their internal device has significant energy demands that arise from the existence of its energy consuming digital signal processing DSP unit.
+Based on the aforementioned research works and in combi nation with opto electronic advances several optical fiber OF designs were developed in order to output light in predetermined locations along the fiber body .
+presented multi point side firing OF capable of emitting light at multiple locations with power up to of the total coupled light.
+input angle of light numerical aperture on the OF output light were investigated.
+These OFs were proposed for neural stimulation in several biomedical applications including cochlear stimulation and references therein.
+Contribution To sum up the hitherto proposed architectures either counterbalance the nerve stimulation limitation or the RF scarcity issue but none of them solves the combined problem.
+An architecture that would convert the audio into optical signal in the external device and transmit it directly to the cochlear nerve would not only counterbalance the aforementioned challenges but it would also eliminate the necessity for an energy consuming implanted DSP device.
+Aspired by this in this contribution we propose an innovative architecture termed as all optical CI AOCI which not only exploits the characteristics of its predecessors but also is able to break their barriers.
+While the proposed architecture takes advantage of the beneficial particularities of the OWCI it introduces significant modifications.
+The most important one is that the AOCI is comprised only by passive components.
+As result the internal device has no power demands thus the proposed system is characterized by higher energy efficiency and eliminates the need of designing sophisticated power transfer approaches.
+Additionally the utilization of light for the excitation of the neuron of the cochlea provides higher fidelity compared to electrical stimulations due to the fact that light is characterized by lower spread through the human tissue.
+In more detail the contribution is outlined below We introduce the AOCI architecture and explain its building blocks BBs as well as their usage and functionalities.
+We present novel system model that accomodates the particularities of each BB such as the light source LS divergence angle the dimensions of the optical components the channel characteristics such as its pathgain and the pointing errors as well as the biological peculiarities of the human body like the existence of neural noise.
+We study the AOCI feasibility and efficiency by providing the theoretical framework that quantifies its performance in terms of the average stimulation photon flux with regard to the LS emitted optical power as well as each BBs specifications.
+Finally side yet important contribution of this work is that we extract novel closed form expression for the instantaneous coupling efficiency in the presence of stochastic pointing errors.
+Structure The remainder of this paper is organized as follows Section II presents the architecture of the AOCI followed by the system model of the AOCI that is described in Section III.
+In Section IV we provide the analytic framework for accessing the feasibility and efficiency of the AOCI.
+Respective numerical and simulation results which illustrate the performance of the AOCI and validate the theoretical framework alongside useful related discussions are provided in Section .
+Finally closing remarks and summary of the main findings of this contribution are presented in Section VI.
+Notations Unless stated otherwise denotes absolute value exp represents the exponential function while log stands for the decadic logarithm.
+In addition denotes the probability of the event whereas erf denotes the error function.
+Also represents the Bessel function of the first kind and the th order while represents the modified Bessel function of the first kind and the th order.
+Finally is the Gamma function and represents the fifth Humbert hypergeometric series eq.
+Finally is the generalized quadruple hypergeometric function eq.
+HE AOCI RCHITECTURE As illustrated in Fig.
+the AOCI architecture consists of two devices the external and the implanted.
+Much like the IEEE TRANSACTIONS ON MOLECULAR BIOLOGICAL AND MULTI SCALE COMMUNICATIONS VOL.
+Implanted device Fig.
+The AOCI architecture.
+conventional cochlear implant the external device is fixed on the outer surface of the skin while the implanted one is attached on the bone of the skull right under the skin.
+As result the total distance of the communication link is the skin thickness which is proven to be in the range of mm for the area of the skull .
+However in our analysis we have considered more pessimistic approach by considering skin thickness values between and mm.
+The role of the external device is to capture the acoustic signal with microphone perform the necessary digital signal processing and convert it into an optical one which is suitable for the stimulation of the acoustic nerve.
+Afterwards it transmits the optical signal to the implanted device.
+Notice that the main difference of the external unit of the AOCI with the corresponding CCI is that the RF front end is replaced with LS connected to its driver.
+This LS can be light emitting diode LED or laser diode LD.
+The implanted unit consists of guiding lens GL microelectromechanical MEM device coupling lens CL and an OF.
+The GL is used in order to maximize the optical power captured by the implanted device via guiding the light toward the MEM which in turn couples it into the OF via the CL.
+Finally the coupled light propagates through the OF and is emitted on the photosensitive neurons of the cochlea.
+Next we present in more detail the functionalities of the main BBs of the implanted device.
+different skin thickness and color etc.
+the need arises of designing flexible externally operated light direction controlling system that is able to adjust AOCI to the human bodies particularities.
+Any failure to align the optical beam properly will result to loss of communication and therefore hearing loss.
+The solution is provided through the utilization of the MEM system which have been greatly analyzed over the past couple of decades due to its reduced size light weight and low cost .
+This system can be configured in order to not only mitigate any imperfections during the implantation process but also customize its operation to the patient particularities.
+In the proposed architecture the MEM is vital for the functionality of the system since it enables the appropriate steering of the light beam toward the CL.
+In more detail the MEM is able to adjust its optical properties by applying the appropriate electrical charge.
+The adjustment procedure can be performed once during the implantation process while under stable operating state there is no need for any adjustment performed by the MEM and thus since no energy is required the MEM operates in passive manner .
+CL Light incident on the OF end with an angle greater than the acceptance angle will not be coupled.
+To prevent this the CL is placed between the OF and the MEM to focus the signal beam in the center of the OF.
+Thus the CL plays decisive role in achieving the maximum achievable coupling efficiency.
+The characteristics of the CL determine the optical power that can be successfully coupled inside the OF.
+Note that according to the maximum achievable coupling efficiency cannot surpass .
+OF Each region of the acoustic nerve is responsible for the interpretation of specific sound frequency in the audible spectrum.
+Consequently the optical stimulations must be guided toward specific photosensitive acoustic nerve regions.
+This task can be accomplished by utilizing the OF architecture that was proposed in .
+The light propagates through the single mode OF and the optical beam output from the OF behaves as Gaussian beam .
+It should be highlighted that modern conventional cochlear implants house up to electrodes.
+However due to the low spatial resolution of the stimulation most patients perceive sound as if only electrodes are functioning .
+In that respect it has been proven that at least functional electrodes are needed for the patient to successfully perceive speech in noisy environment while this number rises to in order to recognize music .
+Since the objective of the AOCI is to achieve superior sound perception the number of output sites must exceed .
+To satisfy the demand of emitting the optical signal inserted in the OF in different locations based on its wavelength we employ fiber Bragg gratings FBGs which are optical components with periodic variation of the refractive index along the propagation direction in the core of the OF .
+FBGs are low complexity structures have low insertion loss highwavelength selectivity and are fully compatible with singlemode OFs.
+Moreover recent technological advances enabled the construction of tilted FBGs which filter the incident light and allow only certain wavelengths to pass through while changing the direction of the light beam according to its tilted nature .
+YSTEM MODEL Let us assume that the optical signal is emitted through transdermal wireless channel.
+Thus the received signal at the implanted device can be expressed as where represents the optical channel coefficient .
+In and denote the deterministic channel coefficient due to the propagation and the stochastic process that models the geometric spread due to pointing error respectively.
+The deterministic term of can be expressed as exp IEEE TRANSACTIONS ON MOLECULAR BIOLOGICAL AND MULTI SCALE COMMUNICATIONS VOL.
+where represents the attenuation coefficient is the scattering coefficient and is the total skin thickness.
+The skin attenuation and scattering coefficients can be derived from and they depends on the wavelength of the optical beam.
+We highlight that the external device is in contact with the outer side of the skin while the internal device is implanted on the bone of the skull.
+Thus the distance between external and the internal device of the system can be approximated by .
+Also it can be observed from that the signal attenuation due to scattering increases with the skin thickness.
+mm and the necessary directivity of the optical beam captured by the implanted device.
+Next by assuming spatial intensity of beam waist on the implant plane at distance from the LS with divergence angle and circular aperture of radius the stochastic term of the channel coefficient can be approximated as The optical signal reflected by the MEM is captured by the CL and forwarded inside the OF.
+The signal coupled into the OF can be written as .
+where is the coupling efficiency.
+The following Theorem returns novel closed form expression for the evaluation of .
+Theorem .
+The coupling efficiency can be evaluated as .
+where and denote the radial distance on the focal plane the focusing lens diameter focal length and the OF mode field radius respectively.
+Proof Please refer to Appendix .
+From we observe that depends on the diameter and focal length of the CL the OF mode field radius the transmission wavelength and the pointing errors.
+The signal coupled into the OF is subject to bending and FBG losses.
+Thus the optical signal that is emitted on the acoustic nerve can be written as kG where is the light beam propagation efficiency through the OF.
+The bending losses of conventional OFs can be calculated using weakly guiding or adiabatic approximation .
+However these approximation are not valid for sharply bent microfiber which are usually high index contrast waveguides.
+In practice the strong optical confinement ability of the microfiber limits the power leakage .
+dB even for increased bending radius or index values.
+Also the losses generated by the use of FBGs are proven to be in the order of .
+The stimulation of the cochlear neurons depends on the number of photons emitted at the output of the OF .
+When the received photons surpass threshold the neurons are excited and an auditory brainstem response ABR is triggered.
+In order to determine the amount of photons we convert the optical power of the optical signal that is emitted on the cochlear neurons to the corresponding photon flux which can be expressed as hc where and denote the Plank constant and the speed of light respectively.
+As indicated by the above analysis the AOCI architecture consists of only passive components therefore no noise is generated in the signal at the output of the OF.
+However given the photosensitive nature of the cochlear neurons and the fact that background fluorescence exists in the human body photon shot noise is generated .
+In more detail the background fluorescence that exists inside the human body is generated by unlabeled cellular elements as well as properly and improperly targeted indicators received by the neurons.
+In addition it is represented by the rate of detected photons in the absence of transmission and combines exp eq where eq erf exp tan erf .
+Notice that represents the fraction of the collected power due to geometric spread with radial displacement from the origin of the detector.
+Likewise this is well known approximation that has been used in several reported contributions and references therein.
+Moreover it is assumed that the elevation and the horizontal displacement sway follow independent and identical Gaussian distributions.
+Hence based on it can be proven that the radial displacement at the implant follows Rayleigh distribution with probability density function PDF that can be obtained as exp .
+The received signal described by is collected by the GL and forwarded toward the MEM.
+The MEM output can be expressed as where denotes the collimation gain and according to can be obtained as in with in being the distance between the beam waist location and the MEM surface at the point of incidence.
+Moreover is the focal length of the MEM and is the Rayleigh range of the incident beam.
+In addition the beam waist ratio has maximum value occurring when the input distance and the focal length are equal and can be evaluated as .
+IEEE TRANSACTIONS ON MOLECULAR BIOLOGICAL AND MULTI SCALE COMMUNICATIONS VOL.
+The shotnoise arises from the quantum nature of light and follows Poisson distribution since photons arrive at the neuron continuously and independently.
+As result the additive noise follows Poisson distribution with mean where is the neurons time decay constant.
+The probability mass function pmf of the photon shot noise can be obtained as where are the photons generated by the background fluorescence.
+As result the photon flux signal model can be written as where and represent the photon flux received by the neurons and the background photon shot noise respectively.
+EASIBILITY TUDY In order to validate the feasibility of the AOCI and reveal the appropriate values of the design parameters we derive the average photon flux.
+Theorem .
+The average emitted photon flux can be evaluated as in given at the top of the next page.
+Proof Please refer to Appendix .
+xA and eq .
+The first one models the impact of the LS and the transdermal channel.
+We observe the average emitted photon flux increases with the transmission power while it decreases with the wavelength the skin thickness and the misalignment standard deviation.
+OF mode field radius CL focal length and diameter.
+This term is proportional to and has more detrimental effect due to the fact that it is raised to the square.
+However it should be noted that the selection of the CL and OF dimensions is bound by the geometry of the coupling phenomenon.
+In other words the selection of higher diameter CL does not ensure higher emitted photon flux.
+Finally due to the last term increases with the OF mode field radius the misalignment standard deviation and the equivalent beam radius.
+However after the successful excitation of neuron it enters relaxation period of duration .
+This behavior can be modeled based on and the received photon flux can be evaluated as exp .
+In addition when signal is transmitted the average photon flux of the signal plus the background noise is their time integral which can be expressed as dt .
+the average emitted photon flux and the neural relaxation period.
+This indicates that the link budget is affected by the characteristics of the optical devices the transdermal channel path loss and pointing errors as well as the background photon shot noise.
+Although is widely accepted feasibility study metric due to the stochastic nature of the channel it is unable to fully quantify the performance of the AOCI.
+Motivated by this we defined three key performance indicators KPIs which assess the successful neural stimulation probability of hearing the unintentional neural stimulation probability of false hearing and the neural damage probability of neural damage.
+To the best of the authors knowledge this work is one of the first that provides an engineering perspective to the important topic of CIs.
+As consequence there are no previously published papers that define these KPIs.
+Definition .
+The probability of hearing can be defined as th where th is the minimum required photon flux in order to achieve neural excitation.
+Definition .
+The probability of false hearing is definde as the probability to excite neuron in the absence of transmitted signal and can be evaluated as th .
+The following theorem returns closed form expression for the probability of false hearing.
+Theorem .
+The false hearing probability can be evaluated as th .
+Proof From we can rewrite the false hearing probability as th where is the cumulative density function CDF of .
+Since is Poisson distributed random variable its CDF can be obtained as th .
+This concludes the proof.
+The probability of neural damage is defined as th where th and th are the conditional probabilities that the instantaneous photon flux surpasses the maximum permissible exposure MPE for the cochlear neurons th in the absence and presence of optical signal respectively.
+Additionally is binary variable that characterizes the absence and presence of optical signal.
+Notice that in practice th hence can be approximated as th .
+Notice that is the link budget of the proposed architecture and that the average received photon flux is proportional to IEEE TRANSACTIONS ON MOLECULAR BIOLOGICAL AND MULTI SCALE COMMUNICATIONS VOL.
+Average emitted photon flux vs skin thickness and LS divergence angle for optical transmission power of mW.
+UMERICAL ESULTS AND ISCUSSIONS In this section we report numerical results accompanied by related discussions which highlight the feasibility and efficiency of the AOCI.
+In addition insightful design guidelines for the BBs of the AOCI are extracted.
+Additionally we demonstrate and compare the theoretical results with Monte Carlo simulations that verify the analytic framework.
+In the following figures the dashed line specifies the minimum photon flux required for the excitation of the cochlear neurons .
+In addition we point out that based on the highest LS optical transmission power mW corresponds to irradiance of approximately mW mm on the cochlear neurons and mW mm on the skin which are below the respective MPE limits mW mm and mW mm .
+Finally the simulation parameters are presented in Table alongside the corresponding symbols values and references.
+TABLE IMULATION PARAMETERS .
+Parameter Symbol Value References LS divergence angle Wavelength nm Skin thickness mm CL radius .
+the average photon flux is depicted as function of the skin thickness and the divergence angle for optical transmission power of mW.
+From this figure it is evident that for fixed divergence angle the average emitted photon flux increases as the skin thickness decreases.
+For example for divergence angle equal to the average emitted photon flux increases by approximately as the skin thickness decreases from to mm.
+This is expected because as the transmission distance increases the amount of the optical power captured by the implanted device decreases.
+Additionally decrease in divergence angle for the same Fig.
+Average emitted photon flux vs skin thickness and optical transmission power.
+skin thickness results in an increase in the emitted photon flux.
+For instance for fixed skin thickness equal to mm as the divergence angle decreases from to an increase of the emitted photons is observed.
+This increase is anticipated because for higher divergence angle values the amount of light guided far from the implanted device increases.
+Finally we highlight the fact that the path loss has more detrimental effect on the AOCI performance compared to the non concentration of the optical beam.
+the average emitted photon flux is presented as function of the skin thickness and optical transmission power.
+From this figure it becomes obvious that for fixed skin thickness as the optical transmission power of the LS decreases the average emitted photon flux also decreases.
+For instance for skin thickness set to mm as the optical transmission power decreases from to mW the average emitted photon flux decreases approximately .
+Meanwhile for the same optical transmission power as the skin thickness increases the number of the emitted photons decreases.
+Likewise this figure provides an illustration of the equilibrium formed between the gain from increasing optical transmission power and the possible restrictions imposed on the AOCI from the skin thickness.
+In other words it indicates that for patients with increased skin thickness the AOCI should use higher power to achieve the same performance in terms of the average emitted photon flux.
+the average emitted photon flux is illustrated as function of the misalignment standard deviation for different values of skin thickness and optical transmission power of mW.
+It is obvious that simulation and analytic results coincide which verifies the validity of the theoretical framework.
+From this figure we observe that for certain standard deviation of the pointing error as the skin thickness increases the average emitted photon flux decreases.
+This is expected because the transmission distance of the optical signal increases thus the channel attenuation is higher.
+More IEEE TRANSACTIONS ON MOLECULAR BIOLOGICAL AND MULTI SCALE COMMUNICATIONS VOL.
+Average emitted photon flux vs misalignment standard deviation for different values of skin thickness and optical transmission power of mW.
+Average emitted photon flux vs optical transmission power for different values of misalignment standard deviation.
+over for fixed skin thickness the average emitted photon flux is inversely proportional to the pointing error standard deviation.
+For instance for skin thickness equal to mm as the pointing error standard deviation varies from .
+from .
+to .
+photons.
+It is important to highlight that the misalignment between the LS and the implanted device is the determining factor.
+the average emitted photon flux is illustrated as function of the optical transmission power for different values of the pointing errors standard deviation.
+As expected for fixed pointing error standard deviation value an increase in the optical transmission power results in increased number of emitted photons on the cochlear neurons.
+For example for pointing errors standard deviation equal to .
+mm as the optical transmission power increases from to mW the average emitted photon flux clearly surpasses the excitation limit of the cochlear neurons.
+This is of high significance for the design of the AOCI because on the one hand the effect of the pointing errors can be mitigated by increasing without surpassing the safe limits while on the other hand the proposed architecture is proven capable of overcoming the limitations that are entangled with the uniqueness of each human organism.
+Additionally it is worth noting that for fixed optical transmission power an increase in the pointing errors standard deviation results in decrease of the average emitted photon flux.
+For instance for mW optical Fig.
+Average emitted photon flux vs misalignment standard deviation for different OF dimensions and optical transmission power of mW.
+transmission power as the pointing errors standard deviation decreases from .
+to .
+mm the average emitted photon flux increases by about .
+However for the same optical transmission power as the pointing errors standard deviation decreases from .
+to .
+mm the average emitted photon flux increases by .
+This fact highlights once more the detrimental effect of the pointing errors on the performance ss of the AOCI and the importance to mitigate it.
+possible solution for the mitigating the impact of the pointing errors is provided by altering the characteristics of the CL and the OF as depicted in Fig.
+In particular in Fig.
+the average emitted photon flux is illustrated as function of the pointing errors standard deviation for different CL and OF dimensions and optical transmission power of mW.
+The validity of the theoretical framework is verified through the coincidence of the simulation and analytic results.
+We observe that for specific CL and OF pair as the pointing errors standard deviation increases the emitted average emitted photon flux decreases.
+However for fixed value of pointing errors standard deviation different characteristics of the CL and OF can achieve different average emitted photon flux performance.
+approximately .
+In more detail as the pointing errors standard deviation increases the impact of the characteristics of the CL and the OF on the performance of the system increases as well.
+For instance for mode field radius of .
+and mm and the corresponding characteristics for the CL the average emitted photon flux degrades by approximately and respectively as the pointing errors standard deviation varies from .
+to mm.
+This observation reveals that it is possible to mitigate the impact of the pointing errors on the AOCI performance by increasing the mode field radius of the OF.
+the probability of hearing is depicted as function of the pointing errors standard deviation and the optical transmission power.
+As expected for given pointing errors standard deviation the probability of hearing increases proportionately to the optical transmission power.
+For example for pointing errors standard deviation of mm as the optical transmission power varies from to mW the IEEE TRANSACTIONS ON MOLECULAR BIOLOGICAL AND MULTI SCALE COMMUNICATIONS VOL.
+Probability of hearing vs misalignment standard deviation and optical transmission power.
+Probability of hearing and probability of neural damage vs optical transmission power for different values of skin thickness and misalignment standard deviation of .
+probability of hearing increased by about .
+In addition for fixed value of the optical transmission power as the pointing errors standard deviation decreases the probability of hearing increases.
+For instance for optical transmission power of mW as the pointing errors standard deviation increases from .
+to .
+mm the probability of hearing decreases by approximately .
+These observations highlight the detrimental impact of the pointing errors on the systems performance which can me mitigated by altering the optical components characteristics and increasing the optical transmission power.
+mm the AOCI achieves probability of hearing higher than with an optical transmission power in the order of mW while according to the probability of false hearing is approximately zero.
+Note that CCIs demand significantly additional transmission power in order to cover the needs of the implanted device while the implanted device of the AOCI is composed only from passive elements.
+This indicates that the AOCI approach is greener biomedical device paradigm in comparison with the conventional ones.
+presents the probability of hearing and the probability of neural damage as function of the optical transmission power for different skin thickness values.
+The dashed line specifies the MPE limit for the optical beam irradiance incident on the skin .
+Note that the values of the optical transmission power on the horizontal axis are presented in logarithmic scale.
+We observe that for specific skin thickness the probability of neural damage increases with the optical transmission power which is expected.
+Moreover from this figure it becomes evident that for specific value of optical transmission power the acoustic nerve damage probability is highly influenced by the skin thickness.
+For instance for optical transmission power of and skin thickness lower than mm the damage of acoustic nerve is almost certain.
+higher than are extremely high.
+Moreover the MPE limit for the transdermal link is more strict than the probability of neural damage thus it defines the safe dynamic range of the AOCI system.
+as the skin thickness increases the dynamic range decreases.
+For example as skin thickness varies from to mm the dynamic range increases approximately .
+Finally from this figure it is apparent that the proposed AOCI architecture is safe for optogenetic applications.
+ONCLUSIONS This paper was devoted on delivering an innovative AOCI architecture and describing its BBs.
+Moreover system model that incorporates its particularities link budget analysis that theoretically verifies its feasibility as well as the probabilities of hearing false hearing and neural damage which quantify its efficiency and safety for the human body are presented.
+The accuracy of the theoretical analysis was verified through Monte Carlo simulations which additionally revealed that the AOCI outperforms CCIs in terms of energy consumption and constitutes safe solution for significant number of patients.
+Finally both the system model and theoretical framework are expected to become the basic design tools of AOCIs.
+PPENDICES PPENDIX If we assume that Gaussian optical beam is focused on single mode fiber core the coupling efficiency is given by eq.
+where and can be expressed as eq.
+and exp .
+By substituting and into the coupling efficiency can be rewritten as follows .
+FD exp The coupling efficiency from can be written as follows exp IEEE TRANSACTIONS ON MOLECULAR BIOLOGICAL AND MULTI SCALE COMMUNICATIONS VOL.
+where .
+By employing eq.
+and eq.
+can be rewritten as .
+Moreover can be equivalently written as .
+exp or equivalently .
+By using can be expressed as .
+with .
+Furthermore by employing eq.
+can be expressed as .
+Next by substituting into the former can be equivalently written as Next by using can be rewritten as kG hc xA .
+where .
+Moreover by taking into account that and can be expressed as exp eq dr.
+Notice that is the fifth Humbert hypergeometric series eq.
+Hence can be expressed as follows .
+Finally by substituting into the coupling efficiency can be equivalently rewritten as in .
+This concludes the proof.
+PPENDIX The expected value of the photon flux with respect to the misalignment fading can be evaluated as dr or equivalently After performing the integration can be equivalently written as in given at the top of the next page.
+Notice that according to eq.
+can be expressed in terms of the general quadruple hypergeometric function as in given at the top of the next page.
+Finally by substituting into the average emitted photon flux can be written as in .
+This concludes the proof.
+Rankovic and .
+Moser Toward the optical cochlear implant Cold Spring Harb.
+Perspect.
+Med.
+Oct.
+Wilson and .
+Dorman Cochlear implants remarkable past and brilliant future Hear.
+Harrison .
+Feng Cochlear implants System design integration and evaluation IEEE Rev.
+Biomed.
+Wilson The modern cochlear implant triumph of biomedical engineering and the first substantial restoration of human sense using medical intervention IEEE Pulse vol.
+Moser and .
+Dieter Towards optogenetic approaches for hearing restoration Biochemical and Biophysical Research Communications feb .
+Moser Optogenetic stimulation of the auditory pathway .
+Clin.
+Moser Optogenetic stimulation of cochlear neurons activates the auditory pathway and restores auditorydriven behavior in deaf adult gerbils Sci.
+Browne et al.
+High frequency neural spiking and auditory signaling by ultrafast red shifted optogenetics Nat.
+hc exp hc dr where only and are affected by the pointing error .
+By substituting and into the average emitted photon flux can be rewritten as kG hc xA .
+exp eq dr where IEEE TRANSACTIONS ON MOLECULAR BIOLOGICAL AND MULTI SCALE COMMUNICATIONS VOL.
+Ultrafast optogenetic stimulation of the auditory pathway by targetingoptimized chronos The EMBO journal vol.
+Rack and .
+Richter Multichannel optrodes for photonic stimulation Neurophotonics vol.
+Oct.
+Wise and .
+Stoddart Biological considerations of optical interfaces for neuromodulation Adv.
+Karagiannidis Optical wireless cochlear implants Biomed.
+Smith .
+Kilgore and .
+Peckham Designing the optical interface of transcutaneous optical telemetry link IEEE Trans.
+Biomed.
+Apr.
+Rotter and .
+Arnon Feasibility of retroreflective transdermal optical wireless communication Appl.
+Ortmanns Bidirectional optical transcutaneous telemetric link for brain machine interface Electron.
+Norton .
+Royse and .
+Lemaire Laser based nerve stimulators for eg hearing restoration in cochlear prostheses and method Jul.
+Wolfe .
+Shih Fabrication of multipoint side firing optical fiber by laser micro ablation Opt.
+Apr.
+Vittorio Multipoint emitting optical fibers for spatially addressable in vivo optogenetics Neuron vol.
+Pisanello Tailoring light delivery for optogenetics by modal demultiplexing in tapered optical fibers Sci.
+Oct.
+Pisanello Focused ion beam nanomachining of tapered optical fibers for patterned light delivery Microelectron.
+Maricev Integrals and Series of Special Functions .
+Saigo On properties of hypergeometric functions of three variables and Rendiconti del Circolo Matematico di Palermo vol.
+Ince .
+Kilinc Measurement of epidermis dermis and total skin thicknesses from six different body regions with new ethical histometric technique Turkish Journal of Plastic Surgery vol.
+Seo and .
+Jeong Microscanners for optical endomicroscopic applications Micro and Nano Syst.
+Zhou and .
+Optical MEMS Nanophotonics and Their Applications .
+CRC Press Dec.
+Khoshnoud and .
+de Silva Recent advances in MEMS sensor technology biomedical applications IEEE Instrumentation Mea surement Magazine vol.
+Robbins and .
+Nelson Passive wireless MEMS microphones for biomedical applications Journal of Biomechanical Engineering vol.
+Marcuse Gaussian approximation of the fundamental modes of graded index fibers .
+Shannon Current focusing sharpens local peaks of excitation in cochlear implant stimulation Hearing Research vol.
+Wang Speech recognition in noise as function of the number of spectral channels Comparison of acoustic hearing and cochlear implants The Journal of the Acoustical Society of America vol.
+Jones and .
+Zeng Music perception with temporal cues in acoustic and electric hearing Ear and Hearing vol.
+Chen and .
+Bennion Optic sensors of high refractive index responsivity and low thermal cross sensitivity that use fiber bragg gratings of tilted structures Opt.
+Laffont and .
+Ferdinand Regeneration of tilted fiber bragg gratings in rd International Conference on Optical Fibre Sensors Jun.
+Bharathan .
+Jackson and .
+Fuerbach In fiber polarizer based on degree tilted fluoride fiber bragg grating for mid infrared fiber laser technology OSA Continuum vol.
+Bennion Characterization of tilted fiber grating and its polarization function in fiber ring laser .
+Boulogeorgos and .
+Karagiannidis Signal quality assessment for transdermal optical wireless communications under pointing errors Technologies vol.
+Wright and .
+Chappell Optical properties of human skin Journal of Biomedical Optics vol.
+Aalders Optical properties of neonatal skin measured in vivo as function of age and skin pigmentation Journal of Biomedical Optics vol.
+Genina and .
+Tuchin Optical properties of skin subcutaneous and muscle tissues review .
+Health Sci.
+Kochubey and .
+Tuchin Optical properties of human skin subcutaneous and mucous tissues in the wavelength range from to nm .
+Appl.
+Chan .
+Welch Effects of compression on soft tissue optical properties IEEE .
+Star Skin optics IEEE Trans.
+Biomed.
+Farid and .
+Hranilovic Outage capacity optimization for freespace optical links with pointing errors .
+Lightwave Technol.
+IEEE TRANSACTIONS ON MOLECULAR BIOLOGICAL AND MULTI SCALE COMMUNICATIONS VOL.
+Uysal BER performance of FSO links over strong atmospheric turbulence channels with pointing errors IEEE Commun.
+Arnon Effects of atmospheric turbulence and building sway on optical wireless communication systems Opt.
+Pillai Probability Random Variables and Stochastic Processes ser.
+McGraw Hill series in electrical engineering Communications and signal processing.
+Bourouina In plane optical beam collimation using three dimensional curved MEMS mirror Micromachines vol.
+Apr.
+Gu and .
+Tong Modeling bending losses of optical nanofibers or nanowires Appl.
+Yan and .
+Zhang Highly efficient spectrally encoded imaging using tilted fiber grating Opt.
+Hadfield Single photon detectors for optical quantum information applications Nat.
+Photonics vol.
+Sjulson and .
+Miesenbck Optical recording of action potentials and other discrete physiological events perspective from signal detection theory Physiology vol.
+Borst and .
+Reiff Fluorescence changes of genetic calcium indicators and OGB correlated with neural activity and calcium in vivo and in vitro Journal of Neuroscience vol.
+Ikegaya Fast and accurate detection of action potentials from somatic calcium fluctuations Journal of Neurophysiology vol.
+Watson .
+Paninski Spike inference from calcium imaging using sequential monte carlo methods Biophysical Journal vol.
+Schnitzer Photon shot noise limits on optical detection of neuronal spikes and estimation of spike timing Biophys.
+Han In vivo application of optogenetics for neural circuit analysis ACS Chem.
+ICNIRP guidelines on limits of exposure to laser radiation of wavelengths between nm and Health Physics vol.
+Cao and .
+Sinzinger Micro and nanooptics an overview Laser Photonics Review vol.
+Cheng High coupling tapered hyperbolic fiber microlens and taper asymmetry effect Journal of Lightwave Technology vol.
+Toyoshima Maximum fiber coupling efficiency and optimum beam size in the presence of random angular jitter for free space laser systems and their applications .
+Gradshteyn and .
+Ryzhik Table of integrals series and products th ed.
+Trevlakis was born in Thessaloniki Greece in .
+He received the Electrical and Computer Engineering ECE diploma year from the Aristotle University of Thessaloniki AUTh in .
+Afterwards he served in the Hellenic Army in for nine months in the Research Office as well as at the Office of Research and Informatics of the School of Management and Officers.
+During he joined the Information Technologies Institute while from October he joined WCSG underthe leadership Prof.
+Karagiannidis in AUTh as PhD candidate.
+His research interests are in the area of Wireless Communications with emphasis on Optical Wireless Communications and Communications Signal Processing for Biomedical Engineering.
+Boulogeorgos SM was born in Trikala Greece in .
+He received the Electrical and Computer Engineering ECE diploma year degree in Wireless Communications from the Aristotle University of Thessaloniki AUTh in and respectively.
+From November he has been member of the wireless communications system group of AUTh.
+During he joined the information technologies institute while from November he has joined the Department of Digital Systems University of Piraeus.
+Moreover from October until September he was teaching assistant at the department of ECE of AUTh whereas from February he serves as an adjunct lecturer at the Department of ECE of the University of Western Macedonia and as an visiting lecturer at the Department of Computer Science and Biomedical Informatics of the University of Thessaly.
+He has been involved as member of Technical Program Committees in several IEEE and non IEEE conferences and served as reviewer in various IEEE journals and conferences.
+He was awarded with the Distinction Scholarship Award of the Research Committee of AUTh for the year was recognized as an exemplary reviewer for IEEE Communication Letters for top of reviewers and was named top peer reviewer in Cross Field and Computer Science in the Global Peer Review Awards which was presented by the Web of Science and Publons.
+His current research interests spans in the area of wireless communications and networks with emphasis in high frequency communications optical wireless communications and communications for biomedical applications.
+Nestor .
+Chatzidiamantis was born in Los Angeles CA USA in .
+He received the Diploma degree years in electrical and computer engineering ECE from the Aristotle University of Thessaloniki AUTH Greece in the .
+in degree from the ECE Department AUTH in .
+From through he worked as Post Doctoral Research Associate in AUTH and from to as Senior Engineer at the Hellenic Electricity Distribution Network Operator HEDNO.
+Since he has been Assistant Professor at the ECE Department of AUTH and member of the Telecommunications Laboratory.
+His research areas span signal processing techniques for communication systems performance analysis of wireless communication systems over fading channels communications theory cognitive radio and free space optical communications.
+Karagiannidis SM was born in Pithagorion Samos Island Greece.
+He received the University Diploma years and PhD degree both in electrical and computer engineering from the University of Patras in and respectively.
+From to he was Senior Researcher at the Institute for Space Applications and Remote Sensing National Observatory of Athens Greece.
+In June he joined the faculty of Aristotle University of Thessaloniki Greece where he is currently Professor in the Electrical Computer Engineering Dept.
+and Head of Wireless Communications Systems Group WCSG.
+He is also Honorary Professor at South West Jiaotong University Chengdu China.
+His research interests are in the broad area of Digital Communications Systems and Signal processing with emphasis on Wireless Communications Optical Wireless Communications Wireless Power Transfer and Applications and Communications Signal Processing for Biomedical Engineering.
+Karagiannidis has been involved as General Chair Technical Program Chair and member of Technical Program Committees in several IEEE and nonIEEE conferences.
+In the past he was Editor in several IEEE journals and from to he was the Editor in Chief of IEEE Communications Letters.
+Currently he serves as Associate Editor in Chief of IEEE Open Journal of Communications Society.
+Karagiannidis is one of the highly cited authors across all areas of Electrical Engineering recognized from Clarivate Analytics as Web ofScience Highly Cited Researcher in the five consecutive years .

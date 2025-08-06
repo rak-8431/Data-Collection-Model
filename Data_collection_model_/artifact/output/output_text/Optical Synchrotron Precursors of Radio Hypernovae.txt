@@ -1,0 +1,233 @@
+Draft version October Preprint typeset using TEX style emulateapj .
+OPTICAL SYNCHROTRON PRECURSORS OF RADIO HYPERNOVAE Daisuke Nakauchi Kazumi Kashiyama Hiroki Nagakura Yudai Suwa and Takashi Nakamura Draft version October ABSTRACT We examine the bright radio synchrotron counterparts of low luminosity gamma ray bursts llGRBs and relativistic supernovae SNe and find that they can be powered by spherical hypernova HN explosions.
+Our results imply that radio bright HNe are driven by relativistic jets that are choked deep inside the progenitor stars or quasi spherical magnetized winds from fast rotating magnetars.
+We also consider the optical synchrotron counterparts of radio bright HNe and show that they can be observed as precursors several days before the SN peak with an band absolute magnitude of mag.
+While previous studies suggested that additional trans relativistic components are required to power the bright radio emission we find that they overestimated the energy budget of the trans relativistic component by overlooking some factors related to the minimum energy of non thermal electrons.
+If an additional trans relativistic component exists then much brighter optical precursor with mag can be expected.
+Thus the scenarios of radio bright HNe can be distinguished by using optical precursors which can be detectable from Mpc by current SN surveys like the Kiso SN Survey Palomar Transient Factory and Panoramic Survey Telescope Rapid Response System.
+Subject headings supernovae general gamma rays general INTRODUCTION good fraction of core collapse supernovae SNe has bright radio counterparts called radio SNe.
+The radio emission is due to the synchrotron emission from nonthermal electrons accelerated at the shock with velocity of .
+Such fast moving ejecta are formed when SN shocks break out of the progenitor stars Matzner McKee Tan et al.
+Intrinsically much brighter radio counterparts have been observed in several broad lined Type Ibc SNe Ibc or hypernovae HNe.
+Previous authors claimed that these radio emissions are too bright to be powered by the ejecta produced by SN HN shock breakout so that additional trans relativistic components are required Soderberg et al.
+Chakraborti Ray Chakraborti et al.
+They proposed that relativistic jets which barely punch out the progenitor stars are the origins of the trans relativistic components Margutti et al.
+In fact some of these radiobright HNe are associated with low luminosity gammaray bursts llGRBs while others like SN bb and SN ap did not show detectable high energy emission.
+The latter events are called relativistic SNe.
+To clarify the above arguments in Figure we show the energy profile of SN HN ejecta as function of where and is the Lorentz fac Department of Physics Kyoto University Oiwake cho Kitashirakawa Sakyo kuKyoto Japan Einstein fellowDepartment of Astronomy Department of Physics Theoretical Astrophysics Center University of California Berkeley CA USA Yukawa Institute for Theoretical Physics Kyoto University Oiwake cho Kitashirakawa Sakyo ku Kyoto Japan Max Planck Institut ur Astrophysik Karl SchwarzschildStr.
+Garching Germany tor.
+The solid lines correspond to the energy profiles of normal SN Ibc black and an HN SN bb blue which are theoretically predicted from spherical explosions Matzner McKee Tan et al.
+On the other hand the yellow point on the dashed line was obtained by Soderberg et al.
+to explain the bright radio counterpart of SN bb.
+As one can see there is significant gap between the blue line and the yellow point on the dashed line.
+This is the reason why the previous authors introduced an additional trans relativistic component driven by relativistic jet the dashed line.
+If this is the case then radio bright HNe may be missing link between ordinary SNe Ibc and HNe associated with GRBs.
+In this paper however we show that the previous studies overestimated the energy and the speed of the transrelativistic ejecta.
+In Section we describe the refreshed shock model of spherical SN HN ejecta.
+This model is used to calculate the emission from radio bright HN in Section .
+In Section we first estimate the energy profile of HN ejecta on the basis of the refreshed shock model.
+We find that the energy profile is consistent with that predicted from the spherical HN explosion the blue solid line in Figure .
+Then we point out that the previous authors overlooked some factors related to the minimum energy of the non thermal electrons.
+In Section we consider the optical counterpart of radio bright HN and show that it can be observed at days after the shock breakout as the precursor of SN emission.
+Such optical precursors can be detected using current and future SN surveys and provide further insight into the explosion mechanism of HNe and the circumstellar environments.
+In particular the detection of an optical precursor can be crucial to distinguish between our model and the previous one.
+In Section we discuss the effect of the phenomenological parameters on our results.
+Section is devoted to the summary and discussion.
+MODEL and the energy coefficient is evaluated as .
+Energy profile of SN HN ejecta as function of .
+The red points show the total energy of an SN HN in and the solid lines show the profiles theoretically predicted from spherical SN HN explosions Equations .
+The black line corresponds to the representative case of an SN Ibc with in ej erg and the blue line to an HN with in ej erg which is consistent with SN bb.
+The yellow point on the dashed line corresponds to the energy of the transrelativistic ejecta which is estimated by Soderberg et al.
+The yellow and green regions on the blue line show the shells contributing to the radio at days and optical at days synchrotron emissions respectively.
+They are determined on the basis of the refreshed shock model in this paper.
+Dynamics First we model the energy profile of the ejecta produced by spherical SN HN explosion Section and then we model the deceleration of such ejecta in the CSM Section .
+Ejecta Profile Let us consider an SN HN explosion with total energy of in and an ejecta mass of ej .
+The SN HN blast wave is accelerated as it propagates through the outer envelope of the progenitor where the density declines steeply Sakurai Johnson McKee .
+small fraction of the surface layer can be accelerated up to trans relativistic velocities .
+After the breakout the shocked ejecta are further accelerated by converting the internal energy into the kinetic energy.
+The resultant cumulative kinetic energy distribution can be described as Matzner McKee Tan et al.
+the solid lines in Figure In Figure we show the representative case of an SN Ibc the black line with in ej erg and an HN the blue line with in ej erg which is consistent with SN bb Pignata et al.
+Dynamics of the Decelerating Ejecta We assume power law for the CSM density profile Rm with where and is the radius and being the mass loss rate the wind velocity and the proton mass respectively.
+Crowther .
+Since the outer shells have larger velocities and smaller energies they decelerate first by interacting with the CSM.
+The decelerated shells constitute shocked region.
+The inner slower shells successively catch up with the shocked region and energize it refreshed shock Rees eszaros .
+The total energy in the shocked region can be calculated as Taylor Sedov Blandford McKee De Colle et al.
+sh kin EF where is decreasing function of and is given in Equation of Tan et al.
+and also depend on the progenitor structure for which we adopt the same stripped envelope progenitor as in Tan et al.
+Following their convention we assume the following set of parameters nr sph and .
+More precisely the proportionality coefficient of Equation is not constant but complex function of Tan et al.
+This evaluation is valid for .
+for shock velocity and radius .
+As long as radiative cooling is negligible sh is equal to the original kinetic energy kin so that the shock velocity can be estimated from Sari eszaros Kyutoku et al.
+By integrating dR dt with respect to the labframe time the shock radius can be obtained as function of as .
+Moreover the lab frame time can be related to the observer frame time obs through dt obs dt .
+In the non relativistic limit Equation can be approximately represented as nr where nr .
+From this the time evolution of the blast wave radius can be calculated from obs nr obs nr where nr .
+After the shock velocity becomes smaller than that of the slowest shell the evolution can be described by the Sedov von Neumann Taylor solutions with an energy of in .
+Equation reproduces the numerical results of blast wave evolution within maximum difference of both in the transrelativistic and non relativistic regimes De Colle et al.
+Synchrotron Emission Next we model the synchrotron emission from the decelerating SN HN ejecta based on the external shock model of non relativistic fireballs Waxman et al.
+We note that while the equations below explicitly contain the Lorentz factor of the shocked fluid the non relativistic regime can be consistently calculated by approximating and .
+We make few assumptions for simplicity Sironi Giannios .
+First we take as constants the fractions of the internal energy in the post shock fluid that are used to generate turbulent magnetic fields and to accelerate non thermal electrons and respectively.
+Second all of the electrons that are swept up by the blast wave are accelerated.
+Third the injection spectrum of the non thermal electrons is single power law with an index of where is the Lorentz factor of the non thermal electrons is the minimum value is the number density of the accelerated electrons and is the normalization factor.
+The number density and the internal energy density of the post shock fluid are calculated from Blandford McKee ps and int respectively.
+From the assumptions above and int where is the electron mass.
+Then and can be calculated from in the lab frame and in the comoving frame.
+We determine the absorption frequency from .
+We consider the emission only from the forward shock region.
+In the observer frame the total synchrotron power emitted from relativistic electron with is given by Rybicki Lightman .
+Since the emitted photon energy concentrates around the typical synchrotron frequency the spectral peak power from single electron max can be calculated from max .
+If self absorption is negligible then the peak flux density max from all of the non thermal electrons can be calculated from max where is the distance to the source and dR is the total number of the swept up electrons.
+In the synchrotron emission model the spectral energy distribution SED has three break frequencies and Sari et al.
+In the radio emitting phase the following inequality holds among these frequencies .
+In this case the SED can be approximately calculated from the broken power law Sari et al.
+The SED peaks at the absorption frequency where the peak flux density can be calculated from max .
+Our model has five input parameters or .
+On the other hand the observed radio spec and trum is essentially characterized by three parameters and the spectral slope which can be associated with radio observations one can determine and through Equations .
+Thus fromE and or for given set of and see Equations and for the explicit forms.
+RESULT First in Section we first estimate the energy profile of the ejecta of radio bright HN from the observed radio spectrum on the basis of the refreshed shock model in the previous section.
+We focus on SN bb at Mpc since the observed data are available from Soderberg et al.
+We find that the energy profile is consistent with that predicted from the spherical The magnetic field strength is calculated from int as .
+The electron energy spectrum becomes broken power law due to significant synchrotron cooling above critical Lorentz factor where an electron loses almost all of the energy within the dynamical time .
+The synchrotron frequencies corresponding to electrons with and are QB where is the elemental charge.
+Synchrotron selfabsorption SSA becomes important at radio frequencies.
+The optical depth for SSA can be calculated from Panaitescu Kumar Inoue where is the absorption coefficient Rybicki Lightman .
+Note that the width of the shocked region can be evaluated from and fit GHz day mJy yr obs day Figure .
+Radio light curve of SN bb.
+The solid lines show our theoretical fit withM yr .
+Note that erg corresponds to erg and the blue solid line in Figure .
+The dashed and dotted lines show higher yr and lower yr mass loss cases respectively.
+Then we discuss the origin of the difference between our results and the previous studies.
+In Section we focus on the synchrotron emission at optical frequencies and suggest that it can be an important counterpart for discriminating the origin of radio bright HNe.
+Finally in Section we discuss the impact of the phenomenological parameters on our results.
+Radio Afterglow Here to begin we estimate the energy profile of HN ejecta from the observed radio spectrum on the basis of the refreshed shock model in the previous section.
+By substituting Equations into Equations and we can estimate and as functions of and as where mJy and GHz are the peak flux density and the peak frequency determined from the radio spectrum at fit days in Soderberg et al.
+Note that nr from Equation and the spectral index is obtained as from the observed spectral slope Soderberg et al.
+On the other hand the plausible values of the phenomenological parameters and are uncertain.
+Here we adopt the equipartition values since the main aim is to compare our estimate of the energy profile with that of Soderberg et al.
+We discuss the impact of the phenomenological parameters on our results in Section .
+Note that the energy profile with erg corresponds to the blue solid line in Figure .
+Therefore our results imply that the energy profile of radio bright HN SN bb is consistent with that predicted from the spherical HN explosion and it does not require the additional transrelativistic component.
+In Figure we compare the light curves of SN bb in the radio band with those calculated by the refreshed shock model.
+The black points correspond to the observed data from Soderberg et al.
+The solid blue lines are the results of our theoretical calculation withE erg yr and .
+For comparison we also show the cases of the higher yr and lower yr mass loss rates with the dashed and dotted lines respectively.
+The radio flux becomes larger and the peak time comes later for the higher wind density.
+One can see that the radio counterpart of SN bb can be well explained by the refreshed shock model using the estimated energy profile CSM density and the adopted equipartition parameters.
+Next let us compare the obtained energy profile with that of the previous studies.
+Using the yellow and green regions on the blue solid line of Figure we show the shells contributing to the radio and optical synchrotron emission respectively.
+The radio emitting shells have and the cumulative energies of sh erg for obs days the yellow region on the solid line.
+On the other hand Soderberg et al.
+estimated point on the dashed line and sh erg the yellow yr by fitting the radio spectrum of SN bb at obs days.
+We find however that they may overestimate sh and by overlooking some factors related to the minimum Lorentz factor of the non thermal electrons.
+Hereafter we discuss the origin of the discrepancy in their estimate following their arguments.
+By replacing the minimum energy of the nonthermal electrons in Equations and of nr fit GHz day nr pp mJy nr erg .
+Chevalier with fit we obtain the emission radius fit and the magnetic field strength fit as fit mJy GHz fit cm and fit mJy GHz fit respectively.
+We can see that fit and fit at fit weakly depend on fit .
+This is also pointed out in Chevalier Fransson .
+From Equation at fit can be estimated as fit ct fit mJy fit GHz day obs day Figure .
+Optical synchrotron precursor expected from the radio observation of SN bb the blue solid line.
+The black points correspond to the band light curve of SN bb Pignata et al.
+and the dashed lines to the sensitivity of PTF KISS Pan STARRS and LSST from up to bottom respectively where the values in the parentheses correspond to the integration times.
+We see that an optical synchrotron precursor is predicted against the canonical SN emission for obs day.
+Especially for obs day such precursor may be detected by the current detectors.
+For comparison we also show the results of higher yr and lower yr mass loss cases with the dashed and dotted lines respectively.
+The optical synchrotron precursor will evolve as the orange dotteddashed line if the estimates of Soderberg et al.
+were correct.
+Note that in Section we show that they overestimated the energy of the HN ejecta.
+Future observations of SN bb like events can confirm whether our predictions or theirs are correct.
+We can see from the blue line in Figure that the transrelativistic ejecta with still have large amount of energy.
+Emission from such trans relativistic ejecta can be expected from earlier times at higher frequencies compared to the radio emission.
+Here we consider the synchrotron emission at optical frequencies.
+In Figure the solid blue line represents the optical synchrotron flux calculated from the above parameter values and the black points represent the band light curve of SN bb Pignata et al.
+Here we adopt the color excess of Pignata et al.
+The dashed lines show the sensitivity of the Palomar Transient Factory PTF Law et al.
+Panoramic Survey Telescope Rapid Response System Pan STARRS Kaiser et al.
+and Large Synoptic Survey Telescope LSST from top to bottom respectively where the values in the parentheses correspond to the integration times.
+We find that at days after shock breakout such optical synchrotron emission can be seen as precursors of canonical HN emission.
+Especially for obs day such precursors can be detectable even using current detectors.
+For comparison we also show the cases of higher yr and lower yr mass loss rates with the dashed and dotted lines respectively.
+Brighter precur http www.
+The blast wave energy is given by sh fit and substituting Equations and it is evaluated as sh mJy GHz fit erg.
+Finally from the definition of the mass loss rateR and Equation one can obtain MM obs or fit mJy GHz day fit yr where we use ct obs in the non relativistic limit.
+Equations and show that the blast wave energy sh and the CSM density strongly depend on fit .
+If we set fit then we can reproduce the estimates of Soderberg et al.
+by factor of less than few from Equations .
+According to Equation however we should set fit for and which they adopted in their study.
+If we substitute fit into Equations and then we obtain yr .
+Thus sh erg overestimated sh and by overlooking the large factor related to fit .
+If they correct this point their results are consistent with ours.
+Optical Synchrotron Precursor sors can be expected for the denser wind envelopes and so it can be good probe of the circumstellar environments.
+Note that the shells contributing to the optical precursor have velocities larger than those contributing to the radio afterglow the former have and the cumulative energies of sh erg for obs days the green region in Figure .
+An optical precursor can also be expected from the energy profile of Soderberg et al.
+which is shown to be overestimated in Section .
+In Figure the orange dotted dashed line is the optical precursor calculated from their energy profile.
+We can see that their optical precursor is by AB magnitude brighter than ours so that we will be able to distinguish between our estimate and theirs from the future observations of the SN bb like events.
+More generally one can test whether radio bright HN really requires an additional trans relativistic component when we combine the observations of an optical precursor SN emission and radio afterglow.
+Thus the detection of an optical precursor can be crucial to determine the explosion mechanism of radio bright HN.
+Dependence on Phenomenological Parameters So far we adopt the equipartition values for the phenomenological parameters since our main goal is to compare our estimate of the energy profile with that of Soderberg et al.
+The plausible values of these parameters are however rather uncertain.
+For example from the combined analysis of the late time radio and ray emission of Type IIb SNe lower values of are obtained Maeda while GRB afterglows show the opposite trends Panaitescu Kumar Yost et al.
+We can estimate the larger values of and for the smaller values of and see Equations and .
+For example forM yr.
+and we can obtain erg.
+In this case the resultant energy profile passes through the yellow point in Figure while the wind mass loss rate is abit larger than those of the Galactic stars WR yr Crowther Smith .
+If this is the case then we can suggest that radio bright HN may require an additional trans relativistic component.
+We also confirm that while the brightness of the optical precursor tends to become dimmer for the smaller values of and the difference is at most of AB magnitude and that it is still be detectable even by the current detectors at obs day after shock breakout.
+DISCUSSION Previous studies claimed that radio bright HNe cannot be powered by the ejecta produced by spherical HN explosion and that an additional trans relativistic component is required.
+They proposed that relativistic jets that barely punch out the progenitor stars can be the origin of the trans relativistic component.
+In this paper however we focus on radio bright HN and find that they overestimated the energy and the speed of the trans relativistic ejecta since they overlooked some factors related to fit .
+In addition to the radio afterglow we also consider the optical counterpart of radio bright HN and find that it can be observed as the precursor of canonical SN emission by current and future SN surveys.
+An optical precursor can also be expected from the energy profile of the previous studies.
+We find that if their estimates were correct then we would see an optical precursor that is by AB magnitude brighter than ours.
+Therefore the detection of an optical precursor can be crucial to distinguish between our estimate and the previous one.
+More generally one can test whether radio bright HN really has an additional trans relativistic component by combining the observations of an optical precursor SN emission and radio afterglow.
+We find that even the current SN surveys can detect bb like optical precursors at the very early times up to Mpc.
+Since the fraction of bb like HNe is of SNe Ibc Soderberg et al.
+we may expect good event rate of yr for bb like optical counterparts from PTF and KISS.
+In the LSST era we can expect the detection of optical precursors not only from more distant events but also from ordinary HNe.
+They would provide deeper insight into the GRB SN connection.
+Note that they would not be hidden by the SN shock breakout emission since its duration and spectrum peak are expected to be WR and to be in the UV to ray bands if we consider typical strippedenvelope WR progenitor Chevalier Fransson .
+Recently Barniol Duran et al.
+calculated the afterglow emissions of relativistic shock breakout based on the refreshed shock model.
+They showed that both the prompt and afterglow emission of llGRBs can be consistently explained in the framework of relativistic shock breakout Nakar Sari .
+However they mainly focused on the llGRBs and late time day afterglow emissions and did not consider the trans relativistic motion which is relevant to our study.
+Our results and those of Barniol Duran et al.
+imply that the central engine of radio bright HNe should produce quasi spherical ejecta.
+One possible scenario for the central engine is that the relativistic jet is choked deep within the progenitor star since the duration of the central engine activity is much shorter than the breakout timescale as discussed in Lazzati et al.
+At the early evolution stage obs day when the blast wave radius is still small and the CSM is dense enough we find that the absorption frequency becomes larger than the cooling frequency .
+In this case self absorption may become heating source for the accelerated electrons.
+Electrons are piled up at Lorentz factor where self absorption heating and synchrotron cooling balance each other McCray Ghisellini et al.
+Moreover the radiation spectrum approaches quasi thermal spectrum for .
+We find however that the absorption frequency may always be smaller than any frequency opt in the optical band opt obs day .
+Therefore self absorption heat .
+erg and ing may not qualitatively change the optical precursor in Figure .
+We also check that inverse Compton IC emission does not significantly vary our results as long as we adopt the fiducial parameters of equipartition.
+Here we consider the synchrotron self Compton SSC emission and external IC EIC emission.
+We find that SSC emission is weak for all of the time since the Compton parameter can be evaluated as SSC Sari Esin .
+For EIC emission since SN thermal photons dominate the external radiation field we should compare the energy density of SN thermal photons rad bol .
+erg cm with that of the magnetic filed obs day erg cm where bol is the bolometric peak luminosity.
+As we can see from Figure for obs days the SN becomes so dim that rad and EIC emission can be negligible while for obs days the SN is still bright enough that rad and EIC can be the dominant cooling process.
+Since the observed radio light curve can be reproduced quite well for obs days with the synchrotron emission model Figure EIC does not affect for determining the model parameters.
+ACKNOWLEDGEMENTS We thank the anonymous referee for giving us helpful comments and improving the quality of this paper.
+We also thank .
+Maeda for fruitful discussions and comments.
+This work is supported in part by the Grant in aid from the Ministry of Education Culture Sports Science and Technology MEXT of Japan Nos.
+DN HN YS TN HPCI Strategic Program of MEXT HN NASA through Einstein Postdoctoral Fellowship grant number PF awarded by the Chandra ray Center which is operated by the Smithsonian Astrophysical Observatory for NASA under contract NAS KK JSPS postdoctoral fellowships for research abroad MEXT SPIRE and JICFuS.
+Physics of Fluids Chakraborti .
+ApJ Crowther .
+ApJ Granot .
+Morsony .
+Lightman .
+New York Wiley Interscience .
+Pure Appl.
+Math.
+Similarity and Dimensional Methods in Mechanics New York Academic Press Sironi .
+ApJ Smith .
+Nature Tan .
+ApJ Taylor .
+Royal Society of London Proceedings Series Thompson .
+ARA Yost .
+Harrison .

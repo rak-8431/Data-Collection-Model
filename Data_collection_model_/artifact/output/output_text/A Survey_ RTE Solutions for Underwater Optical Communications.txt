@@ -1,0 +1,183 @@
+JOURNAL OF TEX CLASS FILES VOL.
+AUGUST Survey RTE Solutions for Underwater Optical Communications YunLong Li Xiang Yi Member IEEE ZhuoQi Chen Peng Yue Member IEEE State Key Laboratory of Integrated Services Networks Xidian University Xian Shaanxi China Email pengyxidian.
+cn Abstract The Radiative Transfer Equation RTE is essential for solving the spatial distribution of light energy.
+It plays crucial role in the link budget analysis of Underwater Wireless Optical Communication UWOC.
+However due to its com plex integro differential form obtaining an exact solution is extremely challenging.
+This paper provides systematic overview and comparison of key RTE solution strategies in case of UWOC scenarioincluding the Monte Carlo Method MCM BeerLambert Method BLM Beam Spread Function BSF Finite Element Method FEM and othersand analyzes how each approach balances accuracy computational efficiency and ease of implementation.
+Results show that MCM though compu tationally intensive to best match the three dimensional spatial configuration of practical UWOC systems.
+BLM while simplest loses accuracy in turbid conditions.
+BSF partially corrects for scattering but yields only modest gains over BLM and FEM struggles at longer ranges due to discretization.
+These findings help guide method selection for reliable estimation UWOC system power budget.
+Index Terms UWOC Radiative Transfer Equation RTE solutions Monte Carlo Method MCM BeerLambert Method BLM Beam Spread Function BSF Finite Element Method FEM.
+NTRODUCTION NDERWATER Wireless Optical Communication UWOC is highly efficient data transmission technology with widespread applications in underwater environments including ocean exploration environmental monitoring and intelligent underwater robotics .
+Compared to traditional underwater acoustic communication UWOC offers significantly higher bandwidth and lower latency.
+However UWOC also faces unique challenges the propagation of light in underwater environments is influenced by scattering absorption and multipath effects.
+These factors result in signal attenuation and distortion limiting the communication distance and reliability of UWOC systems.
+Consequently an accurate model for light propagation is critical for the design and analysis of UWOC.
+The Radiative Transfer Equation RTE is widely regarded as fundamental mathematical tool for describing the spatial distribution of light energy in random medium based on the principle of energy conservation .
+RTE is crucial in estimating the spatial irradiance distribution in random scattering media.
+Unfortunately due to its complex mathematical form exact analytic solution are hard to obtain .
+For many of these problems the researcher must resort to numerical solutions .
+One of the most used solutions is MC photon tracing method MCM.
+It tries to mimic the single photon absorption and scattering events and obtaining the statistical irradiance with tracing large number of photons .
+It avoid to solve RTE directly and therefore bypassing the mathematical difficulty.
+Hanson and Radic compared the Monte Carlo simulation results with laboratory experimental results demonstrating good agreement between the two.
+Leathers et al.
+provided practical guide for generating Monte Carlo computer simulations for typical applications.
+Generally many researchers have also utilized the MCM to evaluate the path loss and channel impulse response CIR of underwater optical channels.
+However the MCM entails lengthy simulation times for long distance scenarios and is susceptible to statistical errors.
+Except for the widely used MCM there still existed some numerical solutions.
+All of them tries to simplify the RTE with appropriate assumptions.
+As numerical solution method for the RTE the Discrete Ordinates Method DOM discretizes the continuous directional and spatial domains replacing the original integrals with finite set of discrete directions and points.
+Studies related to DOM can be found in and While DOM has certain advantages in handling multiangle scattering its uniform directional sampling often leads to over sampling or under sampling in scenarios where the scattering phase function is spatially uneven.
+Moreover when the scattering phase function exhibits sharp peaks or the inherent optical properties IOPs vary significantly with depth DOM can still face computational challenges.
+Building on this the Finite Element Method FEM discretizes the angular space and reduces the RTE to RTE for efficient solving.
+first suggested FEM as more suitable for strong forward scattering and employed uniform discretization in angular space.
+proposed non uniform angular discretization method tailored to the actual distribution of the scattering phase function significantly reducing computational costs.
+further proposed sevenpoint integration rule to optimize angular discretization and introduced an improved finite difference scheme achieving simulation results for long distance propagation.
+On the other hand inspired by advancements in image transmission researchers have convolved the derived Point Spread Function PSF with the light source to obtain the Beam Spread Function BSF which simplifying the radiative transfer process to an analysis of beam property variations.
+Meanwhile Xu further reduced the RTE to two dimensions using the azimuthal single scattering approximation and derived an analytical BSF solution.
+applied this BSF model to analyze outage probability and average bit error rate ABER in ACO OFDM systems.
+Notably both FEM and BSF are two dimensional solution methods inherently restricting the field of view FOV of JOURNAL OF TEX CLASS FILES VOL.
+AUGUST receiver to .
+This represents fundamental limitation of such approaches.
+At the approximation level the Invariant Embedding Method IEM is based on the principle of energy conservation and describes the spatial distribution of light energy in random media.
+However there has been no direct application of the IEM to analyze the performance of UWOC channels.
+The BeerLambert Method BLM as the simplest approximation considers only single pass attenuation in uniform media and does not account for multiple scattering or angular distribution effects.
+It is typically regarded as the theoretical bound when validating results of other complex methods .
+Although each method has its unique strengths their performance and suitability vary significantly depending on the application context.
+This paper aims to conduct systematic comparison of all methods providing detailed discussion of the advantages and limitations of each comparing the performance of the MCM BLM BSF and FEM based on simulation results this study aims to provide valuable insights for researchers in the field of underwater optical communication.
+The ultimate goal is to guide the selection of the most appropriate computational method for specific application scenarios and to highlight potential directions for future technological advancements.
+VERVIEW OF ODELING ETHODS The scalar irradiance is determined by the radiance is function of five independent variables and is the solution of the RTE dL dr These include approximations based on azimuthal single scattering discretization of angular directions and spatial domain discretization which reduce the RTE to RTE.
+Building on this simplification methods such as the BSF and FEM have been developed.
+These approaches provide either analytical or numerical solutions to efficiently solve the RTE cos sin .
+Furthermore Mobley et al.
+assumed that the light field is uniformly distributed within the horizontal plane and varies only with depth resulting in the RTE for scenario dL dz sin sr Here represents the radiance which is function of spatial coordinates and directional angles .
+The is absorption coefficient and is scattering coefficient.
+The phase function characterizes the probability of light scattering from direction to .
+The source term accounts for external or internal radiation sources while the geometric factor sin accounts for angular projection effects.
+The radiance is measured in units of sr representing power per unit volume per unit solid angle.
+The solution of the RTE is highly complex particularly in non uniform media.
+To address this challenge the MCM offers an effective approach for solving the RTE.
+MCM operates by simulating the propagation paths of large number of photons and statistically estimating their contributions to the radiative intensity thereby approximating the photon distribution.
+Meanwhile is numerical approach that approximates the radiation distribution by discretizing the angular domain dividing the spatial domain into grids and solving the RTE for each discrete direction individually.
+using the IEM to solve this equation the Hydrolight model has demonstrated the accuracy of this approach.
+If there is no multiple scattering the RTE reduces to just dL .
+dr In source free water the solution is simple exponential decay of the initial radiance with distance cr this result is known as Beer lambert Law.
+In Table we compare the advantages and limitations of these methods and below we provide brief description of the methods to be compared in this paper.
+The MCM employs stochastic sampling to simulate photon interactions.
+By tracing the distribution of photons it approximates solutions to the RTE making it particularly effective for analyzing intricate scattering conditions and stratified water layers.
+Commonly applied to evaluate optical signal attenuation and angular spreading in underwater communication channels the MC approach can yield accurate statistical characterizationssuch as path loss as function of distancewhen conducted over large number of trials.
+However in medium to long distance scenarios the MCM may exhibit slow convergence with improving accuracy often requiring substantial computational resources and execution time.
+Moreover limited computational resources can easily lead to statistical errors.
+The BLM is fundamental approach that models light attenuation along LOS path in homogeneous medium accounting for absorption and scattering effects.
+It provides straightforward analytical framework for estimating the attenuation of light intensity without considering multiple scattering or angular distribution changes.
+As one of the simplest techniques the BeerLambert method offers theoretical bound making it valuable tool for verifying the reasonableness of results JOURNAL OF TEX CLASS FILES VOL.
+AUGUST TABLE Advantages and Limitations of Various Methods for Solving the RTE from more complex models.
+However its simplicity also imposes significant limitations.
+It is best suited for idealized uniform media and cannot accommodate scenarios involving non homogeneous environments multiple scattering events or dynamic angular variations.
+This limits the BLM to providing theoretical reference only in scenarios where the water is not highly turbid.
+The BSF method streamlines radiative transfer analysis by concentrating on how the profile of beam evolves deforms and disperses while traveling through water.
+Rather than tackling the full intricacy of light transmission it spotlights how beam shape and intensity distribution shift under the influence of scattering and absorption.
+Often employed for far field optical modeling the BSF technique enables rapid channel characterization and provides an intuitive understanding of spatial beam patterns.
+Its simplified representation does however have limitations in highly intricate or strongly multipath scenarios.
+Analyses typically rely on basic assumptionssuch as approximating beams as Gaussianwhich may not fully capture the complexity inherent in actual oceanic conditions.
+These limitations become more pronounced as the turbidity of the water increases.
+The FEM divides the spatial and angular domains into discrete elements transforming continuous RTE based problem into finite system of equations.
+This approach supports high fidelity simulations of light transmission in non uniform water masses and can adeptly accommodate intricate boundary configurations.
+For example in the case of Eq.
+the FEM subdivides the XoY plane into small grids enabling it to account for underwater medium inhomogeneity and complex boundary conditions.
+Simple basis functions are applied within each grid element and the local integral results from all elements are assembled to transform the partial differential equation into discrete integral equation.
+This is further formulated into sparse nonlinear algebraic system which is then solved.
+However the quality of the mesh significantly influences both accuracy and efficiency as poorly constructed meshes can induce errors and slow execution.
+Therefore FEM can only provide rapid and effective solutions over short to medium distances III.
+ERSUS THE ESULT In this section we investigate the applicability of the MCM BSF FEM and BLM across different propagation distances and aquatic environments.
+Using the MCM outlined in the experimental parameters are configured as follows the transmitter emits photons the FOV of the receiver is JOURNAL OF TEX CLASS FILES VOL.
+AUGUST set to and the aperture diameter to ensure fair comparison with the BSF and FEM models.
+Additionally the IOPs for various water types as detailed in Table II are incorporated into the simulations.
+The primary aim of this study is to assess whether the approximate solutions of the RTE remain valid across different propagation distances and water conditions.
+To improve computational efficiency while maintaining comparative accuracy all simulations use the HG scattering phase function as simplified model TABLE II IOPs for Different Water Types Figure presents comparison of the results obtained using MCM BSF FEM and BLM under four different water conditions.
+The MCM is widely regarded as the most accurate numerical simulation technique because it comprehensively models the stochastic processes of photon multiple scattering and absorption in water.
+This makes it highly reliable across various water quality conditions.
+In contrast the BLM is fundamental exponential attenuation model suitable for scenarios where scattering is negligible or only simplified single scattering effects are considered.
+However as water quality transitions from clear to turbid the effects of multiple scattering become more pronounced leading to significant deviations in BLM predictions typically resulting in overestimation or underestimation.
+The BSF method builds upon BLM by incorporating corrections for small angle scattering and transmission path adjustments.
+However as the results show these scattering corrections offer negligible improvement in clear and pure water conditions.
+As water turbidity increases the results of BSF also exhibit significant deviations.
+The FEM method accounts for partial scattering effects demonstrates good reliability across four types of water bodies at short distances.
+But struggles with increasing propagation distances and cumulative scattering.
+As result its accuracy deteriorates rapidly due to discretization and grid approximation errors.
+As shown in Figures and the MCM exhibits the highest and fastest growing path loss curve in clear or pure water environments.
+This is because the MCM tracks numerous photon events including multiple scattering and absorption within the water.
+The cumulative effect significantly reduces the number of effective photons reaching the receiver.
+In such conditions where the overall attenuation coefficient of the water is relatively small the exponential decay curves of BLM and BSF show minimal growth.
+FEM partially corrects for scattering effects resulting in path loss values that lie between those of MCM and BLM.
+However due to limitations in grid discretization and boundary conditions FEM can only simulate path loss effectively over limited distances.
+In coastal Fig.
+Clear ocean water Fig.
+Pure sea water Fig.
+Coastal ocean water JOURNAL OF TEX CLASS FILES VOL.
+AUGUST waters as shown in Figure scattering effects become more pronounced.
+MCM captures more multiple scattering events leading to higher path loss.
+In contrast BLM which only accounts for simple absorption and single scattering begins to exhibit significant errors due to its simplified assumptions.
+BSF partially corrects for scattering contributions causing its results to diverge from those of BLM.
+FEM also shows higher path loss in these waters compared to clear waters but remains below the estimates provided by MCM.
+In the highly turbid water scenario depicted in Figure the intense scattering exceeds the applicability of simple exponential decay models.
+As result BLM and BSF experience severe energy attenuation with increasing distance.
+FEM also shows significant increase in path loss in such water conditions but its values remain lower than those of the other methods.
+Notably the MCM curve shows unexpectedly lower path loss at long distances.
+This may be attributed to the extreme multiple scattering and absorption effects causing large proportion of photons to be lost prematurely leading to insufficient photon counts at the receiver and statistical errors.
+Another potential reason is the assumed forward scattering phase function which may inadvertently allow small portion of photons to retain directional bias toward the receiver during random processes.
+These photons contribute disproportionately to the Monte Carlo results outweighing photons that are scattered at large angles or fully absorbed thereby lowering the overall macroscopic attenuation value.
+ONCLUSION In this study we compared the performance of different models across various water environments ranging from clear to highly turbid waters.
+The results highlight that each light propagation model has its strengths and limitations in terms of accuracy and applicability.
+In regions with relatively weak scattering effects BLM and BSF provide rapid and reasonably accurate attenuation predictions making them suitable for large scale preliminary assessments.
+For scenarios requiring high fidelity simulations of local scattering and boundary conditions FEM performs better over short distances.
+MCM while computationally intensive and time consuming excels in capturing multiple scattering effects and complex water structures making it nearly indispensable in high turbidity environments.
+Therefore selecting an appropriate solution method requires comprehensive consideration of water turbidity system range computational cost and the desired accuracy.
+balanced choice of model can ensure precise evaluations of underwater communication performance and enable optimal system design.
+Bissiri High bandwidth optical networking for underwater untethered telerobotic operation in OCEANS .
+IEEE pp.
+Cheng and .
+Xia Fast transceiver design for risassisted mimo mmwave wireless communications IEEE Transactions on Wireless Communications vol.
+Cheng and .
+Peng Vision requirements and technology trend of How to tackle the challenges of system coverage capacity user data rate and movement speed IEEE Wireless Communications vol.
+Cheng survey of underwater optical wireless communications IEEE Communications Surveys Tutorials vol.
+Chandrasekhar Radiative transfer .
+Courier Corporation .
+Zaneveld Light and water Radiative transfer in natural waters .
+Barry and .
+Karagiannidis Advanced optical wireless communication systems .
+Cambridge university press .
+Park and .
+Alouini On the use of direct radiative transfer equation solver for path loss calculation in underwater optical wireless channels IEEE Wireless Communications Letters vol.
+Xu Electric field monte carlo simulation of polarized light propagation in turbid media Optics express vol.
+Liu and .
+Li Analysis of transmission depth and photon number in monte carlo simulation for underwater laser transmission Remote Sensing vol.
+Li and .
+Wang Simulation analysis of underwater wireless optical communication based on monte carlo method and experimental research in complex hydrological environment AIP Advances vol.
+Summers Monte carlo description of time and space resolved multiple forward scatter in natural water Applied optics vol.
+Zheng Mcmlmonte carlo modeling of light transport in multi layered tissues Computer methods and programs in biomedicine vol.
+Radic High bandwidth underwater optical communication Applied optics vol.
+Leathers .
+Downes .
+Davis and .
+Mobley Monte carlo radiative transfer simulations for ocean optics practical guide Memorandum report vol.
+Zhang Impulse response modeling for underwater wireless optical communication links IEEE Transactions on Communications vol.
+Yi and .
+Liu Improvement of monte carlosimulation based turbulence induced attenuation model for an underwater wireless optical communications channel JOSA vol.
+Machida and .
+Das Three dimensional analytical discreteordinates method for the radiative transport equation Waves in Random and Complex Media pp.
+Wave propagation and scattering in random media .
+Academic press New York vol.
+Zhao fast forward solver of radiative transfer equation Transport Theory and Statistical Physics vol.
+Alouini An improved accurate solver for the time dependent rte in underwater optical wireless communications IEEE Access vol.
+Wells Loss of resolution in water as result of multiple smallangle scattering JOSA vol.
+Laux Characterization of the beam spread function for underwater wireless optical communications links IEEE Journal of Oceanic Engineering vol.
+Yue Analytical solution of beam spread function for ocean light radiative transfer Optics express vol.
+Yi and .
+Yang Ulmc bsf Underwater laser misalignment channel modeling based on beam spread function IEEE Internet of Things Journal .
+Mobley Light and water radiative transfer in natural waters No Title .
+Pharr .
+Humphreys Physically based rendering From theory to implementation .
+MIT Press .

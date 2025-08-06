@@ -1,0 +1,101 @@
+On the Physical Conditions in AGN Optical Jets Riccardo Scarpa .
+Megan Urry Space Telescope Science Institute San Martin Dr.
+Baltimore MD Abstract The energy budget of all known optical jets is discussed.
+It is found that to power the extended radio lobes of radio galaxies the jet bulk motion on kpc scales must be relativistic on average.
+Based on various constraints most probable region centered around bulk and is found.
+Because of the consequent relativistic beaming the rest frame magnetic field is lower and electron lifetimes longer.
+Combining the effects of time dilation and lower emission rate the electron diffusion length becomes fully consistent with the deprojected jet length without the need for reacceleration.
+Introduction To emit at optical UV frequencies in field of typical of the magnetic fields found in AGN jets on kpc scales electrons must have Lorentz factors and have diffusion times of few hundred years.
+Despite the shortness of the expected synchrotron cooling times the jets are long and there is no indication of strong steepening of the radio to optical spectral index as the distance from the nucleus increases Sparks et al.
+Therefore either electrons are continuously reaccelerated or the magnetic field is weaker than the equipartition value as may be the case if relativistic beaming is important.
+To shed light on this issue we analyze the energy budget of all known optical jets requiring they transport on average as much energy as needed to explain the existence of extended radio lobes.
+Our approach relies on the hypothesis that the extended radio structures are powered by jets Blandford onigl and on the fact that even if rare optical jets are discovered in all kinds of radio sources of both FRI and FRII morphologies and powers.
+edu Preprint submitted to Elsevier Preprint August Table Relevant Properties of Optical Jets Name Cl.
+All values are in the observer frame.
+Fanaroff Riley morphology class.
+Radio frequency in GHz and radio flux in Jy.
+Optical frequency in Hz and optical flux in Jy.
+Logarithm of jet volume in cm estimated assuming cylindrical symmetry.
+Radio to optical spectral index assuming .
+References for fluxes size and Baum et al.
+Ridgway Stockton Laing Burns et al.
+Jet counter jet luminosity ratio as published or derived by us from published radio maps.
+Observed equipartition magnetic field in units of computed without transforming to the rest frame and without beaming.
+Rest frame equipartition magnetic field in units of computed assuming and for all jets.
+considered.
+Theoretical Considerations and Available Data Standard formulae for synchrotron emission are used Pacholczyk .
+The synchrotron emission is assumed to extend in the observer frame from to Hz following single power law of constant spectral index .
+The electron distribution in energy space is where .
+Each electron emits in narrow range of frequencies centered on BE where at rate of dE dt where .
+In the presence of relativistic beaming rest frame and observed jet luminosities are related by as appropriate for continuous jet it would be for moving sphere where cos is the Doppler beaming factor.
+The rest frame luminosity is EE dEdt dE where and are the cutoffs of the electron energy distribution corresponding to and .
+After integrating depends on and so that second equation is necessary to solve completely for jet properties.
+This can be obtained by imposing equipartition of energy in which case we have where is the magnetic field filling factor is the source volume and is the total electron energy.
+The proton energy which remains unconstrained is accounted for by the proton to electron energy ratio .
+For consistency with previous works we set assigning no energy to the pro tons.
+Solving for and allows the calculation of the rest frame number density of the emitting electrons which is used to derive the kinetic energy transported in the jet which is cn Celotti Fabian .
+Here is the Lorentz factor of the bulk motion the plasma speed and the jet radius.
+As before the term accounts for the proton energy.
+Under these quite standard assumptions the flux at frequencies and the bulk speed of the plasma suffice to evaluate the jet kinetic energy.
+Relevant data for all known optical jets are summarized in Table .
+Interestingly optical jets are discovered in radio sources of all types Column and have remarkably similar radio to optical spectral indexes RO consistent with radio observations where of the jets have Bridle Perley .
+This indicates high degree of homogeneity of all jets so that it is reasonable to compare their energy budgets with those for radio lobes observed in large sample of radio sources.
+Bulk Jet Speed Relativistic beaming elegantly explains both jet one sidedness and superluminal motion observed routinely on parsec scales Zensus Pearson Readhead and also on kpc scales in the jet of Biretta et al.
+Assuming the two sides of the jet are intrinsically identical Rees Shklovsky Saslaw Whittle Laing the Lorentz factor of the bulk speed can then be derived Scheuer Readhead from the cos jet counterjet luminosity ratio cos where is the angle be tween jet speed and line of sight and the exponent is appropriate for continuum jet it would be for discrete emitting blobs see Lind Blandford .
+The dependence of on jet inclination is shown in Figure .
+It is seen that easily reaches very large values even for modest bulk speed but for large inclinations it remains finite and quite small even for so that can be effectively used to constrain .
+From Table the median lower limit of for optical jets is implying median inclinations and .
+Jet Versus Lobe Kinetic Energy The kinetic luminosity depends on the density and average energy of the emitting electrons as well as the bulk speed of the plasma.
+These quantities are therefore constrained if the kinetic luminosity can be estimated in an independent way.
+We require jets to transport enough energy for powering an average radio lobe.
+same low frequency Fig.
+Left Jet counterjet luminosity ratio for an intrinsically symmetric jet as function of jet inclination for different Lorentz factors for the bulk motion.
+Observed lower limits to give upper limits on and or lower limits on .
+For example the dashed line correspond to the available lower limits on for .
+This implies jet inclination and .
+Right Median kinetic power in equipartition for the optical jets versus jet inclination and for several values of .
+The horizontal line at kin erg indicates the median power estimated for radio lobes Rawlings Saunders .
+The dashed line is the locus of beaming separating beamed below from de beamed above jets.
+Combining these two constraints allowed and are restricted to the shaded area.
+cutoff and median kinetic power of kin erg was found for large sample of radio galaxies including both weak and powerful radio sources Rawlings Saunders .
+The high frequency cutoff is higher for optical jets than radio lobes but this should have no effect on the energy budget because for the energetics are dominated by the low energy particles.
+Comparing the median kinetic power of all optical jets with that of radio lobes Figure it is found that for very low bulk speeds the median kinetic energy for this sample of jets is at least one order of magnitude smaller than needed to power average lobes independently of inclination angle.
+Very small inclinations are also excluded because for small the beaming is so strong that the rest frame luminosity of the jet is very small and the kinetic energy significantly reduced.
+The maximum speed of the plasma can be loosely constrained if jets with enhanced rather than dimmed emission are preferentially discovered.
+For any given value of as soon as becomes larger than the value defined by cos the emission is de amplified severely reducing our probability of discovering the jet.
+In this way we derive most probable region centered on and where the average kinetic energy carried by optical jets is fully consistent with the requirement imposed by radio lobes.
+The conclusion is that jets should be relativistic at kpc scales.
+Left Average equipartition magnetic field for the whole sample versus jet inclination for several values of .
+The horizontal line at indicates the median magnetic field derived directly from values given in Table without including beaming.
+Upper right Kinetic energy distribution of jets dashed histogram compared to radio lobes power open histogram evaluated assuming equipartition and for all jets.
+The median jet kinetic energy is erg as for radio lobes Rawlings Saunders .
+Lower Right Distribution of estimated electron diffusion length ct for electrons emitting at Hz in the observer frame dashed histogram compared with the observed deprojected jet lengths open histogram.
+The diffusion length was computed assuming equipartition and the same values of and as before.
+Conclusions Comparing the kinetic power as derived assuming equipartition for all known optical jets with that for typical radio lobes suggests the presence of relativistic bulk motion of the emitting plasma at kiloparsec scales.
+In non relativistic scenario the estimated kinetic jet luminosity is at least one order of magnitude less than needed to power the lobes.
+This has important consequences.
+The analysis here points to an opposite possibility.
+Indeed the constraints on the kinetic luminosity allow and to lie within most probable region Fig.
+centered near corresponding to highly relativistic bulk speed.
+Because of relativistic beaming the rest frame magnetic field is reduced Table and the electron lifetimes are lengthened because of the lower energy losses and time dilation.
+In these conditions the de projected length sin of the jets is fully consistent with the electron diffusion length ct without the need for reac celeration Figure explaining the very nearly uniform RO observed in the jets of Sparks et al.
+and PKS Scarpa et al.
+It is pleasure to thanks .
+Maraschi and .
+Macchetto for helpful and encouraging comments.
+Support for this work was provided by NASA through grant GO from the Space Telescope Science Institute which is operated by AURA Inc.
+ApJ Hes .
+ApJ Nature Dey .
+AJ Hjorth .
+in Hot spots in extragalactic radio sources Springer Verlag .
+ApJ Radio Astrophysics Freeman and Company San Francisco.
+Nature in Sub Arcsecond Radio Astronomy Cambridge Univ.
+Press pp.
+MNRAS Junor .
+MNRAS Whittle .
+Treves .
+ApJ Warren MNRAS Nature MNRAS Shklovsky .
+in Superluminal Radio Sources ed.
+Pearson pg.
+ApJ in Superluminal Radio Sources Cambridge Univ.
+Press pp.

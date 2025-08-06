@@ -1,0 +1,189 @@
+Link Budget Analysis for Free Space Optical Satellite Networks Jintao Liang Aizaz .
+Chaudhry Eylem Erdogan and Halim Yanikomeroglu Department of Systems and Computer Engineering Carleton University Ottawa Canada KS Department of Electrical and Electronics Engineering Istanbul Medeniyet University Uskudar Istanbul Turkey jintaoliangcmail.
+tr Abstract Free space optical satellite networks FSOSNs will employ free space optical links between satellites and between satellites and ground stations and the link budget for optical inter satellite links and optical uplink downlink is analyzed in this paper.
+The satellites in these FSOSNs will have limited energy and thereby limited power and we investigate the effect of link distance and link margin on optical inter satellite link transmission power and the effect of slant distance elevation angle and link margin on optical uplink downlink transmission power.
+We model these optical links and compute the results for various parameters.
+We observe that the transmission power increases when the link distance increases for inter satellite and uplink downlink communications while the transmission power decreases when the elevation angle increases for uplink downlink transmission.
+We also observe an inverse relationship between link margin and link distance.
+Furthermore we highlight some practical insights and design guidelines gained from this analysis.
+Index Terms Free space optical satellite networks link bud get optical inter satellite link optical uplink downlink transmis sion power.
+NTRODUCTION Free space optical communication is receiving more and more attention these days as it is promising and rapidly developing technology for wireless communication between satellites due to its larger link bandwidth license free spectrum higher link data rate better security smaller antenna size lower terminal mass and lower terminal power consumption compared to radio frequency based satellite communication .
+The free space optical satellites networks FSOSNs based on upcoming low Earth orbit LEO satellite constellations such as SpaceX Starlink and Telesat Lightspeed are expected to employ optical or laser inter satellite links while optical or laser uplink and downlink communications are envisioned for future FSOSNs .
+satellite harvests solar energy via its solar panels and stores it in its battery.
+The lifetime of satellite battery is determined by the number of charging and recharging cycles and satellite working lifetime is equal to its battery lifetime.
+If the transmission power of link between satellites or between satellite and ground station is high the satellite needs more energy from the battery which results in more frequent discharging charging and leads to shorter battery lifetime and thereby shorter satellite lifetime.
+Once the battery is depleted the satellite will lose power become inoperative and need to be replaced and de orbited.
+In this way the analysis and design of link budget for FSOSNs is important.
+In this work we analyze the link budget for communication over optical inter satellite links and optical uplink and downlink communications.
+Since satellites are orbiting around the Earth in space the propagation medium for intersatellite communication is vacuum of space and the optical beams propagate without attenuation and fading due to the propagation medium.
+For uplink and downlink the optical beams must go through the atmosphere which causes multiple attenuation and fading due to scattering and scintillation and the required transmission power should be adjusted accordingly to compensate for the loss caused by the atmosphere.
+In the link budget analysis of FSOSNs we first vary the link distance and set the required received power as dBm data rate as Gbps and bit error rate as .
+We observe that the link transmission power increases with the increase in link distance.
+Then we vary the elevation angle for uplink downlink and fix the altitude of the satellite.
+We find out that the atmospheric attenuation increases when the elevation angle decreases.
+We also investigate the relationship between link margin and link distance for both optical intersatellite link and optical uplink downlink and the results show an inverse relationship between the two.
+Furthermore some practical insights and design guidelines that emerge from this anaylsis are discussed.
+To the best of our knowledge for the first time in literature we investigate transmission power in terms of link distance link margin and elevation angle for both optical inter satellite link and optical uplink downlink.
+The rest of the paper is organized as follows.
+The related work is discussed in Section II.
+Section III presents the system model including the link budget modelling for optical inter satellite link and optical uplink downlink.
+Section IV provides the results and analysis of various factors affecting link transmission power.
+Section discusses practical insights and design guidelines.
+Conclusions and future work are summarized in Section VI.
+ELATED ORK In the literature there are various studies that consider link budget analysis for optical satellite communications as can be seen in and the references therein.
+Different from the current literature we investigate both optical inter satellite link between LEO satellites and optical uplink downlink between LEO satellites and ground stations that can establish FSOSNs in space.
+In the authors study the bit error rate vs.
+received power for optical inter satellite links while we focus on examining the factors affecting link transmission power for optical inter satellite link and optical uplink downlink in LEO FSOSNs.
+In the authors investigate the optical intersatellite link with data rate of Gbps and the relationship between link margin and link distance while in this work we also study the link margin and slant distance for optical uplink downlink.
+In the authors mention the link budget model for optical inter satellite link and simulate links using QPSK modulation to find relationship between link distance and data rate while in this work we assume on off keying OOK and simulate the optical links with more practical parameters.
+In the authors give the model for optical link budget and link margin but their analysis is based on simulation of LEO to GEO and GEO to ground optical links while we focus on LEO to LEO and LEO to ground optical links.
+In Mie scattering and geometrical scattering are considered in atmospheric attenuation for optical uplink downlink while in this work we also investigate the effect of slant distance and elevation angle on atmospheric attenuation for optical uplink downlink.
+YSTEM ODEL This section introduces the system model for optical links in FSOSNs which includes optical inter satellite link model and optical uplink downlink model as well as link margin model.
+The geometrical expression of the parameters in the intersatellite link and uplink downlink can be found in Fig.
+In this figure the blue circular bound around the surface of the Earth refers to the troposphere layer of the atmosphere with height km and refers to the center of the Earth.
+the angle between the tangential line to the surface of the Earth shown as dashed line in Fig.
+and the link between the ground station and the satellite Sat is degrees.
+is the radius of the Earth and is considered as km and is the altitude of the satellites Sat and Sat .
+The distance from to Sat is and the distance from to ground station is represents the distance that the optical laser beam propagates through the troposphere layer of the atmosphere and GS is the slant distance for the uplink and downlink between satellite Sat and ground station.
+SS is the distance between the two satellites Sat and Sat .
+Optical Inter Satellite Link Model For FSOSNs the optical links between transmitters and receivers can be classified as uplink inter satellite link and downlink.
+An optical inter satellite link is the link between two satellites and the propagation medium is the vacuum of space since these links exist between satellites located in space.
+For an optical inter satellite link the received power is given as Fig.
+Geometrical representation of parameters for inter satellite link and uplink downlink optical communication.
+where is the received power in Watts is the transmitted power in Watts is the optics efficiency of the transmitter is the optics efficiency of the receiver is the transmitter gain is the receiver gain is the transmitter pointing loss is the receiver pointing loss and is the free space path loss for the optical link between satellites .
+The transmitter gain in is expressed as where is the full transmitting divergence angle in radians the receiver gain is expressed as where is the receiver telescope diameter in mm the transmitter pointing loss is given as exp where is the transmitter pointing error in radians the receiver pointing loss is written as exp where is the receiver pointing error in radians and the freespace path loss is given as SS where is the operating wavelength in nm and SS is the distance between satellites in km .
+Optical Uplink Downlink Model Optical uplink and downlink communications between satellites and ground stations experience attenuations because of the atmosphere.
+Scattering is generally defined as the redirection of beam energy by particles present along the beam propagation path.
+In this work we consider Mie scattering and geometrical scattering to model atmospheric attenuation as these two are the primary sources of beam scattering and thereby beam fading in the atmosphere.
+To model optical uplink and downlink atmospheric attenuation must be considered and the received power is given as where is the atmospheric attenuation loss is the freespace path loss for links between ground stations and satellites and other parameters are like the optical inter satellite link model in .
+the distance between ground station and satellite for uplink downlink GS is given as GS cos sin where and .
+The free space path loss can be expressed based on slant distance as GS .
+We consider the altitude of the ground station in to model practical scenarios as in real cases the ground stations are mostly located at high places on the surface of the Earth.
+Atmospheric Attenuation due to Mie Scattering Mie scattering occurs when the diameter of atmospheric particles is equal to or greater than the wavelength of the optical beam.
+It mainly occurs in the lower part of the atmosphere where larger particles are more abundant and it is primarily caused by microscopic particles of water.
+The following expression which can precisely model the Mie scattering effect is appropriate for ground stations located at altitudes between and km above the mean sea level ch where denotes the extinction ratio is the height of the ground station above the mean sea level in km and are the wavelength dependent empirical coefficients which can be expressed as .
+and the atmospheric attenuation due to Mie scattering can be expressed as exp sin where is the elevation angle of the ground station in degrees .
+Atmospheric Attenuation due to Geometrical Scattering Geometrical scattering is used to model the attenuation due to atmosphere that is close to the surface of the Earth and is caused by fog or dense clouds.
+In this model the following expression shows the effect of geometrical scattering .
+where is the visibility in km is the liquid water content in and is the cloud number concentration in cm .
+The attenuation coefficient can be expressed as .
+where is the particle size related coefficient given according to Kim model .
+The Beer Lambert law is given as exp where is the attenuation coefficient that depends on wavelength and is the distance of the transmission path .
+the angle between the perpendicular to the surface of the Earth shown as dotted line in Fig.
+and the link between the ground station and the satellite Sat as sec and it can also be calculated using the elevation angle as csc where is the height of the troposphere layer of atmosphere in km is the altitude of the ground station in km and .
+The atmospheric attenuation loss considering both Mie scattering and geometrical scattering can then be calculated as exp sin exp .
+Link Margin Model The performance of an optical communication system is commonly evaluated in terms of link margin bit error rate and etc.
+The link margin is defined as the ratio of the received signal power and the required signal power that is needed to achieve specific bit error rate at given data rate.
+The link margin is needed to counter unexpected losses and noises and it should be always positive to guarantee that the received signal can be received properly.
+The link margin can be modelled as LM req where is the received power in mW and req is the receiver sensitivity in mW .
+In this work we are interested in the link transmission power.
+Thereby we have to find the received power which can be expressed based on the link margin as LM req .
+We first investigate the impact of link distance and elevation angle on link transmission power with fixed link margin and then study the relationship between link margin and link distance for fixed transmission power.
+ESULTS In this section we present the numerical results obtained for link transmission power based on link distance link margin and elevation angle to analyze the performance of optical uplink downlink and optical inter satellite link.
+Furthermore we investigate the relationship between link margin and link distance for these links.
+Transmission Power vs.
+Link Distance for Optical Inter Satellite Link We consider the optical link model parameters summarized in Table to evaluate the optical inter satellite links and uplink downlink.
+These parameters are used in practical and realized optical satellite communication systems.
+We consider OOK as the optical link modulation scheme.
+We use curve fitting technique to find the receiver sensitivity as dBm for OOK modulation with Gbps data rate and bit error rate from .
+We consider req as dBm and set the LM as dB.
+Based on the parameters in Table we use and to compute the link transmission power for TABLE PTICAL INK ODEL ARAMETERS .
+Parameter Symbol Units Value Laser wavelength nm Transmitter optical efficiency Receiver optical efficiency Data rate data Gbps Receiver telescope diameter mm Transmitter pointing error rad Receiver pointing error rad Full transmitting divergence angle rad Receiver sensitivity req dBm Bit error rate TABLE RANSMISSION OWER VS .
+INK ISTANCE FOR PTICAL NTER ATELLITE INK .
+different link distances between satellites as shown in Table As the table indicates when ss increases as expected.
+Transmission Power vs.
+Slant Distance for Optical Up link Downlink For the computation of the optical uplink downlink transmission power the parameters related to the atmospheric attenuation are summarized in Table .
+We use and to compute Mie scattering which depends upon ground station altitude elevation angle and wavelength .
+We find geometrical scattering according to .
+Thereafter we obtain the atmospheric attenuation loss by using and compute for optical uplink downlink as shown in Table when is fixed as and LM is fixed as dB.
+In this table we vary the altitude of the satellite and get corresponding slant distance GS using .
+With increase in and thereby GS increases as shown in this table.
+Parameter Symbol Units Value Ground station height km Thin cirrus cloud concentration cm Liquid water content Partial size coefficient Elevation angle degree Troposphere layer height km .
+Transmission Power vs.
+Elevation Angle for Optical Up link Downlink Since both Mie and geometrical scatterings are related to elevation angle between the satellite and the ground station we further compute for various elevation angles from to and fix the altitude of the satellite as km.
+The satellite is right above the ground station when reaches and the slant distance GS .
+We show the corresponding results in Table which indicate that decreases with increase in .
+Transmission Power vs.
+Link Margin for Optical Inter Satellite Link As shown in Table we compute for different values of LM and SS .
+For certain value of SS in this table increases with increase in LM .
+We also investigate the value for LM with given based on different link distances.
+For optical inter satellite link we find the value of LM that is available for establishing an optical link between satellites with at different values of SS .
+Note that of Mynaric laser communication terminal is limited to .
+In this table when SS is km and km the value for LM that is available with is dB and dB respectively and these results are shown in red in the table.
+Transmission Power vs.
+Link Margin for Optical Up link Downlink Table shows that increases with increase in LM for certain value of GS when is fixed at .
+For optical uplink downlink we also find LM for at different satellite altitudes and thereby different slant distances.
+In this table when is km and km the LM that can be achieved with is dB and dB respectively and these results are highlighted in red in the table.
+RACTICAL NSIGHTS AND ESIGN UIDELINES In this section we provide important practical insights and design guidelines that can be helpful for practical satellite communication.
+Practical Insights For optical inter satellite link and optical uplink downlink and thereby increase as SS and GS increase.
+Thereby the deployment of satellites is of critical importance to maximize their lifetime.
+The needed for optical uplink downlink is larger compared to the one required for optical inter satellite link with same link distance.
+For example for km link distance needed for optical inter satellite link and optical uplink downlink is mW and mW respectively.
+When is fixed at and remain the same irrespective of .
+This is because both scatterings are independent of GS at fixed and this indicates that these two attenuations only happen in the atmosphere near the Earth surface.
+LANT ISTANCE FOR PTICAL PLINK OWNLINK .
+LEVATION NGLE FOR PTICAL PLINK OWNLINK .
+INK ARGIN FOR PTICAL NTER ATELLITE INK .
+INK ARGIN FOR PTICAL PLINK OWNLINK .
+For optical uplink downlink and thereby vary with .
+However the relationship between and is not linear.
+changes significantly when is small and for large values of the change in becomes very small.
+For example changes significantly when increases from to but changes slightly from to .
+With the increase of GS and decrease and reduce and respectively also decreases with increase in as according to the larger the lower the and this results in decrease in for optical uplink downlink with increase in .
+The LM decreases when SS and GS increase at fixed which indicates an inverse relationship.
+This is because and increase with increase in SS and GS which degrades LM that is available with fixed .
+The LM for optical inter satellite link that is available with decreases when SS increases.
+higher LM is available at lower and thereby lower GS with and the available LM decreases with increase in and GS for optical uplink downlink.
+Design Guidelines With and dB LM available to establish Gbps optical link in an FSOSN SS is limited to km for reliable optical inter satellite link performance and is restricted to km and GS is constrained to km for reliable optical uplink downlink performance.
+For Gbps optical inter satellite link limited by LM reaches zero when SS is km.
+The Gbps optical communication link between two satellites can no longer be sustained when LM falls below zero as falls below req .
+For Gbps optical uplink downlink with limitation of on LM reaches zero when GS is km and is km.
+The satellites in an FSOSN should have less than km when is and is limited to as the satellites located at higher will not be able to maintain Gbps optical uplink downlink communication.
+ONCLUSION In this work we investigated the link budget for optical inter satellite link and optical uplink downlink in FSOSNs.
+We use appropriate system models for these links and study the link transmission power at different link distances different elevation angles for uplink downlink and different link margins.
+It is observed that with the increase in link distance the link transmission power increases due to increase in free space path loss.
+The results show that the atmospheric attenuation depends upon the elevation angle between the satellite and the ground station for optical uplink downlink and this loss increases when the elevation angle decreases.
+We also investigate the relationship between link margin and link distance for given link transmission power and link date rate.
+We observe that the link margin and link distance have an inverse relationship.
+Furthermore some practical insights and design guidelines are provided.
+In FSOSNs satellites have an optical inter satellite link or laser inter satellite link LISL range for connectivity.
+The LISL range is range within which satellite can successfully establish an LISL with any other satellite that is within this range.
+The larger the LISL range the more the possible connectivity and the longer the links between satellites.
+In this way fewer satellites and LISLs are needed on the path between source and destination ground stations over the FSOSN which will reduce the latency but will result in an increase in satellite transmission power.
+In future we plan to analyze this tradeoff between satellite transmission power and network latency in FSOSNs arising from different LISL ranges.
+CKNOWLEDGEMENT This work has been supported by the National Research Council Canada NRC High Throughput Secure Networks program CSTIP Grant CH HTSN within the Optical Satellite Communications Consortium Canada OSC framework.
+Chaudhry and .
+Yanikomeroglu Free Space Optics for NextGeneration Satellite Networks IEEE Consumer Electronics Magazine vol.
+SpaceX Non Geostationary Satellite System Attachment Technical Information to Supplement Schedule Online.
+Available https licensing.
+Telesat Canada FCC update May Application for Modification of Market Access Authorization Online.
+report IBFS SATMPL .
+Chaudhry and .
+Yanikomeroglu Laser Intersatellite Links in Starlink Constellation Classification and Analysis IEEE Vehicular Technology Magazine vol.
+Yanikomeroglu When to Crossover from Earth to Space for Lower Latency Data Communications IEEE Transactions on Aerospace and Electronic Systems Early Access doi .
+Horwath .
+Cornwell Optical Inter Satellite Link Terminals for Next Generation Satellite Constellations in Proc.
+Society of Photo Optical Instrumentation En gineers SPIE vol.
+article id.
+Assessment of the Effective Performance of DPSK vs.
+OOK in Satellite Based Optical Communications in Proc.
+Society of Photo Optical Instrumentation Engineers SPIE vol.
+Sahu Inter Satellite Optical Wireless Communication System Design and Simulation IET Communication vol.
+Choi and .
+Kim Performance Analysis of DPSK Optical Communication for LEO to Ground Relay Link Via GEO Satellite Journal of Astronomy Space Sciences vol.
+Yanikomeroglu Site Diversity in Downlink Optical Satellite Networks Through Ground Station Selection IEEE Access vol.
+Arnon Performance of Satellite Network with an Optical Preamplifier Journal of Optical Society of America vol.
+Apr.
+Polishuk and .
+Arnon Optimization of Laser Satellite Communication System with an Optical Preamplifier Journal of Optical Society of America vol.
+Kolic and .
+Shurdi The Range and Horizon Plane Simulation for Ground Stations of Low Earth Orbiting LEO Satellites International Journal of Communication Network and Sys tem Science vol.
+ITU Prediction Methods Required for the Design of EarthSpace Systems Operating between THz and THz International Telecommunication Union Radiocommunication Recommendation .
+Apr.
+Available https www.
+Hillbrand .
+Khan Cloud Attenuations for Free Space Optical Links in Proc.
+International Work shop on Satellite and Space Communications Sep.
+Popoola and .
+Rajbhandari Optical Wireless Communications System and Channel Modelling with Matlab CRC Press Boca Raton .
+Dang Influence of Beam Wander on Uplink of Ground to Satellite Laser Communication and Optimization for Transmitter Beam Radius Optics letters vol.

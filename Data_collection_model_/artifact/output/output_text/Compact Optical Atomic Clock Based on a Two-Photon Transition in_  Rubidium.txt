@@ -1,0 +1,317 @@
+Compact Optical Atomic Clock Based on Two Photon Transition in Rubidium Kyle .
+Martin Gretchen Phelps Nathan .
+Lemke Matthew .
+Bishop and John .
+satellitebased navigation and communication.
+Building upon existing vapor cell and laser technologies we describe an optical atomic clock designed around simple and manufacturable architecture that utilizes the nm two photon transition in rubidium and yields fractional frequency instabilities of for from to .
+We present complete stability budget for this system and explore the required conditions under which fractional frequency instability of can be maintained on long timescales.
+We provide precise characterization of the leading sensitivities to external processes including magnetic fields and fluctuations of the vapor cell temperature and nm laser power.
+The system is constructed primarily from commercially available components an attractive feature from the standpoint of commercialization and deployment of optical frequency standards.
+INTRODUCTION High stability clocks and oscillators play an integral role in many modern technologies such as navigation and communications .
+Laboratory based primary frequency standards which utilize microwave transitions between atomic hyperfine levels provide the highest degree of timing accuracy and are used to form international timescales in many cases however applications beyond timekeeping require clocks that are deployed outside the laboratory setting.
+One well known case is that of global navigation satellite systems GNSS which employ space qualified frequency standards aboard satellites in medium earth orbit and or geosynchronous orbit .
+While portable clocks are typically outpaced by their laboratory counterparts in terms of stability and accuracy they nonetheless offer very low levels of frequency instabilities in the case of rubidium atomic frequency standards clocks are commercially available with drift rate below day and frequency noise floor less than .
+With the advent of fully stabilized optical frequency combs in optical frequency standards have rapidly surpassed the capabilities of microwave clocks in both stability and systematic uncertainty .
+Efforts to reduce the size and increase portability of these systems is an ongoing area of interest .
+However these improvements have yet to make an impact on more stringent definitions of portable and deployable clocks.
+Much of the difficulty in developing compact and environmentally robust optical frequency standards lies with the complicated laser sources and optical systems contribution of AFRL an agency of the US government and not subject to copyright in the United States.
+required for laser cooling and interrogating an atomic sample.
+narrow spectral linewidth of typical optical clock transitions laser pre stabilization to high finesse Fabry erot cavity is generally required which adds significant complexity to the system.
+Finally optical frequency combs have historically not been sufficiently compact or robust to warrant an effort toward deployment.
+Fully realized frequency standards that are compact and portable with some applications constraining total volume to less then liters while maintaining low fractional frequency instabilities potential for less than are important for plethora of non laboratory environments.
+While microwave fountain clocks that incorporate lasers for cooling transitions are an ongoing research effort yielding instabilities as low as .
+they require the use of cryogenic sapphire oscillator CSO restricting their use in non traditional environments.
+Clock compactness with low frequency instability can be maintained only through the use of an optical oscillator.
+Recently surge of deployable microwave clocks leveraging laser cooled Rb have been integrated in satellite systems and others utilizing vapor cell technology and laser oscillators have shown fractional frequency instability as low as .
+with potential to meet constrained size and power requirements for on orbit operation.
+With these challenges in mind we investigate an optical clock based on two photon transition in hot Rb vapor.
+Two photon transitions are attractive because they enable Doppler free spectra without the need for laser cooling provided two anti parallel laser beams are used to interrogate the atomic vapor.
+Moreover the twophoton transition can often be observed via fluorescence signal that is spectrally resolvable from the probe laser together with the large number of atoms interrogated in the vapor phase this enables very high signal to noise measurement of the clock transition.
+For the case of the Rb two photon transition at nm fluorescence is readily observable at nm and stray light in the near infrared is rejected with standard optical filtering.
+We further benefit in the case of the Rb transition from the nearby intermediate state that is only separated by nm from the virtual two photon state see Figure facilitating significant atomic excitation rates at modest optical intensities .
+Conveniently nm light can be produced by second harmonic generation SHG of nm which falls in the telecommunications band allowing the use of mature laser sources and erbium fiber frequency combs .
+Of particular benefit is the availability of commercial laser systems for which the fast linewidth is significantly below the natural linewidth of the excited clock state kHz as observed at nm alleviating the requirement for laser pre stabilization to high finesse optical cavity.
+There are however remaining challenges that persist in hot atomic vapor two photon clocks.
+Twophoton transitions have large AC Stark shifts which must be mitigated or compensated and precision temperature control is required while probing the hot atomic vapor.
+These two major problems need to be addressed for any suitable frequency standard based on this transition.
+The appealing features motivate our investigation of an optical Rb atomic frequency standard RAFS as future portable clock.
+While our work has not yet specifically designed the system for small footprint and low power consumption we anticipate this should be possible.
+As first step however it must be shown that vapor cell based two photon clock can meet the demanding timing requirements needed to enable the above applications.
+Of particular interest is frequency standard that can surpass existing microwave clocks by one factor of in both short and long term stabilities which would translate to an Allan deviation of at and at day .
+Previous investigations into this transition in Rb were carried out in the with some renewed interest recently leveraging the development of laser and frequency comb technologies .
+While initial experiments showed the system to be capable of instabilities as low as for from on longer timescales the instability increased and instability below has not been observed.
+Here we extend the range of integration to longer timescales and demonstrate corresponding reduction of long term instability approaching the level of .
+Key to this level of performance are tight control over the vapor density and laser power both of which we describe in detail below together with full stability budget for the frequency standard.
+This paper is organized as follows.
+Section II describes the design of the frequency standard and measurement system.
+Section III provides detailed analysis of the known contributors to clock instability with particular emphasis on the clock laserinduced AC Stark shift collisional effects Zeeman shifts FIG.
+Partial energy level diagram of Rb.
+The virtual state associated with two photon excitation at nm is shown by the dashed line.
+The cascade decay path results in the emission of nm photon which we use to observe the two photon resonance.
+Twophoton excitation spectrum of Rb .
+The frequency axis is presented as the nm laser detuning from the transition which has the largest Clebsch Gordan coefficient.
+Included is fit using sum of four Lorentzian peaks of equal width and with relative peak heights and detunings constrained by the values presented in .
+The fitting procedure results in full width at half maximum linewidth of kHz which exceeds the natural linewidth by factor of which we expect is due to line broadening from helium collisions .
+and short term stability limitations.
+The performance of the frequency standard is detailed in Section IV and the paper concludes with discussion of conceived upgrades to the two photon frequency standard in Section .
+EXPERIMENTAL APPARATUS The design shown in Figure begins with nm diode laser system that produces mW of narrow band light with fast linewidth kHz.
+This laser acts as the local oscillator for the frequency standard.
+small portion of the seed laser output is sampled by fiber splitter to form an optical beat note with fiber frequency comb based upon the design in .
+The fully self referenced frequency comb coherently divides the THz optical waveform to MHz which is the comb pulse repetition rate.
+After stabilization of the optical beatnote and carrier envelope offset frequency the comb repetition rate is photodetected and Microsemi is used as frequency counter and the phase noise is com FIG.
+An optical and simplified electrical schematic of the Rb two photon frequency standard as described in the text.
+EOM electro optic modulator PMT photomultiplier tube VOA variable optical attenuator ISO optical isolator EDFA erbium doped fiber amplifier SHG second harmonic generator RAM residual amplitude modulation PID proportional integral differential lock mechanism.
+The remaining portion of the nm laser output enters fiber coupled electro optic modulator EOM formed in proton exchange waveguide embedded in lithium niobate which is driven at kHz.
+After the EOM the light is amplified by an erbium doped fiber amplifier and undergoes second harmonic generation SHG in PPLN crystal outputting as much as of nm light.
+The output of the SHG crystal typically around mW is subsequently sent through variable optical attenuator VOA which is used for laser power stabilization as described below.
+Typically mW of nm light is delivered to the vapor cell assembly.
+The vapor cell assembly is enclosed in mm thick single layer mu metal magnetic shield to reduce spectral broadening associated with the Zeeman shift.
+The vapor cell is heated to generate sufficient vapor density for high stability clock.
+To avoid local magnetic fields when heating the vapor cell all heat is generated with resistive and thermo electric devices located outside the magnetic shielding water filled heat pipes protrude through the magnetic shield and provide heat to the dual zone temperature control stage surrounding the vapor cell.
+The vapor cell which is rectangular parallelepiped with dimensions mm containing isotopically enriched Rb is placed such that it has thermal gradient along its length forcing the cell cold spot on the pinched off fill tube of the borosilicate glass cell.
+The vapor cell is oriented at Brewster angle with respect to the incident laser beam to reduce stray reflections.
+The nm laser output is delivered by polarizationmaintaining optical fiber through an opening in the magnetic shield where it is collimated intensity radius .
+mm using non magnetic optical assembly.
+calcite Glan Taylor polarizer is placed at the output of the fiber launcher to reduce polarization wander.
+The laser beam is sampled by glass plate pick off before entering the vapor cell un modified Thorlabs SMPDA photodetectors with dark current nA and square active area of mm on side on each side of the glass plate monitor the optical power in the sampled beams which remain relatively collimated with waist of mm.
+cat eye retro reflector provides precisely antiparallel reflected beam which is necessary for eliminating Doppler broadening.
+portion of the fluorescence at nm passes through short pass optical filter and is detected by photomultiplier tube PMT dark current nA.
+The PMT provides fast temporal response and high electron multiplying gain.
+After transimpedance amplifier the PMT output signal is demodulated by the kHz sinusoidal modulation applied to the EOM in phase detector resulting in laser detuning dependent error signal.
+digital servo controller with dual integrators and approximately kHz bandwidth feeds the nm laser current to hold the laser on the twophoton resonance.
+This design allows for the study of various parameters that contribute to the system performance at different time scales.
+The short term stability is determined by the atomic linewidth optical intensity detector collection efficiency and laser frequency noise characteristics.
+The long term stability with current goal of at one day requires the stabilization of various experimental and environmental parameters including the vapor cell temperature Rb vapor density magnetic field and optical power these parameters are investigated in subsequent sections.
+SOURCES OF CLOCK INSTABILITY In this section we discuss the leading sources of instability to the Rb two photon system.
+Particular importance is paid to rigorously determining the relevant sensitivity coefficients.
+Because our goals call for stable frequency standard but not necessarily one with high accuracy we do not undertake to precisely measure the magnitude of each systematic effect but rather to characterize the stability requirements of external parameters such as magnetic field and laser power.
+Table summarizes all of the clock shifts and environmental stability parameters necessary to achieve fractional frequency instabilities of .
+AC Stark shift Two photon transitions are well known to suffer from sizable AC Stark shifts associated with the probe laser .
+The fractional AC Stark shift is given by where is the spatially averaged laser inten sity is the one way optical power incident on the vapor THz is the two photon laser frequency is the intensity radius is the differential polarizability of the two clock states at nm and are the speed of light permittivity of free space and Planck constant respectively.
+We measured the shift experimentally utilizing the clock laser detailed in Figure together with an external Tisapphire laser.
+The Tisapphire laser was tuned slightly away from the twophoton resonance by GHz to an optical frequency of GHz far enough detuned to induce no measurable excitation of the vapor yet near enough to not significantly change the polarizability.
+The two lasers were combined by beamsplitter and coupled into single mode fiber thereby enforcing the same spatial mode.
+Without changing the florescence signal size which would contaminate the Stark shift measurement via lock point fluctuations we varied the power of the detuned laser and measured the associated shift.
+The results of this measurement are shown in Figure along with linear regression used to determine the sensitivity coefficient .
+The measured fractional clock shift coefficient is mW for Optical Power mW Temperature FIG.
+Experimentally measured nm AC Stark shift for mm beam.
+The fit used was orthogonal distance regression ODR which weights error bars in and data yielding reduced of Experimentally measured Rb collisional shifts fit with ODR yielding reduced of .
+field and is valid for local magnetic fields mG which is roughly the field at which Zeeman induced linebroadening exceeds the natural linewidth of the twophoton transition.
+Substitution of the Land factors and the magnetic dipole constant from Refs.
+yields second order state shift of Hz for Rb and Hz for Rb .
+The clock shift for the excited state does not have simple analytical solution.
+The Hamiltonian hfs FIG.
+Magnetic field splitting for the states of Rb which was determined by numerical diagonalization of the total Hamiltonian as described in the text.
+previous measurement appropriately scaled to match our beam radius reports coefficient of mW which agrees well within the error bars of the two measurements.
+This coefficient indicates that the optical power must be stabilized to achieve clock instability requiring precise laser power controller.
+laser power stabilization circuit was constructed Figure using feedback to fiber optic variable optical attenuator which supports loop bandwidth of kHz.
+We found it most effective to use the fluorescence signal detected on the photomultiplier tube as the laser power sensor rather than sampled beam measured on photodiode although the latter is used as an out of loop witness sensor.
+This out of loop data was used to determine the fractional clock limitation imposed by laser power instability as shown in Figure .
+Zeeman shift Stray magnetic fields are an important environmental variable that can produce substantial atomic frequency shifts.
+The magnetic field shift in the incomplete Paschen Bach regime of the ground state can be analytically calculated utilizing the Briet Rabi formula because our spectroscopic technique does not resolve transitions between specific magnetic sublevels we then average over all relevant and magnetic quantum numbers.
+This assumption results in no first order linear dependence of the clock frequency on magnetic hfs where is the nuclear spin is the total angular momentum is the Bohr magneton and is the applied magnetic field was generated and diagonalized numerically.
+Substituting the magnetic dipole and quadrapole constants hfs and hfs for the level from Ref.
+results in state shift of kHz for Rb and kHz for Rb .
+Expressing the differential Zeeman sensitivities in fractional frequency units we find the net clock shifts to be .
+for Rb and .
+The energy level splitting diagram for the exited state of Rb is shown in Figure .
+With these coefficients we can now specify the magnetic shielding requirements for Rb the magnetic field should be stable at the mG level.
+We installed rectangular metal shield of thickness mm for which the expected shielding factor exceeds .
+In practice the shielding factor is reduced to due to openings for the heat pipes optical fiber electrical cabling and photomultiplier tube but we nonetheless expect the residual magnetic field at the vapor cell to be mG.
+Collisional shift The vapor cell temperature was determined using standard ohm resistive temperature detector RTD four wire measurement with duplicate device for outof loop monitoring.
+Two independent temperature control stages were designed plate temperature stage in Figure to provide stable reference temperature for heat transfer control and second more finely controlled stage temperature stage upon which the vapor cell was mounted see Figure .
+These stages were separated by four fiberglass posts to provide conductive thermal isolation.
+precision temperature controller regulated thermoelectric device and closed the temperature servo loops.
+Fiberglass insulation was added around the temperature control stages to reduce convective heat loss.
+The collisional shift of Rydberg states of alkali metals has been subject of research since .
+Fermi formulated pseudo potential to describe the interaction of the atoms loosely bound electron with the perturber .
+There has been large disagreement in the literature about the measurement of the collisional shift .
+We measured collisional shift for our Rb enriched vapor cell by varying the vapor cell temperature and measuring the clock shift of our locked laser system.
+For each temperature change the system was allowed to thermalize whereupon the resulting frequency shift was measured over .
+The obtained frequency vs.
+temperature is plotted in Figure and the fit supports clock shift of .
+which is factor of larger than reported for Rb by Zameroski et al.
+in vapor cell with natural Rb.
+At the temperature must be stable to .
+mK to achieve fractional frequency stability of .
+The fractional clock limitation caused by the temperature fluctuations of temperature stage measured by the outof loop RTD is shown in Figure .
+Other Considerations frequency modulation technique utilizing phase modulator is employed to lock the laser to the Rb two photon transition.
+This technique is known to suffer from residual amplitude modulation RAM that arises when modulation sidebands are not equal in magnitude or opposite in phase .
+developed technique to suppress both inphase and quadrature RAM utilizing feedback control of the phase modulator DC bias and temperature respectively.
+We employed similar technique using single feedback loop to the DC bias voltage supporting loop bandwidth of kHz which was combined with sinusoidal modulation signal on bias tee as shown in Figure .
+This method yielded suppression of dB.
+Additionally we find benefit in saturating the input to the nm optical amplifier which provides passive reduction of RAM of dB.
+While these two suppression mechanisms were sufficient to achieve fractional clock instabilities shown in Figure further corrections to quadrature RAM could be implemented through stabilizing the temperature of the EOM to further decrease clock instabilities.
+Doppler effects are largely eliminated by retroreflecting the laser beam that passes through the vapor cell.
+However residual broadening related to the absorption of two photons from the same beam remains this contribution to the lineshape is Gaussian function with full width at half maximum of ln mc MHz for Rb at with the Boltzmann constant and the atomic mass.
+Absorbing two photons from the same beam occurs with the same probability as absorbing one photon from each beam however the linewidth associated with the former process is times greater than the latter.
+Hence the Doppler broadened peak is not easily resolved and resid ual Doppler effects are small.
+The significant tails of the Lorentzian peaks of neighboring hyperfine transitions pull the spectral lines closer together phenomenon known as line pulling.
+The amount by which particular transition is shifted is calculated by summing over all relevant hyperfine Lorentzians with appropriate frequencies and strengths given by Ref.
+The two photon transition is shifted by Hz for Rb and Hz for Rb.
+Second order Doppler broadening taking into account first order relativistic corrections is given by where .
+For Rb at the fractional clock shift is with slope of .
+The atomic vapor is immersed in bath of electromagnetic radiation whose spectrum follows Planck Law.
+In many cases the blackbody radiation BBR shift can be treated as DC Stark shift since the radiation is far off resonance from all relevant atomic transitions .
+However the operational temperature of our system yields blackbody spectrum that is nearly resonant with several transitions connecting to the state.
+Farley and Wing derived this perturbation for hydrogen helium and the alkali metal atoms for electromagnetic radiation at .
+calculated assuming behavior that the perturbation would yield shift of Hz with local slope of Hz at .
+The fractional clock shift arising from BBR is .
+requiring that the blackbody source be held to temperatures more stable than mK however atomic Rb transitions near resonance with the blackbody spectrum at possibly impact the accuracy of this estimate.
+polarizability of the state was measured in and it exceeds that of the state by factor of due to low lying transitions to nearby levels.
+Using this polarizability electric fields is .
+The magnetic shield surrounding the vapor cell assembly also acts as Faraday cage to prevent external electric fields from reaching the atomic vapor.
+However stray charge could accumulate on the glass vapor cell itself any resulting patch potentials need to be stable at the level.
+Experimentally determined collisional shifts in for various noble gases were examined to put limits on vapor cell impurities.
+Helium is the only gas known to permeate the vapor cell and it produces frequency shifts of MHz Torr.
+Therefore we obtain that helium leak rate of .
+Torr day must be achieved in order to achieve fractional clock instabilities below .
+The cell may also be permeable to methane which has an atmospheric composition of about three times less than helium but the shift rate due to methane has not been measured to our knowledge.
+The environmental variables that impact Rb clock performance are listed along with the corresponding fractional frequency sensitivity coefficient.
+The right column tabulates the stability requirement for each parameter to support fractional frequency instability of .
+Shift Fractional Stability Coefficient at one day nm AC Stark .
+mK Blackbody Radiation .
+mG Helium Collisional .
+Torr TABLE II.
+Signal parameters for the ORAFS system with mW of input power.
+parameter value Mixer gain Signal to noise in kHz bandwidth kHz Error signal slope Hz Voltage spectral density Hz Power spectral density at kHz Hz .
+Short Term Stability The practical noise limit of frequency standard is the greater of the local oscillator noise and the shot noise limit of the atoms or the photons used to detect those atoms.
+The Allan deviation limited by shot noise can be written where is the modulation frequency LO is the power spectral density of the local oscillator fractional frequency noise .
+The power spectral density of the seed laser used at twice the modulation frequency yields limit of .
+shown in Figure .
+In principle the short term instability of the ORAFS system could be decreased by either collecting more florescence or turning up incident laser power.
+Figure shows an instance where fluorescence collection and laser power were simultaneously increased SNR in kHz bandwidth increased to kHz.
+The predicted shot noise limit for this data set was .
+Unfortunately after short time the clock begin to drift from large AC Stark shifts.
+Efforts towards increasing florescence detection are ongoing however increasing laser power remains an unappealing option as that would yield larger AC Stark shifts already daunting task to mitigate.
+RESULTS Having assessed the leading contributions to instability we next measured the clock performance by collecting the comb repetition rate and compared the phase noise to hydrogen maser.
+During data collection the vapor cell temperature and nm laser power were monitored.
+The phase comparison was sampled at rate of Hz before being converted to frequency data from which linear drift of was removed.
+Figure shows the resulting total modified Allan deviation of the system as well as the expected clock performance limitations derived from out of loop measurements of the cell temperature and laser power.
+Clock performance exceeds expected stability as calculated from laser power measurements however long term laser power measurements from the witness photodiode are thought to be partially influenced by room temperature fluctuations these temperature variations lead to an overestimate of Stark shift related clock instability.
+Figure examines portion of the same data highlighted because of relative instability of the light shift was low for period.
+As shown in Figure the Rb two photon frequency standard can operate with fractional frequency instability of for from to however complications with controlling the AC Stark shift have led to larger research effort concentrated on timescales above .
+CONCLUSIONS AND FUTURE OUTLOOK We have demonstrated our system is capable of averaging down less than .
+While we have only limited experimental data for timescales beyond this we have seen that the clock instability increases on longer timescales.
+It appears that this performance degradation is related to the AC Stark shift which SN where is the mixer gain is the error signal slope in Hz is the voltage spectral density and is the transition frequency .
+For the described system the necessary parameters to calculate the shot noise limit are shown in Table II and yield shot noise limit of .
+for mW of light and .
+Although the current system is not shot noise limited the fundamental limit set by the clock laser can be written as SN LO Averaging Time FIG.
+The fractional frequency instability plotted as Total Allan deviation for Rb with white noise black as well as anticipated limits on the clock stability arising from cell temperature fluctuations blue and laser power fluctuations red.
+We believe the instability limit arising from laser power fluctuations is an overestimate due to temperature dependent effects in the witness photodiode as described in the main text would indicate that tighter control and better measurement of the laser power is required to achieve fractional frequency instabilities of at one day.
+The initial optical design of the vapor cell assembly implemented photodiode for use in laser power stabilization that was thermally anchored to temperature stage for reduction of temperature influenced drifts.
+In some respects the PMT used for fluorescence detection offers an improved measure of the average laser power across the atomic cloud because it relies on an atomic based signal rather than beam sampling optic for which the reflectivity is subject to polarization and temperature variations.
+Nevertheless thermal considerations are still required as the PMT conversion efficiency is also temperature dependent thought to be believed to be somewhere between to per .
+Within the current design of the vapor cell assembly an attempt was made to thermally connect the PMT to temperature stage and fiberglass insulation was used to reduce thermal parasitics.
+However temperature gradients are difficult to minimize over the cm length of the PMT.
+Additionally the PMT high voltage power supply and transimpedance amplifier need to provide constant voltage and gain respectively in order to use the PMT as longterm laser power sensor.
+Alternatively if tighter control of laser power proves too challenging there are several design modifications that allow the two photon clock to Averaging Time FIG.
+The fractional frequency instability plotted as Total Allan deviation for Rb with white noise for smaller section of the data presented in Figure black.
+Also shown second data set with larger signal to noise ratio grey and the intermodulation limit for the laser system described in Section II red.
+operate with smaller Stark shift.
+First the spectral linewidth could be decreased by removing the helium contamination in the vapor cell in our current cells which are expected to be saturated with mTorr of helium the linewidth is approximately factor of larger than the natural linewidth.
+Removing the helium through the use of vacuum chamber or helium resistant cell would allow for reduced laser power by factor of without affecting the short term stability.
+Additional modifications include increasing the efficiency of the fluorescence detection increasing the effective length of the vapor cell by routing the beam through the vapor on multiple non overlapping passes increasing the vapor density and decreasing the desired short term stability metric.
+Another final option is to increase the laser beam radius and laser power together increasing both the power and the intensity radius by factor of results in the same photon detection rate accounting for both the decreased optical intensity and the increased number of atoms in the beam path but smaller overall AC Stark shift by the same factor .
+Beyond improvements to the stability future work with this system necessarily involves miniaturizing and hardening the laser and frequency comb for future field deployment.
+Particular emphasis will need to be paid to automation of the locking electronics and simplification of the control loop architecture which currently includes independent temperature control segments.
+Reducing the power consumption of the frequency comb which currently uses four pump lasers is another important area of research.
+Finally any attempt to prepare this type of advanced optical clock for space will have to overcome the challenge of radiation induced darkening of optical components.
+Despite these challenges we remain optimistic that vapor cell optical clock such as the one described here could soon be deployed to provide precise timekeeping for host of applications.
+ACKNOWLEDGMENTS We thank Jordan Armstrong and the Space Dynamics Laboratory machine shop for assistance in constructing .
+Prestage Applications of clocks and frequency standards from the routine to tests of fundamental models Metrologia .
+Wynands and .
+Weyers Atomic fountain clocks Metrologia .
+Donley Operation of the NIST caesium fountain primary frequency standard with maser ensemble including the impact of frequency transfer noise Metrologia .
+McNeff The global positioning system IEEE Transactions on Microwave Theory and Techniques .
+Camparo and .
+Travella Influence of the ac Stark shift on GPS atomic clock timekeeping Applied Physics Letters .
+Hall and .
+Cundiff Carrierenvelope phase control of femtosecond mode locked lasers and direct optical frequency synthesis Science .
+Holzwarth .
+Hansch Direct link between microwave and optical frequencies with THz femtosecond laser comb Physical Review Letters .
+Holzwarth .
+Wadsworth and .
+Russell Optical frequency synthesizer for precision spectroscopy Physical Review Letters .
+Sherman .
+Oates and .
+Ludlow An atomic clock with instability Science .
+Nicholson .
+Bishof .
+Bromley and .
+Ye An optical lattice clock with accuracy and stability at the level Nature .
+Bize Optical to the experimental apparatus.
+We thank Steve Lipson for careful reading of the manuscript.
+REFERENCES microwave clock frequency ratios with nearly continuous strontium optical lattice clock Metrologia .
+Hobson .
+Bridge .
+Curtis and .
+Gill low maintenance Sr optical lattice clock in th symposium on frequency standards and metrology Journal of Physics Conference Series No.
+Nicholson .
+McNally .
+Strouse .
+Tew and .
+Ye Systematic evaluation of an atomic clock at total uncertainty Nat.
+Tamm and .
+Peik Single ion atomic clock with systematic uncertainty Phys.
+Hume .
+Wineland and .
+Rosenband Frequency comparison of two high accuracy Al optical clocks Physical Review Letters .
+Sterr and Ch.
+Lisdat Transportable optical lattice clock with uncertainty Phys.
+Chupin .
+Clairon and .
+Bize Progress in atomic fountains at LNE SYRTE IEEE Transactions on Ultrasonics Ferroelectrics and Frequency Control .
+Clairon and .
+Salomon High accuracy measurement of the Rb ground state hyperfine splitting in an atomic fountain Europhysics Letters .
+Wang Test of cold atom clock in orbit arXiv .
+Tricot .
+de Clercq High performance coherent population trapping clock with polarization modulation Phys.
+Calosso and .
+Godone and .
+Levi Metrological characterization of the pulshigh Rb clock with optical detection Metrologia .
+Cagnac Doppler free multiphotonic spectroscopy Reports on Progress in Physics .
+Millerioux Optical frequency determination of the hyperfine components of the two photon transitions in rubidium Optics Communications .
+Touahri Acef Clairon .
+Zondy Felder Hilico de Beauvoir Biraben and Nez Frequency measurement of the two photon transition in rubidium Optics Communications .
+Clairon and .
+Biraben Metrological features of the rubidium twophoton standards of the BNM LPTF and Kastler Brossel Laboratories Eur.
+AP .
+Schibli Fermann Ultra low noise all polarizationmaintaining Er fiber based optical frequency combs facilitated with graphene modulator Opt.
+Holzwarth Space borne frequency comb metrology Optica .
+Sinclair .
+Newbury and .
+Coddington Invited article compact optically coherent fiber frequency comb Review of Scientific Instruments http dx.
+oringshoff .
+Peters and .
+Braxmaier Development of compact optical absolute frequency reference for space with instability Appl.
+Adela Marian Matthew .
+Stowe John .
+Lawall Daniel Felinto and Jun Ye United time frequency spectroscopy for dynamics and global structure Science .
+Jiutao Wu Dong Hou Zhengyu Qin Zhigang Zhang and Jianye Zhao Observation of Rb two photon absorption directly excited by an erbium fiber laser based optical frequency comb via spectral control Phys.
+Rathod and .
+Natarajan Accessing the two photon transition in Rb using diode laser system ArXiv prints arXiv physics.
+optics.
+Burke Pressure broadening and frequency shift of the and two photon transitions in Rb by the noble gases and Journal of Physics Atomic Molecular and Optical Physics .
+Snyder Paraxial ray analysis of cat eye retroreflector Appl.
+Inguscio and .
+Violino Experimental determinations of the hyperfine structure in the alkali atoms Reviews of Modern Physics .
+Osama Terra and Hatem Hussein An ultra stable optical frequency standard for telecommunication purposes based upon the two photon transition in rubidium Applied Physics .
+Bjorklund Frequency modulation spectroscopy new method for measuring weak absorptions and dispersions Opt.
+Long Sheng Ma Jun Ye and John .
+Hall Ultrasensitive detections in atomic and molecular physics demonstration in molecular overtone spectroscopy Opt.
+Martin .
+Cole and .
+Aspelmeyer Reduction of residual amplitude modulation to for frequency modulation and laser stabilization Opt.
+Lewis and .
+Wineland Shift of hyperfine splittings due to blackbody radiation Phys.
+Farley and .
+Wing Accurate calculation of dynamic stark shifts and depopulation rates of rydberg energy levels induced by blackbody radiation.
+Sorokin and .
+Kolachevskyv Measurement of the level polarizabilities in laser cooled Rb atoms Journal of Physics Conference Series .
+Candelier and .
+Dimarcq limit to the frequency stability of passive frequency standards in Precision Electromagnetic Measurements .
+Conference on pp.
+Young Temperature effects in photomultipliers and astronomical photometry Applied Optics .
+Knappe and .
+Kitching Low helium permeation cells for atomic microsystems technology Opt.

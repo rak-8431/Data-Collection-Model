@@ -1,0 +1,395 @@
+BIA Transmission in Rate Splitting based Optical Wireless Networks Ahmad Adnan Qidan Khulood Alazwary Taisir El Gorashi Majid Safari Harald Haas Richard .
+White and Jaafar .
+Elmirghani Abstract Optical wireless communication OWC has recently received massive interest as new technology that can sup port the enormous data traffic increasing on daily basis.
+In particular laser based OWC networks can provide terabits per second Tbps aggregate data rates.
+However the emerging OWC networks require high number of optical access points APs each AP corresponding to an optical cell to provide uniform coverage for multiple users.
+Therefore inter cell interference ICI and multi user interference MUI are crucial issues that must be managed efficiently to provide high spectral efficiency.
+In radio frequency RF networks rate splitting RS is proposed as transmission scheme to serve multiple users simultaneously following certain strategy.
+It was shown that RS provides high data rates compared to orthogonal and non orthogonal interference management schemes.
+Considering the high density of OWC networks the application of RS within each optical cell might not be practical due to severe ICI.
+In this paper new strategy is derived referred to as blind interference alignment rate splitting BIA RS to fully coordinate the transmission among the optical APs while determining the precoding matrices of multiple groups of users formed beforehand.
+Therefore RS can be implemented within each group to manage MUI.
+The proposed BIA RS scheme requires two layers of power allocation to achieve high performance.
+Given that max min fractional optimization problem is formulated to optimally distribute the power budget among the groups and the messages intended to the users of each group.
+Finally power allocation algorithm is designed with multiple Lagrangian multipliers to provide practical and sub optimal solutions.
+The results show the high performance of the proposed scheme compared to other counterpart schemes.
+Index Terms Optical wireless communications interference management power allocation optimization problems .
+NTRODUCTION He use of the Internet has massively increased in recentyears due to emerging technologies such as Internet of Things IoT robotics video streaming printing and virtual reality VR etc.
+This unprecedented growth in data traffic causes several challenges on current radio frequency RF networks including lack of resources power consumption and secrecy.
+Therefore researchers in both industrial and academic communities have investigated the possibility to define new technologies that can work with RF networks to support high user demands and relax traffic congestion in the next generation of wireless communications .
+Optical wireless communication OWC has received attention as promising technology with the potential to overcome the drawbacks of RF networks where the optical band offers licensefree bandwidth improved secrecy and usually optical access points APs provide high energy efficiency compared with RF APs.
+An OWC network can provide an aggregate data rate in range of gigabit per second Gbps using conventional light emitting diodes LEDs .
+Like other technologies OWC faces several challenges such as light blockage the confined converge area of the optical AP and the low modulation speed of LED light sources .
+It is worth mentioning that increasing the number of LED based optical APs in an indoor environment can provide wide coverage area and seamless user transition.
+However LEDs usually are installed primarily for illumination and therefore increasing the number of LEDs is limited by the recommended illumination levels in such indoor environments.
+Alternatively Infrared lasers such as vertical cavity surface emitting lasers VCSELs can be used for data transmission since they have high modulation speeds compared to LEDs and they are commercially available at low prices.
+In an indoor environment clusters of VCSELs can be deployed on the ceiling to provide uniform coverage.
+However the total radiated power of the VCSELs must be within eye safety regulations.
+It was shown that VCSEL based OWC networks can provide up to terabits per second Tbps aggregate data rates .
+Interference management is crucial issue in high density multiple input and multiple output MIMO OWC scenarios where multiple users must be served simultaneously to enhance spectral efficiency.
+Various orthogonal techniques can be applied to allocate resources in an orthogonal fashion among users.
+Despite the avoidance of interference users might experience low quality of service due to lack of resources.
+Recently non orthogonal multiple access NOMA has been proposed for OWC to manage multi user interference MUI through exploiting the power domain at the transmitters where users are classified as strong and weak users and then power allocation is performed considering the channel quality of each user.
+It was shown that NOMA provides high spectral efficiency in OWC compared with other orthogonal transmission schemes due to the fact that the resources of the network can be reused among users at given time .
+However if users have comparable channel gains the application of NOMA becomes challenge.
+Besides the strong users in NOMA might perform multi layer successive interference cancellation SIC to decoded the information intended to all other users which results in high complexity for such users.
+Related Works For RF networks new transmission scheme referred to as rate splitting RS was proposed in to decode part of the interference while treating the other part as noise.
+RS is usually defined as bridge between two different interference management strategies orthogonal and non orthogonal.
+Basically in wireless network serving multiple users the methodology of RS relies on splitting the message of each user into common and private messages in order to combine all the common messages of the users into super common message superimposed on top of the private messages.
+In RS users first decode the super common message with minimum error probability and remove it from the received signal using SIC.
+Then each user decodes its private message while treating the other private messages as noise.
+Interestingly the power must be carefully allocated between the common and private messages to minimize MUI and maximize the spectral efficiency of the network.
+In closed form strategy for RS was proposed to serve users in time correlated multiple input singleoutput MISO broadcast channel scenario.
+It was shown that the strategy of splitting the message of each user into two parts offers higher sum rates compared to traditional interference management schemes such as zero forcing ZF and TDMA.
+In the RS strategy was applied in downlink multi user MISO system to achieve high quality of service under low power consumption.
+In novel scheme called hierarchical rate splitting HRS using two layers of RS was proposed to manage intra group and inter group interference in MIMO networks.
+In topological RS TRS scheme with weighted sum interpretation is derived in cell MISO interference channel scenarios.
+In HRS and TRS users are arranged into groups and multiple common messages are transmitted to the formed groups where each common message contains the private messages of the users belonging to certain group.
+The superiority of HRS and TRS was demonstrated compared to traditional RS in terms of the data rate achieved due to the fact that theses more advanced schemes reduce the noise resulting from the use of SIC at each user.
+In the context of OWC the application of RS has been considered in .
+Specifically in RS was used to manage the interference between two users served by signal optical cell deployed in an indoor environment where an optimization problem is formulated to maximize the sum rate under the power constraint of the optical transmitter.
+In the performance of RS and HRS schemes were evaluated in multi user signal cell OWC network where it was shown that the data rate achieved by RS and or HRS decreases considerably as the number of users increases due to noise enhancement.
+In an optimization problem was formulated to allocate the power of the optical cell among the messages of the RS scheme with the aim of enhancing the sum rate of the network.
+However the application of the proposed RS schemes in the literature is not straightforward when it is considered for high density OWC networks.
+In other words the emerging OWC networks using lasers are composed of high number of optical APs due to the confined coverage area of these optical APs.
+Therefore users might experience severe inter cell interference ICI if the transmission among the optical APs is not coordinated properly.
+In the RS scheme was applied in multiple cell OWC to manage MUI within the coverage of each cell while coordinated multi point transmission CoMP technique was implemented to enhance signal to noise ratio SNR for users located at the edges of the cells.
+It is worth mentioning that CoMP is enabled in an OWC network through backbone links connecting all the optical APs together to share the data streams intended to all the users .
+One of the limitations in using CoMP for ICI in laser based OWC networks is that users located at the center of their corresponding cell are also subject to ICI from the adjacent cells due to the small coverage area of each optical AP.
+One of the solutions for this issue is to consider frequency reuse FR approach or to implement ZF on top of CoMP to cancel ICI at the users located at the center of each cell.
+Note that the implementation of FR might affect the spectral efficiency of the network considerably.
+In addition ZF is known by its low performance at low SNR regime and the design of the ZF precoder along with CoMP involves high complexity especially in RS based OWC networks where power allocation is essential to address .
+Recently blind interference alignment BIA has been considered as promising transmission scheme due to its unique interference management strategy that offers coordination among multiple optical APs and allocate non orthogonal resources to all users with the guarantee of MUI management .
+Interestingly applying BIA can be possible if the users receive linearly independent channel responses from all the transmitters.
+In reconfigurable optical detector composed of multiple photodiodes is derived to apply BIA in OWC networks.
+In it was shown that BIA is more suitable for OWC networks compared to ZF and orthogonal transmission schemes due to its ability to fully coordinate the transmission among the transmitters turning the ICI signals into useful signals for all the users regardless of their locations.
+However BIA suffers performance degradation as the number of users increases due to the requirements of the channel coherence time and noise enhancement .
+It is worth mentioning that the strategy of BIA can be redesigned as precoder that achieves full coordination among the optical APs and manages the interference among multiple groups of users rather than MUI in order to relax the BIA limitations .
+The discussion above has motivated this work to design robust transmission scheme referred to as BIA RS from now on which combines the features of BIA and RS where the BIA precoder manages ICI and the interference among multiple groups of users while RS manages MUI.
+In the literature of BIA uniform power allocation schemes are usually considered among the resources allocated to multiple users.
+However the proposed BIA RS needs new power allocation scheme that guarantee high quality of service for multiple users.
+In the following the main contributions of this work are reported in detail.
+Main contributions We consider an OWC network composed of multiple APs using VCSEL which is strong candidate in the emerging OWC networks.
+Each optical AP operates under eye safety regulations and illuminates confined area.
+All the optical APs overlap among each other causing ICI for multiple users distributed on the communication floor.
+In this work the users are divided into multiple groups to relax noise enhancement and the ICI signals are managed as useful signals using precoder designed according to the BIA strategy that also manages inter group interference and therefore RS can be implemented successfully within each group to manage MUI.
+In contrast to the literature the integration of BIA and RS is investigated for the first time in this paper.
+Additionally the strategy of BIA simply assumes fixed power allocation approach which can cause high power consumption for the proposed BIA RS scheme.
+Therefore power allocation is investigated to enhance the overall performance of the network and guarantee high quality of service for the users.
+The main contributions can be listed as follows The proposed BIA RS scheme is derived for interference management in laser based OWC network which involves two steps.
+These resource blocks are determined ac cording to the number of optical APs and groups of users and they are allocated in non orthogonal fashion with the guarantee of inter group interference management.
+Second RS is applied for MUI within each group where the power allocated to certain group is divided between two different messages common and private messages.
+Furthermore the achievable sum rate of the proposed BIA RS scheme is derived to define it as general framework applicable to different scenarios.
+Power allocation is crucial in OWC networks where the power budget must be used efficiently.
+power allocation among the groups of users and power allocation among the messages intended to the users of each group are needed to maximize the overall sum rate of the network.
+Interestingly fixed power allocation approach among the groups can be considered as well as among the common and private messages.
+However it might result in waste of power due to the fact that users belonging to certain group might not use their power fully.
+In this context an optimization problem is formulated for power allocation under certain constraints to maximize the minimum sum rate within each group.
+The formulated optimization problem is defined as maxmin fractional program with particular structure which is difficult to solve Therefore the optimization problem is reformulated to solve using the parametric approach.
+The new objective function contains four Lagrangian multipliers.
+Two of these multipliers guarantee low power consumption while the other two multipliers guarantee that the users belonging to each group experience high quality of service.
+The overall power allocation algorithm iterates over these multipliers until significant suboptimal solution is reached and the sum rate of the network is maximized.
+The results demonstrate that our proposed BIA RS scheme Fig.
+An OWC network composed of number of optical APs serving multiple users.
+achieves high performance in terms of sum data rate BER and energy efficiency in dense OWC networks compared to BIA NOMA RS and two baseline schemes derived according to the majority of work in the literature.
+The remainder of this paper is organized as follows.
+In Section II the system model of the OWC network considered is described.
+In Section III the proposed BIA RS scheme is derived in detail.
+The formulation and analysis of power allocation for the proposed scheme are derived in Section IV.
+Finally Section presents simulation results and Section VI provides concluding remarks and future work.
+Notation .
+The notations considered in this work are defined as follows.
+First matrices and vectors are denoted by the bold upper case and lower case letters respectively.
+To represent identity and zero matrices with dimension we call out to and notations respectively while denotes zero matrix and indicate the transpose and hermitian transpose operators respectively.
+Finally col is the column operator that stacks the considered vectors in column.
+YSTEM ODEL An indoor downlink OWC network is considered as shown in Fig.
+We define set consisting multiple optical APs .
+installed on the ceiling where each optical AP is an array of VCSELs in order to expand its coverage area.
+On the receiving plane set is defined consisting multiple users .
+distributed randomly where each user is equipped with an optical detector with .
+photodiodes to guarantee wide field of view FoV .
+The users can be arranged into set consisting multiple groups .
+where each group is formed of set consisting multiple users .
+The groups of users are formed using well known clustering algorithm called means algorithm where users located at distance less than or equal to threshold distance th are more likely to form group.
+In the network considered users experience severe ICI which is managed in certain way as explained in the rest of the paper where the transmission among optical APs is coordinated forming large scale optical cell.
+without considering the formation of groups from optical APs can be written as where is the receiver responsivity is the channel state of photodiode at time slot and Dc is and Dc is the transmitted signal where is the electric to optical power conversion factor is the power allocated to user is the useful information of user is the information sent to other users and Dc is the direct current that guarantees the non negativity of the transmitted signal which can be removed from the received signal using capacitor.
+Moreover is real valued additive white Gaussian noise with zero mean and variance determined as contributions from shot noise thermal noise and the intensity noise of the laser .
+In this work all the optical APs are connected through central unit CU that has information regarding the distribution of the users and the channel coherence time.
+It also controls the resources of the network such that optimization problems with different contexts can be performed to enhance the performance of the network.
+Moreover WiFi AP is deployed to provide uplink transmission where users can forward the information needed for solving the optimization problems.
+where is the radial distance from the beam spot center and tr is the transmit power per the beam.
+On the user side each optical detector is composed of photodiodes with whole detection area given by rec where the area of each photodiode equals to rec with radius .
+Note that each photodiode points to distinct direction to guarantee wide FoV and its orientation vector is determined by the elevation and azimuth angles on the plane as follows sin cos sin cos is the useful information of user At this point the irradiance angleuser can be determined by cos of the VCSEL towards kt and user can be determined by cos kt and the incidence anglecos where can be expressed as is the distance cos where is the distance vector determined according to the locations of the transmitter and user and respectively.
+Thus the optical channel between photodiode of user and the VCSEL is given by cos rect cos tr cos exp sin cos rect where is the gain of the photodiode and is the field of if or it equals .
+Transmitter and receiver We consider each optical AP as an array of VCSELs operating under eye safety regulations .
+Basically the VCSEL transmitter has Gaussian beam profile dictated by the DC bias current applied and its power distribution is determined based on the beam waist the wavelength and the distance through which the beam travels.
+In this context the beam radius of the VCSEL at the receiving plane located at distance is given by view where rect zero otherwise.
+As considered in the majority of the previous works on OWC we neglect the diffuse components of the optical channel considering the fact that the biggest portion of the optical power received is due to the line of sight LoS components .
+Moreover the spatial distribution of the intensity of the VCSEL over the transverse plane at distance can be expressed as tr exp .
+Eye safety The use of the VCSEL or any IR laser as transmitter in indoor environments might be harmful to the human eye where power constraint must be imposed to ensure that the transmit power of the VCSEL is safe at any position in the room.
+According to the maximum permissible exposure to the power of the laser is set as function of the wavelength and the exposure time.
+Therefore the exposure level at the most hazard potion in the room must be less than or equal to the maximum permissible exposure more details are in the appendix.
+At this point we limit the transmit power of the VCSEL to any value within the range min max where min is the minimum power to turn the VCSEL on and max is the maximum permissible power.
+It is worth Usually the number of photodiodes in such optical detectors must be at least equal to the number of the optical APs in the environment to guarantee the ability to provide linearly independent channel responses .
+We consider fixed value for Dc ensuring that the VCSEL transmitters work in the linear region.
+Note that enhancing the DC biasing current can be achieved through complex optimization problems which is not the scope of this work.
+Optical AP Optical AP Fig.
+An OWC use case where APs serving groups each group with users.
+The users of each group receive the same signal.
+mentioning that the power range corresponds to the maximum and minimum input currents for the VCSEL min max where the amplitude of the transmitted signal must be less than or equal to min Dc min max Dc .
+In this work each optical AP contains is the total transmit power of the AP ensuring that all theVCSELs and therefore min max where VCSELs transmit the same power which complies with the eye safety regulation as determined in the appendix.
+OVEL ATE PLITTING BASED NTERFERENCE ANAGEMENT CHEME The conventional RS scheme derived in is suitable for RF networks due to the large coverage area of the RF AP.
+However RS is subject to performance degradation in high density OWC networks in which high number of optical APs are deployed to expand the coverage and serve multiple active users simultaneously.
+In other words users in an OWC network experience severe ICI if the transmission among the optical APs is not coordinated properly.
+Therefore we design novel and general framework transmission scheme namely BIA RS transmission which smartly combines the features of both BIA and RS resulting in robust interference management scheme.
+Basically the BIA methodology is followed to design an outer precoder that coordinates the transmission among multiple APs turning ICI into useful information and allocates non orthogonal resources to users divided into multiple groups in way that guarantees enough dimensions for the users to measure inter group interference.
+Therefore parallel RS schemes can work simultaneously in multiple groups to manage intra group interference and maximize the performance of the network.
+It is worth mentioning that traditional BIA schemes have low performance in OWC networks as the size of the transmission block increases due to the requirements of the channel coherence time which is determined according to the number of APs and users .
+However the transmission block of BIA RS is given by the number of APs and groups and therefore its application relaxes such requirements.
+In this section we first report the design of the BIA RS scheme for use case and then the general case is considered to derive the sum rate of the network.
+Motivational example of BIA RS For illustrative purposes we first derive the mathematical expressions of the BIA RS scheme for toy OWC example that is composed of optical AP serving users forming groups each group with users as shown in Fig.
+the users of each group use the same outer precoding matrix such that the interference among the groups is aligned.
+Therefore the transmitted signal considering the application of RS within each group can be expressed as It is worth pointing out that these outer precoding matrices are given by and following the structure of the BIA transmission block as shown in Fig.
+Focussing on user belonging to group without loss of generality and omitting the received DC part to shorten the equation the received Dc where is the power of the common message intended to group is the unit norm precoding vector of the common message intended to group and denotes the common message intended to users and belonging to group .
+Moreover is the power allocated to the private message intended to user belonging to group is the unit norm precoding vector of the private message intended to user and is the data vector of the private messages intended to the user and of group .
+In this example the transmission from two transmitters to two groups must occur over predefined transmission block comprising three time slots in accordance to the BIA methodology as in where the users of each group switch their channel pattern over two time slots to receive information while devoting certain time slot to measure the interference received due to the transmission to the adjacent group.
+Therefore the BIA based outer precoding matrices for groups and denoted by and respectively can be expressed as signal can be expressed as hh rank consider an OWC system composed of optical APs serving users arranged into set of groups and each group contains users.
+The proposed BIA RS scheme has the ability to coordinate the transmission among optical APs and deliver interference free signals for the users in the network according the following criterion the methodology of BIA is used to create transmission block comprising number of alignment blocks allocated to each group by the whole set of the transmitters.
+In contrast to the conventional BIA schemes the number of alignment blocks allocated to each group is given by .
+and therefore total of alignment blocks are built for all the groups over the transmission block.
+To satisfy the rules of constructing these alignment blocks while guarantee the ability to measure inter group interference by the users belonging to each group the transmission block must comprise time slots.
+Once the construction of the transmission block is determined the BIA based outer precoding matrix of each group can be designed by arranging each alignment block into column in the precoding matrix and the rows corresponding to the time slots over which the transmission occurred are given by identity matrices.
+For instance in equation the precoding matrix contains identity matrices in the first and second rows corresponding to the first and second time slots that form the only alignment block allocated to group which is determined according to the number of transmitters and groups in that use case.
+It is worth mentioning that the outer precoding matrices for all the groups can be determined in this way following the structure of the BIA transmission block predefined at the transmitters.
+Considering that the users belonging to the group use the same outer precoding matrix the transmitted signal for the general case can be expressed as rank zz where col .
+It can be seen from equation that the desired information of user appears into full rank matrix while the interference caused by the transmission to the users belonging to group is received into one dimension .
+Thus the desired information is decodable after measuring and canceling inter group interference.
+Note that user receives the desired information over the first time slot polluted with interference and the second time slot which is an interference free time slot.
+In other words the first and second time slots form an alignment block over which the users of group receive information.
+As consequence user devotes the third time slot to measure and cancel the interference received over the first time slot at the cost of noise enhancement.
+Thus the received signal of user belonging to group after inter group interference cancellation can be written as .
+It can be easily seen that the received signal of user is free of inter group interference with an increase in noise.
+Interestingly and are linearly independent channel responses and therefore the information of user can be decoded after canceling intra group interference by applying the RS technique.
+In the message of user is split into common and private messages and .
+In this case user follows the same procedure of conventional RS to decode its private message by decoding first the common message while treating the private messages and as noise.
+After that the decoded common message is eliminated by applying SIC giving user the opportunity to decode its interference free private message.
+Note that user belonging to group follows the same procedure to decode the private message as well as the other users belonging to group .
+General framework of BIA RS We define the BIA RS transmission scheme as general framework that is applicable for different scenarios.
+Thus we Dc Note that col where is the total number of time slots that form the transmission block of BIA .
+is the inner precoding vector that contains the inner precoding matrices of the private messages intended to the users belonging to group and col contains the common messages transmitted to group during the entire transmission block where is the common message transmitted over certain alignment block .
+where col contains the private messages transmitted to user over all the alignment blocks allocated to group where is the private message transmitted over certain alignment block .
+For detailed mathematical explanation on the allocation of alignment blocks to multiple groups over the BIA transmission block we refer readers to .
+Note that power allocation in BIA RS transmission is addressed in the next section.
+The BIA based outer precoding matrix of each group gives the opportunity for users to measure and cancel the interference received due to serving other users belonging to adjacent group .
+At this point the users of each group are subject to intra group interference.
+Without loss of generality the received signal of user polluted by intra group interference can be written as where ab is the ratio of the alignment blocks allocated uniformly among the groups.
+For transmitters serving groups it is given by .
+Moreover is the covariance matrix that results from subtracting the information intended to groups.
+On the other hand the sum rate of the private messages intended to users belonging to each group can be expressed as ab log det .
+As result the overall sum rate of the proposed scheme is equal to BIA RS .
+OWER LLOCATION IN BIA RS TRANSMISSION The proposed BIA RS scheme eliminates ICI and inter group interference following the construction of the BIA transmission block.
+However the traditional BIA transmission block considers uniform power allocation among the groups which causes high power consumption if the users of certain group do not use their power fully.
+Besides the powers of the common and private messages must be determined in an optimal fashion to ensure the principles of RS.
+In this context we derive power allocation optimization problem for data rate maximization to efficiently use the power budget among the messages of BIA RS intended to the users belonging to different groups.
+Problem formulation Considering the number of groups and the common and private messages sent to each users the sum rate of the proposed BIA RS can be expressed as .
+intra group interference Following the conventional RS procedure in canceling intragroup interference user can decode its desired information at the cost of noise enhancement.
+However the proposed BIARS scheme results in low noise compared with traditional RS due to the fact that each user measures and cancels the private messages sent to users regardless of all other users in the network.
+We derive now the achievable sum rate of the BIA RS transmission scheme for the general case taking into account the distinct features of the optical signal and the optical power constraints.
+Focussing on the use of RS within each group the message of user is divided into common and private messages.
+These messages are decodable and user belonging to group decodes first the common message treating all the private messages as noise and therefore the SINR of the common message is upper bounded according to and can be expressed as .
+BIA RS where min eII max DC where is the Euler number.
+Note that the deriving input current to the VCSEL is DC max where min max .
+Hence .
+Subsequently user decodes its private message treating the private messages intended to other users belonging to group as noise.
+That is the SINR of the private message upper bounded according to is given by Note that and can be easily derived from equations and respectively.
+Note that each group is composed of unique set of users and therefore the overall data rate of the network can be maximized by ensuring higher sum rate within each group.
+In this context we formulate an optimization problem that maximizes the minimum sum rate of the users belonging to each group through controlling power allocation among the common and private messages as follows pp ww pp .
+sum min max min sum Considering the full procedure of the BIA RS scheme in managing interference among multiple groups in the network the sum rate of the common messages is given by ab log det where sum Kk .
+The optimization problem in is defined as max min fractional program under several constraints with particular structure.
+It is classified as concave convex fractional program that has high complexity .
+The first constraint guarantees that the sum rate of the users belonging to given group is higher than the minimum data rate min required to ensure high quality of service.
+The second constraint controls the total power allocated to the common and private messages intended to users which must be less than or equal to the maximum power dedicated to each group max to easy measure the interference caused by the transmission to the other groups in the network .
+The third constraint limits the power allocated to the private message intended to certain user where is the maximum power devoted to send each of the private messages in order to guarantee enough power for the common message needed to manage intra group interference .
+The last constraint defines the feasible region of the optimization problem as well as ensures that the total power consumed by groups is less than or equal to the maximum power consumption allowed in the network which is calculated according to our system model that guarantees eye safety.
+Sub optimal solution The optimization problem in can be solved using parametric approach where it can be transformed into convex optimization problem at given parameter value.
+Thus the new objective function can be written as pliers .
+Given that The Lagrangian function of considering other groups in the network can be written as min sum max min where considering as the total power consumed by group .
+Moreover min sum is non negative parameter where at its optimal value the power is allocated among the common and private messages intended to users maximizing the minimum sum rate of group .
+According to equation can be optimally determined under the constraints in equation through finding root of using Dinkelbach type algorithm.
+min sum where sum min max and are Lagrangian multipliers corresponding to the constraints in equation respectively.
+Therefore the optimal values of the power allocated to the private messages in the network can be equivalently found through maximizing in equation .
+However power allocationbased data rate maximization in RS transmission is complex task due to the fact that the powers of the common and private messages are coupled see equations and .
+In this context we consider sending the private messages to the users at the highest permissible power and therefore the interference term in the common data rate can be managed as constant decoupling and .
+Therefore according to the Karush Kuhn Tucker KKT conditions the partial derivatives and are defined as monotonically decreasing functions with respect to the power allocated to user belonging to group and to the power allocated to the common message received by all the users respecF tively.
+That is if the partial derivatives pk and the optimum powers and equal zero.
+Moreover if the partial derivatives pk equal one.
+Otherwise the optimum powers allocated to theand the optimum powers and common and private messages can be found as follows Optimality at and values At given values for and can be calculated for each user belonging to group assuming the other users served at as follows .
+While can be calculated for each group as follows PP .
+Constraints in .
+using Lagrangian multi Therefore equation can be modified taking into consideration the optimum values of the private and common messages from and .
+At this point the gradient projection method can be applied to solve the dual problem then updating the Lagrangian multipliers and as follows max where denotes the iteration of the gradient algorithm and .
+is projection on the positive orthant to take into account the fact that we have .
+Moreover and are sufficient small step sizes at given iteration that are taken in the direction of the negative gradient for the multipliers respectively.
+According to equation the Lagrangian multiplier works as message to ensure that the power allocated to the private message of user satisfies the maximum power allowed for each private message.
+While in equation works to ensure that the overall power allocated to the common and private messages intended to users satisfies the maximum power constraint of group .
+Note that at each iteration the multipliers and are updated until the optimal values and are found.
+Therefore for given value of if sum cannot be less PP .
+Similar to equations and the gradient projection method can be applied to obtain an updated value for the Lagrangian multiplier as follows sum min sum where is sufficiently small step size at given iteration .
+Note that the optimal value determines the optimal power values allocated to the common and privates messages intended to each users for given value .
+To find the optimal value according to the first constraint in sum where min sum .
+Let give the total number of the groups with sum and then using the KKT conditions the optimal value given that sum .
+than min sum .
+As consequence the op Optimality at and values Interestingly the multipliers and must also be updated to guarantee high quality of service for the users of each group where at their optimal values the power allocated to the private and common messages determined from equation and respectively at the optimal values of and must be modified to satisfy the first and second constraints in equation .
+First at given value of the optimal value of can be determined by applying the KKT conditions.
+That is timal value for any group not within the group set is obtained when and sum .
+Otherwise sum for any group with .
+The optimal value of must also be determined according to sum min where min sum .
+Therefore the optimum power value allocated to the private message intended to each user belonging to group can be modified according to where is sufficiently small step size.
+It is worth pointing out that the overall algorithm iterates over the power allocated to the common and private messages intended to each users until the optimal values and are determined which can significantly maximize the sum rate of the users belonging to each group with respect to power consumption.
+Finally the computational complexity of the overall algorithm can be determined according to the complexity of the dual problem.
+Therefore considering the implementation of the gradient method the computational complexity is given by where is the total number of the iterations.
+where and .
+Moreover the optimum power value where .
+Moreover the optimum power value allocated to the common message intended to the users belonging to group can be modified according to TABLE IMULATION ARAMETERS It is worth mentioning that the traditional BIA RS or NOMA scheme employs fixed power allocation under the methodology of MUI management for each scheme.
+Moreover Baselines and are schemes proposed in the next section where Baseline employs uniform power allocation among groups and Baseline employs the rate maximization based power allocation formulated in this section with computational complexity given by eg where are users assigned to each optical AP and eg are users located at the edges of the cells.
+PERFORMANCE EVALUATION In an indoor environment with dimensions optical APs are deployed on the ceiling where each optical AP is an array of VCSELs.
+The transmit power of the VCSEL is set to mW which is determined according to the so called divergence angle ln where is defined as the angle for full width at half maximum intensity points.
+On communication floor located at distance from the ceiling users are distributed randomly where each user is equipped with an optical detector consisting of photodiodes which has the ability to provide set of linearly independent channel responses and guarantee connectivity to almost all the optical APs in the room .
+All other simulation parameters are listed in Table .
+Interestingly two baseline RS schemes are designed taking into account the most common strategies investigated in the literature to test the effectiveness of the proposed BIA RS scheme and the formulated power allocation problem.
+The baseline schemes work as follows Iterations Fig.
+The sum rate of the proposed BIA RS scheme after power allocation under different constraints.
+SNR dB and .
+Baseline The CU has information on the distribution of the users.
+Therefore it can assign each user located at the center of cell to the respective optical AP while the users located at the edges of the cells are cooperatively served by all the optical APs considering the implementation of CoMP detailed mathematical expressions are presented in .
+Note that Baseline cancels ICI at the edge users while the users assigned to their corresponding optical APs might experience ICI from the adjacent optical APs.
+Moreover MUI within the coverage area of each optical AP is managed using RS.
+For power allocation the optimization problem formulated in Section IV can be easily rewritten in the context of maximizing the minimum sum rate within the coverage of each optical AP in order to conduct fair comparison with the proposed BIA RS scheme.
+Baseline The same strategy of the proposed BIARS transmission is applied.
+However uniform power allocation approach is implemented among the messages intended to all the groups to avoid complexity .
+The power allocated to certain group is determined by max where max .
+More where max .
+the performance of the proposed BIA RS scheme is shown against set of iterations after performing the optimization problem of power allocation.
+It can be seen that the sum rate of the proposed scheme can be enhanced considerably after maximizing the minimum sum rate of the users belonging to each group where the power budget is utilized efficiently compared to simply dividing the power among the common and private messages intended to the users regardless of their requirements as in Baseline .
+The figure further shows that the reformulation of the optimization problem using four Lagrangian multipliers provides solutions close to the optimal at low complexity.
+Specifically the optimization problem is solved using the multipliers and in the red curve and therefore it can be seen that the sum rate is around bits Hz compared to slightly above bits Hz achieved from solving the main power allocation problem.
+without the constraints min sum and sum min .
+On the other hand when the overall algorithm iterates over the four multipliers and in the green curve significant solution is provided close to the optimal one.
+This solution is considered for the rest of the results due to its practicality in terms of complexity.
+over the power allocated to the common message is determined according to while the power allocated to each private message is max .
+It is worth mentioning that Baseline ignores the constraint that ensures high quality of service resulting in inefficient use of the power budget.
+The sum rate of the proposed BIA RS scheme versus SNR compared with benchmark schemes.
+The sum rate of the proposed BIA RS scheme is shown in Fig.
+against range of SNR values to demonstrate its superiority compared to benchmarking schemes that work with different interference management strategies.
+It is shown that the proposed BIA RS scheme sub optimal solution provides sum rates close to the optimal solution for beyond see Fig.
+and higher than other transmission schemes at different SNR values.
+Compared to Baselines and the proposed BIA RS scheme coordinates the transmission among all the optical APs determining the outer precoding matrices of the groups and it allocates the power budget to ensure high quality of service at low power consumption.
+The application of Baseline allocates fixed power to each message without considering rate maximization while in Baseline users assigned to optical APs based on their locations experience high ICI from the neighboring optical APs.
+Among RS NOMA and BIA RS implemented within the coverage area of each optical AP provides high sum rates as the SNR increases due to allocate fraction of the power to the common message that gives the users the opportunity to cancel MUI however the performance of traditional RS is subject to ICI and significant noise enhancement.
+the number of optical APs and users determines the length of the transmission block and each user must subtract the information transmitted to users.
+Therefore the sum rate of the users using BIA slightly increases with the increase of SNR.
+high residual noise resulting from SIC and the high interference received from the adjacent APs.
+From now on we focus our attention on RS based transmission to understand the proposed schemes.
+the performance of the proposed BIA RS scheme is depicted against different numbers of users compared to the counterpart schemes.
+It can been seen that the sum rate of the network increases with the number of users regardless of the transmission scheme implemented for interference management since it represents the aggregate data rate determined from the sum of the user data rates.
+The proposed BIA RS scheme is more suitable for the OWC network as the number of users increases providing higher sum rates in all the sce Number of users Fig.
+The sum rate of the proposed BIA RS scheme versus users compared with benchmark schemes.
+Blockage probability Fig.
+Sum rates against blockage probability.
+narios considered due to the fact that full coordination among the optical APs is achieved where the users receive useful information from the neighboring optical APs.
+It is worth mentioning that the overall power allocation algorithm further enhances the performance of the proposed BIA RS scheme compared to the fixed power allocation method implemented in Baseline .
+Despite the implementation of the power allocation algorithm in Baseline each user receives low data rate limited because of relatively high ICI received at the users assigned to each optical APs considering the characteristics of the transmitters used.
+The traditional RS proposed in shows low performance compared to the other schemes due to the use of fixed power allocation among the messages sent by each optical APs as well as the high ICI generated among the optical APs.
+shows the sum rate of the network versus blockage probability.
+The blockage of the LoS link in OWC can be easily caused by any object in the room.
+It is shown that the sum rate decreases considerably as the blockage probability increases where each user receives low channel gain.
+However the proposed BIA RS scheme is robust compared to the other schemes considered due to the fact that each user receives useful information from the whole set of the optical APs and that the power is allocated to maximize the minimum sum rate of each group.
+Note that if certain user receives low channel gain more power might be allocated to meet the requirements of the minimum sum rate.
+In our network blocked users might SNR dB Fig.
+BER for PAM Modulation.
+WiFi depending on the transmission scheme implemented.
+However it is beyond the scope of this paper.
+To evaluate the BER of the proposed BIA RS scheme multi level ary pulse amplitude modulation PAM is considered where the mean of the transmitted signal is equal to the current which ensures the linear response of the optical transmitter.
+BER is plotted against range of SNR values dB considering different transmission schemes.
+It can be seen that the proposed BIA RS is superior compared to Baselines and RS and BIA at different SNR values.
+Interestingly the implementation of BIA to coordinate the transmission among the optical APs achieves BER value less than at dB and dB SNRs with and without performing the power allocation algorithm respectively.
+On the other hand Baseline RS and BIA achieve BER values less than less than and respectively at dB SNR.
+This is due to the fact that Baseline does not cancel ICI for all the users and all the users in RS experience high ICI from the neighboring cells in addition to the fixed power allocation approach among the common and private messages.
+Moreover BIA suffers noise enhancement due to the high number of users.
+To further test the performance of the proposed BIA RS scheme the energy efficiency of the network which is one of the most important metrics in wireless communications is depicted in Fig.
+against an extremely high number of users .
+It can be seen that the energy efficiency of the network decreases as the number of users increases up to users due to the fact that more power is consumed to support such high number of users.
+Interestingly the proposed BIARS scheme is more energy efficient than the benchmarking schemes for all the scenarios considered.
+It is expected as the strategy of the proposed BIA RS scheme is more suitable for dense OWC networks and the power allocation algorithm distributes the power efficiently among the messages intended to all the users resulting in high aggregate data rates as proven in the previous results.
+Baseline has higher energy efficiency compared to Baseline RS and BIA since it uses the same methodology as the proposed BIA RS scheme in coordinating the transmission and managing the interference.
+Number of users Fig.
+Energy efficiency of the proposed BIA RS scheme versus users.
+ONCLUSIONS In this work novel RS based transmission scheme is proposed in an OWC network to serve multiple users simultaneously maximizing the spectral efficiency of the network.
+We first derive the BIA RS scheme to achieve three essential points full coordination among the optical APs ii allocate non orthogonal resource to multiple groups of users with guarantee of inter group interference management iii enabling parallel RS schemes to work simultaneously in the groups to manage MUI.
+After that power allocation optimization problem is formulated to maximize the minimum sum rate within each group through finding the optimum power values allocated to the groups and to the common and private messages intended to the users belonging to each group.
+The optimization problem is reformulated via Lagrangian multipliers to obtain sub optimal solutions at low complexity.
+The results show that the proposed BIA RS scheme achieves high performance in terms of sum rate BER and energy efficiency compared to BIA NOMA RS and two baselines schemes derived according to the majority of the RS work in the literature.
+For future directions the application of BIA RS in very dense OWC network might be considered at the cost of high complexity to determine the precoding matrices of the groups from the whole set of optical APs and to manage the resources of the network.
+The strategy of BIA RS can be applied within each amorphous cell instead of blindly forming large scale single optical cell in the network.
+Such scenarios lead to the formulation of optimization problems with different contexts including load balancing handover resource management etc.
+PPENDIX We denote the maximum permissible exposure as max where is the exposure duration.
+In max is determined for different wavelengths.
+At this point the level of exposure to certain wavelength at the most hazard position can be determined by rdr tr exp rdr .
+Dobre Rate splitting multiple access Unifying NOMA and SDMA in MISO VLC channels IEEE Open Journal of Vehicular Technology vol.
+El Gorashi and .
+Elmirghani Rate splitting in vcsel based optical wireless networks in th Interna tional Conference on Smart and Sustainable Technologies SpliTech pp.
+Optimizing rate splitting in laser based optical wireless networks in ICC workshop IEEE International Conference on Communications pp.
+Zhang One layer rate splitting multiple access with benefits over power domain noma in indoor multicell visible light communication networks in IEEE International Conference on Communications Workshops ICC Workshops pp.
+Tsonev and .
+Haas Joint transmission in indoor visible light communication downlink cellular networks in IEEE Globecom Workshops GC Wkshps Dec pp.
+He .
+Yin Energy efficiency optimization for rate splitting multiple access based indoor visible light communication networks IEEE Journal on Selected Areas in Commu nications vol.
+Jafar Aiming perfectly in the darkblind interference alignment through staggered antenna switching IEEE Transactions on Signal Processing vol.
+Vandendorpe Aligning the light without channel state information for visible light communications IEEE Journal on Selected Areas in Communications vol.
+Morales Cespedes and .
+Garcia Armada Usercentric blind interference alignment design for visible light communications IEEE Access vol.
+Load balancing in hybrid VLC and RF networks based on blind interference alignment IEEE Access vol.
+Elmirghani User centric cell formation for blind interference alignment in optical wireless networks in ICC IEEE International Conference on Communications pp.
+Dobre and .
+Garcia Armad Semiblind interference aligned noma for downlink mu miso systems IEEE Transactions on Communications vol.
+Alouini On the capacity of the intensity modulation direct detection optical broadcast channel IEEE Transactions on Wireless Communications vol.
+Schaible Fractional Programming Erasmus Research Institute of Management ERIM Tech.
+Haas and .
+Hanzo Energy efficient visible light communications relying on amorphous cells IEEE Journal on Selected Areas in Communications vol.
+Crouzeix and .
+Ferland Algorithms for generalized fractional programming Math.
+Serpedin and .
+Qaraqe Uplink decentralized joint bandwidth and power allocation for energy efficient operation in heterogeneous wireless medium IEEE Transactions on Communications vol.
+Garcia Armad and .
+Elmirghani Resource allocation in user centric optical wireless cellular networks based on blind interference alignment Journal of Lightwave Technology vol.
+Vandenberghe Convex optimization in Cambridge University Press .
+tr exp where is the hazard distance and is the aperture diameter of the cornea.
+Interestingly if max it means that the transmit power of the VCSEL is safe regardless of the position of the user otherwise max causing damage to the human eye.
+Therefore the transmit power of the VCSEL tr must be less or equal to the maximum permissible transmit power determined according to max exp .
+Koonen Indoor optical wireless systems Technology trends and applications Journal of Lightwave Technology vol.
+Elmirghani and .
+Ian Optical wireless communication philosophical Transactions of the Royal Society Mathematical Phys ical and Engineering Sciences vol.
+Hu and .
+Mohapatra Visible light communication networking and sensing survey potential and challenges IEEE Communications Surveys Tutorials vol.
+Li and .
+Richardson Visible light communication opportunities challenges and the path to market IEEE Communications Magazine vol.
+White .
+Penty .
+Haas and .
+Safar Safety analysis for laser based optical wireless communications tutoria arXiv .
+Elmirghani Resoures allocation in laser based optical wireless networks in GLOBECOM IEEE Global Communications Con ference pp.
+and .
+Towards terabit lifi networking in Proceedings of the th International Conference on Pho tonics Optics and Laser Technology OWC SP INSTICC.
+SciTePress pp.
+Rowell and .
+Uysal Non orthogonal multiple access noma for indoor visible light communications in th International Workshop on Optical Wireless Communications IWOW pp.
+Wu and .
+Haas Performance evaluation of non orthogonal multiple access in visible light communication IEEE Transactions on Communications vol.
+Dai and .
+Rassouli Rate splitting for mimo wireless networks promising phy layer strategy for lte evolution IEEE Communications Magazine vol.
+Yi Degrees of freedom of time correlated miso broadcast channel with delayed csit IEEE Transactions on Information Theory vol.
+Joudeh and .
+Clerckx Robust transmission in downlink multiuser miso systems rate splitting approach IEEE Transactions on Signal Processing vol.
+Clerckx .
+Caire rate splitting strategy for massive mimo with imperfect csit IEEE Transactions on Wireless Communications vol.
+Clerckx Miso networks with imperfect csit topological rate splitting approach IEEE Transactions on Communications vol.

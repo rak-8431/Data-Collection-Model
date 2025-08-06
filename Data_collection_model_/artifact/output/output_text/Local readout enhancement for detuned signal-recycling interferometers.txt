@@ -1,0 +1,273 @@
+Local readout enhancement for detuned signal recycling interferometers Henning Rehbein Helge uller Ebhardt Kentaro Somiya Chao Li Roman Schnabel Karsten Danzmann and Yanbei Chen Max Planck Institut ur Gravitationsphysik Albert Einstein Institut ur Gravitationsphysik Leibniz Universitat Hannover Callinstr.
+Hannover Germany Max Planck Institut ur Gravitationsphysik Albert Einstein Institut Am uhlenberg Potsdam Germany California Institute of Technology Pasadena CA USA Dated October High power detuned signal recycling interferometers currently planned for second generation interferometric gravitational wave detectors for example Advanced LIGO are characterized by two resonances in the detection band an optical resonance and an optomechanical resonance which is upshifted from the suspension pendulum frequency due to the so called optical spring effect.
+The detector sensitivity is enhanced around these two resonances.
+However at frequencies below the optomechanical resonance frequency the sensitivity of such interferometers is significantly lower than non optical spring configurations with comparable circulating power such drawback can also compromise high frequency sensitivity when an optimization is performed on the overall sensitivity of the interferometer to class of sources.
+In this paper we clarify the reason of such low sensitivity and propose way to fix this problem.
+Motivated by the optical bar scheme of Braginsky Gorodetsky and Khalili we propose to add local readout scheme which measures the motion of the arm cavity front mirror which at low frequencies moves together with the arm cavity end mirror under the influence of gravitational waves.
+This scheme improves the low frequency quantum noise limited sensitivity of optical spring interferometers significantly and can be considered as incorporation of the optical bar scheme into currently planned second generation interferometers.
+On the other hand it can be regarded as an extension of the optical bar scheme.
+Taking compact binary inspiral signals as an example we illustrate how this scheme can be used to improve the sensitivity of the planned Advanced LIGO interferometer in various scenarios using realistic classical noise budget.
+We also discuss how this scheme can be implemented in Advanced LIGO with relative ease.
+PACS numbers .
+INTRODUCTION First generation laser interferometric gravitationalwave GW detectors LIGO VIRGO GEO and TAMA are reaching design sensitivities.
+These interferometers are usually Michelson interferometers with Fabry Perot cavities in the arms with power recycling PR at the laser input port with the exception of GEO which uses dual recycling and operating close to the dark port condition.
+In order to have flexible sensitivity to specific astrophysical sources and for other technical reasons such as lowering power at the beam splitter BS secondgeneration interferometers such as Advanced LIGO plan to use the so called signal recycling SR configuration in which an additional mirror is placed at the dark port of Fabry Perot Michelson interferometer modifying the optical resonant structure of the interferometer.
+The adjustment of the location and reflectivity of the signal recycling mirror varies the optical resonance frequency and bandwidth respectively.
+Near the optical resonance sensitivity to GWs is improved.
+When the signal recycling cavity the cavity formed by the input test mass mirrors and the signal recycling mirror is neither resonant nor anti resonant with respect to the carrier frequency the optical configuration is called detuned signal recycling.
+In these detuned configurations the optical resonance of the interferometer is away from the carrier frequency creating peak sensitivity to GWs away from DC.
+Schematic plot of power and signal recycled Michelson interferometer with arm cavities and double readout.
+The added local readout sensing the ITM is realized by secondary laser which does not resonate in the arm cavities.
+As demonstrated theoretically by Buonanno and Chen and experimentally by Somiya et al.
+detuned signal recycling also makes the power inside the interferometer depend on the motion of the mirrors creating an optical spring and can shift the eigenfrequency of the test masses from the pen dulum frequency Hz up to the detection band.
+The optical spring helps to improve the interferometer response to GWs around the optomechanical resonant frequency even allowing the interferometer to surpass the free mass Standard Quantum Limit SQL.
+However the quantum noise limited sensitivity of optical spring interferometers at frequencies below the optomechanical resonant frequency is dramatically lower than the one of non optical spring interferometers.
+Such limitation in sensitivity is caused by the optical spring which rigidly connects the front and the end mirror of the arm cavities at frequencies below the optomechanical resonance.
+The general principle underlying this effect has already been explained in the works of Braginsky Gorodetsky and Khalili namely in their proposal of the optical bar detection scheme .
+In order to understand this more conveniently we need to use the local inertial frame of the BS in which the effect of GWs can be described completely as tidal force field which induces forces only on the end test mass mirrors ETMs but not on the input test mass mirrors ITMs.
+We make the approximation that the ITMs and the BS are co located.
+In this frame the propagation of the light is unaffected by GWs.
+Remember that the optical spring connects the ITM and the ETM.
+At frequencies substantially below the optomechanical resonance the optical spring behaves like rigid optical bar connecting the ITM and the ETM of each arm rigidly.
+It is then easy to understand that the carrier light which senses the change in arm cavity length or the difference in ITM and ETM motion cannot be used to measure GW efficiently at these frequencies.
+On the other hand since the ITM and the ETM are rigidly connected they both move in the local inertial frame of the BS by the amount the ETM would have moved if there were no optical spring present assuming ITM and ETM to have equal masses.
+To illustrate this situation assume that low frequency GW with amplitude is incident from right above our detector with arm length then in the local inertial frame of the BS the motion of the ETM of non optical spring interferometer would be Lh the motion of ITM and ETM of an optical spring interferometer below resonance will be both Lh .
+For this reason if one also measures the local motion of the ITM using an additional local readout scheme one can recover low frequency sensitivity dramatically.
+Note that as viewed by the local meter the ITM has an effective mass that is equal to the total mass of the ITM and the ETM.
+If one applies local readout scheme to the ETM the same sensitivity recovery is possible since the ETM also moves with respect to free co located mirror by Lh .
+Braginsky Gorodetsky and Khalili proposed an optical bar detection scheme in which only the local motion of the ITM is measured .
+In this sense what we are proposing can be considered as directly incorporating the optical bar scheme into currently planned secondgeneration interferometers.
+Local readout schemes have also been proposed for in terferometers without optical spring with different motivation.
+In those interferometers the motion of mirrors with respect to their local inertial frames are caused by radiation pressure noise if we only consider signal and quantum noise sources results of local readout schemes can thus be used to cancel radiation pressure noise and improve low frequency sensitivity .
+Furthermore such schemes are able to cancel parts of the classical noise.
+Our treatment here can also be viewed as generalization of these schemes because by setting detuning in our treatment to zero will recover their results.
+From an astrophysical point of view the addition of the local readout scheme which broadens the detection band will allow the interferometer to search for multiple sources simultaneously as well as to examine wider frequency range of the same source.
+As an example we will explore how the increase in detection bandwidth can allow us to detect more efficiently the population of compact binary objects with broad range of masses and hence signal frequency band.
+In order to construct the local meter we consider scheme where second carrier is injected into the bright port which does not enter the arm cavities but instead senses the location of the ITMs as shown in Fig.
+An alternative strategy would be attaching auxiliary interferometers at the ETMs.
+These two strategies are quite equivalent in the ideal situation but differ from each other in terms of difficulty in implementation in terms of quantum noise and in terms of technical noise sources such as laser noise as we will discuss in some more details.
+This paper is organized as follows.
+In Sec.
+II we study the dynamics sensing and control of our double readout interferometer.
+In Sec.
+II we write down and solve the joint Heisenberg equations of motion of test masses beam splitter and optical fields in Sec.
+II we evaluate the optimal combined GW sensitivity of the two readout channels in Sec.
+II we prove that the use of control schemes do not affect this sensitivity.
+In Sec.
+IV we show the benefit which the local readout scheme will provide for the detection of intermediate mass black holes using realistic Advanced LIGO noise budget.
+In Sec.
+IV we consider practical issues for possible implementation in Advanced LIGO.
+In Sec.
+we summarize our main con clusions.
+Equations of motion Let us consider configuration where the ITMs motion of signal and power recycled Michelson interferometer with arm cavities is locally sensed by small interferometer which has the ITMs as its end mirrors cf.
+This is realized by injecting second carrier into the bright port which does not resonate in the arms preferably anti resonant.
+Because the frequency and the polarization of the second carrier is are dif ferent from that of the first we effectively obtain two interferometers in one scheme where parameters such as detuning and mirror reflectivities for each interferometer can be chosen independently input vacuum fluctuations associated with the two lasers are also independent.
+Throughout this paper we will assume the GW with amplitude as incident from right above the interferometer with polarization that maximizes the response of our shaped Michelson interferometers.
+opposite in the two arms of the input mirrors ITM and the end mirrors ETM respectively as well as for the BS motion normal to its reflective surface BS and for the two measurement outputs ITM xx ETM ITM BS ITM ETM xx ETM ITM ETM BS xx BS ITM BS BP BS sin cos sin cos ETM ITM sin cos sin cos ITM BS .
+Note that ITM and ETM account for the differential motion between two mirrors while BS describes the motion of single mirror with an angle of degree.
+This explains the factor of in front of the BS motion.
+The out going fields at the dark port belonging to the two different carriers are each sensed by homodyne detection such that the measurement outputs are certain combination of amplitude and phase quadratures described by the phases .
+Note that we have labeled all quantities with superscripts and for the large scale interferometer and the local meter the small interferometer formed by the BS and the ITMs respectively.
+The operators and BP describe the radiation pressure forces which would act on fixed mirrors caused by the incoming vacuum fields at the dark port and the laser light fluctuations from the bright port respectively.
+The operators account for the shot noise in case of fixed mirrors.
+Each optical component is subject to classical noise generated by the corresponding operator and has its own mechanical susceptibility xx .
+The susceptibilities describe the optical springs and the transfor mation of the mirror motion into the two outputs.
+In the following we will present all these quantities more detailed while all appearing parameters are summarized in Tab.
+The free radiation pressure force and the free shot noise in each of the two interferometers are given by where mL has units of frequency cube.
+Note that refers to the circulating power in each arm respectively.
+Here and are the amplitude and phase quadrature operators of the incoming vacuum fields at the dark port associated with the first and second carrier field respectively.
+The susceptibilities are given by where the free optical resonant frequency of the largescale interferometer at is determined by SR sin SR cos SR cos .
+As already mentioned the second carrier does not resonate in the arm cavities and therefore the local meter xx BS xx mh is just equivalent to interferometer configuration without cavities in the arms.
+Thus in Eq.
+we only take into account the forces on the BS due to field fluctuations around the second carrier in the same way as in Ref.
+the first two terms in the bracket on the right hand side of Eq.
+are due to dark port fluctuations around the second carrier while the third and fourth term given by Symbol physical meaning value single mirror mass kg BS beam splitter mass kg laser wavelength of st carrier nm circulating power of st carrier .
+MW large scale interferometer arm length km PR power recycling mirror reflectivity BP mh PR power recycling mirror reflectivity detuning phase for st carrier .
+SR signal recycling mirror reflectivity BP mL PR are forces due to bright port fluctuations where are the amplitude quadrature of fluctuations around the first and second carrier at the input port.
+Forces due to fluctuations around the first carrier are usually negligible because the intensity of the first carrier at the beam splitter is lower than that of the second carrier in addition fluctuations associated with the first carrier also do not build up as much as those associated with the second carrier both in common and in differential mode.
+In Eq.
+we make the approximation that the first carrier only senses the cavity length ETM ITM ignoring the slight difference between its sensitivities to ITM and ETM as well as motion of the BS.
+In Eq.
+the second carrier only senses the ITM and BS motions since it does not enter the arm cavities.
+The operators ITM and BS model the classical noise at ITM ETM and BS respectively.
+We assume that they are uncorrelated but all have the same spectrum namely one fourth of the classical noise spectrum generally expected for the differential mode of motion.
+By using the following only non vanishing correlation functions sym ij kl sym kl ITM sym cl ETM sym cl BS sym cl we obtain the single sided noise spectral densities.
+Here is the spectrum of technical input laser noise while cl characterizes the spectrum of all the other classical noise sources.
+In further calculations we will as sume amplitude laser noise to be white and ten times in power above shot noise level.
+For other classical noise sources we use the current noise budget of Advanced LIGO as given in Bench contributions such as suspension thermal noise seismic noise thermal fluctuations in the coating and gravity gradient noise are presented in Fig.
+Note that we can obtain two input output relations from the equation of motions in Eq.
+and write SR signal recycling mirror reflectivity cavity half bandwidth for st carrier Hz detection angle for st carrier .
+laser wavelength of nd carrier nm circulating power of nd carrier .
+kW local meter arm length detuning for nd carrier Hz cavity half bandwidth for nd carrier kHz detection angle for nd carrier TABLE Technical data and parameter values for large scale interferometer and local meter used throughout the calculations.
+Note that we have defined SR with respect to the first carrier while the local meter requires different reflectivity in order to achieve the bandwidth .
+them in the following compact form where ITM ETM BS and denotes transposed.
+the GW strain into the output channels.
+Combined sensitivity Now we seek for linear combination of the two output channels and which has optimal sensitivity to gravitational waves.
+In this optimization we only consider the signal referred noise spectral density of with cl and overall optimization to broadband source is performed.
+The underlying effect is that the sensitivity of the largescale interferometer can be shifted to higher frequencies by choosing its detection angle to be closer to the phase quadrature while the local meter helps to maintain sensitivity at low frequencies.
+This will be studied more carefully in Sec.
+Control As it has been shown in Refs.
+the optical spring introduces an instability which must be stabilized using feedback control system.
+In single readout systems it is easy to show that such control system does not give rise to any fundamental change in our GW sensitivity intuitively because signal and noise are fed back with the same proportion onto the test masses.
+Our double readout system is more complex but the same intuition still applies.
+If we denote ITM ETM BS and the Eqs.
+can be written schematically as .
+Here matrix describes mirror dyanmics matrix describes how the noise sources in are applied as forces onto the mirrors vector describes how GW signal directly influences the mirrors describes how the output channels sense the various motions describes sensing noise in and finally describes the feedback.
+Solving Eqs.
+and jointly we obtain HD HB HCh where we have defined .
+In Eq.
+the only dependence of on the control system is through which only appears in the first factor on the righthand side.
+The optimal sensitivity which is obtained by maximizing signal referred noise spectrum of is then clearly invariant with respect to changes in .
+Matched filtering signal to noise ratio To quantify the astrophysical merit of various configurations we will calculate the improvement in the matched filtering signal to noise ratio SNR or the detectable distance for given threshold SNR respectively for inspiral waves from compact binary systems.
+For known waveform in the frequency domain the optimal SNR achievable by correlating the data with where stands for dimensional identity matrix.
+One way of obtaining the minimum noise is to impose the constraint that the value of the denominator always remains unity and minimize the numerator under this constraint.
+Note that an overall rescaling of the vector does not affect .
+The resulting minimum noise is one over the bigger eigenvalue of the by matrix with the corresponding eigenvector providing the optimal filters .
+We now illustrate the local readout scheme using the following configuration the parameters are given in Tab.
+as well as phase quadrature readout signal recycling cavity detuning phase .
+and power kW of the first carrier are used.
+we plot the individual signal and noise transfer functions of the first and second carriers for the configuration with kW.
+As we can see from these plots the first carrier mainly senses frequencies above the optical spring resonance with signal transfer function suppressed at lower frequencies by the optical spring the second carrier offers complementary sensitivity for frequencies below the optical spring resonance when the ITM is dragged together with the ETM by the optical spring.
+As consequence as we see in the left panel of Fig.
+at frequencies above the optical spring resonance the optimal combination depends mostly on the first readout while at frequencies below the optical spring resonance the optimal combination depends mostly on the second readout.
+Noise curves with optimal filters are plotted for different powers of the second carrier kW and kW in the right panel of Fig.
+where only quantum noise is taken into account.
+This plot illustrates that the local readout scheme can directly improve the sensitivity only below the optomechanical resonance frequency.
+It turns out that kW in each arm of the local meter already gives remarkable increase in sensitivity.
+In the following studies we fix kW.
+One could imagine that the combination of signalrecycled Michelson interferometer with local readout may indirectly help improving the sensitivity at high frequencies or increasing the detection bandwidth once an Hz FIG.
+Example for the signal left panel and noise right panel transfer functions in signal recycled Michelson interferometer with two carriers and double readout for configuration with the parameters as given in Tab.
+and kW.
+Left panel filter functions and for the same configuration as in Fig.
+Here each filter function is rescaled such that it gives the percentage of how much GW strain it feeds into the combined output.
+Right panel quantum noise curves for our proposed scheme with different powers of nd carrier.
+Again phase quadrature readout signal recycling cavity detuning phase .
+and power kW of st carrier are used.
+known template is df source to the detector.
+Here the amplitude is the one where rms average over all directions is already taken into account.
+There is an upper cutoff frequency max in Eq.
+beyond which the systems undergoes transition from adiabatic inspiral into non adiabatic merger and Eq.
+is no longer valid approximation.
+This frequency is usually taken to be the GW frequency at the last stable circular orbit given for test mass in Schwarzschild space time with mass where is the single sided noise spectral density.
+with and where and are the reduced total and single masses of the binary and is the distance from the lower cut off frequency min should also be applied to the integration in Eq.
+below which it is no longer possible to treat the system as stationary.
+Considering binaries of averaged orienta Hz FIG.
+Noise curves for the scheme with local readout power of nd carrier fixed to kW and without local readout both optimized for binary systems with total mass upper left upper right and lower.
+Special parameters used for optimizations are given in Tab.
+II and all others in Tab.
+Here classical noise grey lines is included.
+Single contributions of the classical noise are labeled according to their appearance suspension thermal noise results from the fluctuations in the suspension system seismic noise is due to motion of the ground thermal fluctuations in the coating dominates the one in the substrate gravity gradient noise accounts for time changing Newtonian gravitational forces.
+tion the observable distance for given SNR reaches max min max df min .
+power detuning and detection angle in such way that the SNR of the signal recycled interferometer without local readout is maximized for the total mass of given binary system in Tab.
+When we optimize our scheme we maximize the SNR varying the same set of parameters of the large scale interferometer cf.
+detecting the phase quadrature.
+Such prescription is justified because local meter with such short arm length low power and finesse as we have chosen is mostly dominated simply by shot noise.
+If we compare the two schemes with and without an added local meter at the binary mass they are optimized for we find moderate improvement in event rates cf.
+The improvement increases for higher binary masses since our scheme helps to enhance sensitivity mainly at low frequencies.
+Such moderate improvement has been limited mainly due to low frequency classical noise.
+Improvement in the event rate The tools reviewed in the previous subsection enable us to optimize specific interferometer configuration for given binary inspirals by maximizing its SNR with respect to certain interferometer parameters.
+Note that we now take also classical noise into account as it is indicated by the grey lines in Fig.
+binary system with .
+We then vary the optical optimization parameters local meter optimization parameters local meter improvement in kW in radian in radian in kW in radian in radian in event rate TABLE II Parameters used when optimizing our proposed double readout scheme and the usual Advanced LIGO like configuration each for different binary systems.
+Last column gives the improvement in the event rate for our proposed scheme compared to the usual scheme both optimized for the given equally distributed total binary mass.
+Reasonable errors in and may decrease the event rate but not more than .
+binary total mass can reside in range whose signals extend to different frequency bands.
+We need to investigate how good configuration optimized for particular system with total mass would perform for other possible masses in .
+In this paper we consider with maximum mass determined by the condition max min .
+we show the improvements in event rates with respect to Advanced LIGO baseline optimized for NS binaries obtainable by Advanced LIGO configurations solid lines and double readout configurations dashed lines for binaries with when the configurations are optimized specifically for black dark gray and light gray.
+we show the corresponding noise spectral densities of these configurations together with classical noise.
+Figures and provides us with at least two possible applications of the double readout scheme.
+Detector with broader frequency band.
+The sensitivity of the double readout configuration optimized for systems solid curve on the upper left panel of Fig.
+is broader in band and globally better than the baseline design of Advanced LIGO dashed curve in the same figure particularly at higher frequencies this demonstrates that when an overall optimization is performed the local readout can indirectly improve sensitivity at higher frequencies.
+Although Fig.
+solid curve does not show significant increase in binary event rates this configuration is potentially interesting for detecting other sources above Hz for example pulsars and Low Mass ray Binaries.
+Detector for intermediate mass black hole binaries.
+The double readout configuration optimized for systems dark gray curve in Fig.
+has the same sensitivity to low mass binary systems as Advanced LIGO baseline up to while improving event rates for by factors of .
+This allows us to build detector sensitive to the more speculative yet in some sense astrophysically more interest ing intermediate mass black hole binaries without sacrificing sensitivity at low mass systems which are more certain to exist.
+As we see from dashed curves in Fig.
+such broad improvement simultaneously for systems with different total masses is not achievable by single readout Advanced LIGO like configurations.
+It is also interesting to note that this configuration only requires circulating power of kW in the arms.
+The improvement in event rate increases significantly for higher binary masses cf.
+gray curve in Fig.
+optimized for since the local meter helps to enhance sensitivity mainly at low frequencies.
+But if we optimize for such high masses the sensitivity for lower masses cannot keep up with Advanced LIGO.
+It turns out that our scheme even improves sensitivity in the low frequency regime when sensitivity is dominated by classical noise as can be seen in Fig.
+since for high binary masses the dashed curves meet at factor of below the solid curves.
+We explain this factor in the Appendix.
+IMPLEMENTATION ISSUES In this section we discuss the possibility of implementing this technique explicitly in the Advanced LIGO detector.
+In fact the so called central Michelson degree of freedom in the detector already to be measured to keep the signal extraction port of the interferometer in dark fringe is exactly what our local readout scheme proposes to measure.
+However sensitivity of the current Michelson control signal must be improved dramatically in order to be turned into our regime.
+We note that more precise measurement of this Michelson degree of freedom also helps to decrease control loop noise which is shot noise imposed on the control signal coupling to the main signal due to unavoidable imbalances .
+Optical Power.
+In the baseline design pair of radio frequency RF sidebands created around the main carrier frequency will be injected to probe the motion as it solar FIG.
+Improvement in the event rate compared to Advanced LIGO versus total binary mass with fixed optimization parameters for each curve.
+Signal recycled interferometer with solid lines and without dashed lines local readout are optimized for three different binary masses.
+Power of nd carrier is fixed to kW.
+is already done in current detectors.
+However the power level of current RF sidebands is not high enough for our local readout.
+In the baseline design the input power is which is amplified to kW at each ITM due to power recycling.
+Only about of the power at the input port is pumped into the RF sidebands that resonate in the power recycling cavity but not in the arms.
+Taking into account the fact that the RF sidebands do not enter the arm cavities and thus suffer from less optical losses the power of the Michelson control sidebands at the ITM is currently planned to be .
+Thus one needs to raise the current power by times in order to achieve kW.
+Another more realistic way of realization is to use phase locked secondary laser with its frequency shifted by an odd number of half free spectral ranges from the primary laser to satisfy the off resonant condition in the arms.
+Furthermore this sub carrier should almost be in dark fringe at the signalextraction port and should be resonant in both recycling cavities.
+To achieve circulating power of kW for the sub carrier we even need little more input power than for the primary laser.
+But we can hope to use the higher power laser for the sub carrier while the parametric instability in the arm cavity may limit the power of the primary laser.
+Indeed circulating power of kW is only few times more than the carrier power of the current GEO detector which has similar topology compared to the local meter.
+Detection.
+Each signal at the dark port should be extracted with some reference field which will be another set of RF sidebands in the RF readout scheme or DC offset light in the DC readout scheme.
+The former one leaks through the dark port via macroscopic asymmetry in the central Michelson interferometer and the latter one leaks through the dark port via microscopic asymmetry between two arm cavities.
+Either way the refer ence fields for the carrier and the sub carrier should be isolated before the photo detection otherwise the reference field which is not used for the signal extraction will just impose extra shot noise.
+One way to solve the problem is to make use of orthogonal polarizations.
+Before the photo detection the carrier and the sub carrier accompanied with the reference fields can be separated by polarized beam splitter which is all reflective to one polarization and transmissive to the other.
+In addition it is easy to combine the two beams before injection into the interferometer without losing the power.
+An alternative way to the orthogonal polarizations is to use cavity that can separate the beams at different frequencies where one resonates in the cavity while the other does not.
+The cavity so called output mode cleaner is already planned to be used at the detection port in Advanced LIGO.
+In the same way an input mode cleaner cavity can be used to combine two beams before the injection into the interferometer.
+One may also place the local meters around the ETMs.
+In this case single laser beam which can be different in frequency from the carrier light should be split and brought to each end of the arms so that laser noise can be cancelled out after taking subtraction of the two ETMs motion measurements.
+cavity can be implemented as well as it is proposed for radiation pressure noise reduction method in .
+In this way the secondary laser for the local readout does not need such high power and there is no concern of heat problem at the BS and the ITMs.
+However in this case much more additional optical components are required to realize this configuration.
+CONCLUSION Motivated by the optical bar schemes and quantum locking schemes we have proposed injecting second laser beam into detuned signal recycled Michelson interferometers sensing the differential motion of the input mirrors and improving low frequency sensitivities of these interferometers currently at low frequencies being limited by the rigidity of the optical spring.
+We derived the optimal combined sensitivity of this doublereadout scheme and demonstrated that this optimal sensitivity is invariant with respect to the application of feedback control scheme.
+Taking into account the current classical noise budget of Advanced LIGO as well constraints on optical power we performed an optimization of our doublereadout schemes toward the detection of compact binary inspirals.
+This scheme is shown either to be able to broaden the detection band and indirectly significantly improving high frequency sensitivities or to allow the detection of intermediate mass black hole binaries with broad frequency range without sacrificing sensitivity to neutron star binaries and stellar mass black hole bina ries.
+We also discussed briefly how the sensing of the Michelson degree of freedom in the currently plan of Advanced LIGO can be made dramatically more sensitive and turned into our local readout scheme.
+Finally we would like to point out that this scheme should be further investigated as candidate design for third generation detectors possible in conjunction with the injection of squeezed vacuum states into the interferometer dark port .
+Acknowledgments We thank Stan Whitcomb for very useful discussions.
+is supported by the Alexander von Humboldt Foundation Sofja Kovalevskaja Programme.
+is supported by the Deutsche Forschungsgemeinschaft through the EGC programme and the SFB No.
+respectively.
+is supported in part by NSF grants PHY and PHY .
+APPENDIX DOUBLE READOUT SCHEME DOMINATED BY CLASSICAL NOISE Suppose at low frequencies sensing noise is negligible and noise is dominated by the classical force noise acting on the mirrors.
+Then the first carrier offers the following ETM ITM Lh .
+Shoemaker and The LIGO Scientific Collaboration Nucl.
+and Meth.
+Fiore and VIRGO collaboration Class.
+Class.
+Ando and TAMA collaboration Phys.
+Strain and .
+caltech.
+Mio Appl.
+Somiya Reduction of Radiation Pressure Noise Using an Auxiliary Interferometer in Laser Interferometric Gravitational Wave where ETM and ITM are classical noise on the ITM and the ETM respectively.
+The output of the second carrier is proportional to ETM ITM BS Lh where BS is the classical noise acting on the BS.
+Suppose again that ITM ETM and BS have independent noise at the same level for ITM and ETM but half as high for the BS cf.
+We obtain that the optimal filter uses of the output of the large scale interferometer and one fourth of the small interferometer in the units as above.
+This is in contrast to the optimal filter functions when only quantum noise is taken into account as in the left panel of Fig.
+Then the combined output is given by Then the large scale interferometer noise spectral density versus the optimal noise spectral density reads which gives the factor in Fig.
+In this way the doublereadout is able to cancel some fraction of the classical noise.
+Antenna unpublished manuscript .
+Courty .
+Thorne and .
+Vyatchanin Phys.
+Chen and .
+Iyer and .
+Strigin and .
+Vyatchanin Phys.
+Strigin and .
+Vyatchanin Phys.
+Whitcomb .
+McClelland and .

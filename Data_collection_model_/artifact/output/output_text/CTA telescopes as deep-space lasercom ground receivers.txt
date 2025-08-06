@@ -1,0 +1,297 @@
+CTA telescopes as deep space lasercom ground receivers Alberto Carrasco Casado Space Communication Systems Laboratory National Institute of Information and Communications Technology Nukui Kitamachi Koganei Tokyo Japan albertonict.
+jp Jos Manuel Snchez Pena Ricardo Vergaz Electronic Technology Department Carlos III University of Madrid Av.
+de la Universidad Madrid Spain Abstract The amount of scientific data to be transmitted from deep space probes is currently very limited due to RF communications constraints.
+Free space optical communication promises to alleviate this bottleneck as this technology makes it possible to increase the data rate while reducing the weight mass and power of communication onboard equipment.
+Nevertheless further improvements are needed to optimize the power delivery from the spacecraft to the Earth.
+This has been also major issue in RF communications where the main strategy has been to increase the aperture of ground terminals.
+the low power received on the Earth.
+However the cost of big telescopes increases exponentially with their aperture being much bigger than the cost of big antennas.
+Therefore new ideas are required to maximize the aperture to cost ratio.
+This work explores the feasibility of using telescopes of the future Cherenkov Telescope Array as optical communication ground stations.
+Cherenkov telescopes are used for gamma ray astronomy yet they are optical telescopes with some special characteristics.
+Ground based gamma ray astronomy has the same received power limitation as deep space lasercom hence Cherenkov telescopes are designed to maximize the receiver aperture reaching up to diameters at minimum cost with some relaxed requirements.
+Discussions on the critical issues of the reutilization as well as possible adaptations of the telescopes to optimize them for communications are presented.
+Telescopes simulations and numerical computations of several link budgets applied to different worst case scenarios are discussed concluding that the proposal is technically feasible and would bring important cost reductions as well as performance improvements compared to current designs for deep space optical ground stations.
+Keywords Free space optical communication Deep space communication Cherenkov telescopes .
+NTRODUCTION Payloads in deep space missions are continually increasing the amount of information collected during their lifetimes.
+The result is that bigger and bigger amounts of data need to be transmitted back to Earth and current radiofrequency RF technology has reached bottleneck limiting the scientific outcome of current missions and threatening the development of future manned missions.
+To solve this optical frequencies have been studied and applied to increase the bandwidth and to reduce the volume mass and power needs at the same time.
+One of the main advantages of shorter wavelengths is the narrow divergence of the laser beams.
+For example communication link from Mars would allow reduction of the footprint reaching the Earth from in RF to of the Earth diameter using optical wavelengths.
+telescope with big aperture to overcome the very low power received.
+Nevertheless unlike conventional astronomical telescopes in FSOC there is no need to obtain images thus the requirements are not so strong in terms of optical quality.
+This is one of the reasons to study the use of other kind of telescopes.
+This paper completes an initial proposal from the authors about the use of IACTs Imaging Atmospheric Cherenkov Telescopes as optical ground terminals in deep space FSOC .
+Artistic illustration of the Cherenkov Telescope Array .
+ROBLEM AND OLUTION ROCEDURE Cherenkov radiation is produced in the atmosphere when cosmic ray or gamma ray interacts with the molecules of the atmospheric upper layers.
+As result visible photons are produced and IACTs are designed to detect them in the ground using big reflective surface.
+These telescopes observe the atmosphere at height of km where on average the Cherenkov radiation is produced.
+The Cherenkov Telescope Array CTA is international collaboration involving countries to build over hundred of big segmented telescopes fig.
+in the next years deployed in two observatories one in each Earth hemisphere to allow full coverage of the sky .
+Recently the CTA Resource Board decided to host CTA South in the ESO Paranal grounds Chile and CTA North in Roque de los Muchachos Observatory La Palma Spain .
+Several telescope prototypes have already been tested and the final telescopes will be built in the next few years with the goal of being fully operational in .
+The CTA observatory will consist of about telescopes on the southern site and about telescopes on the northern site.
+In each observatory there will be three types of different telescopes fig.
+Diagram of the three types of different CTA telescopes .
+SST Small Size Telescopes with diameter and field of view FoV.
+pool of dozens of them separated by at least is projected thus massive production will be carried out.
+MST Medium Size Telescopes with diameter and to FoV.
+Tens of them with spacing are foreseen being the most similar to current IACTs.
+LST Large Size Telescopes with diameter and to FoV spacing and around units in each observatory.
+The first prototype of this kind is currently under construction in La Palma Spain.
+The authors of this paper presented the original idea of using IACT telescopes for deep space FSOC in previous paper .
+The motivations were explored back then the big apertures of the telescopes their native operation as an array their low costs due to their relaxed requirements the ideal sky related conditions the fast tracking of the telescopes suitable communications network infrastructure etc.
+Now the proposal is studied in more depth and extended to CTA telescopes.
+Data on the telescope designs has been taken from those planned under current CTA consideration.
+In the next sections deep insight into the main differences of gamma ray and communication telescopes will be carried out focusing on the telescopes from the CTA project.
+Originally this proposal is aimed to the direct reutilization of one or more CTA telescopes for their exclusive use as communication receivers.
+the shared operation for astronomy and communications.
+The direct reutilization of CTA telescopes with minor modifications is proposed although brief discussion on possible improvements to optimize their performance for FSOC will be made.
+In this study reflectance transmittance measurements were performed using Lambda spectrometer by Perkin Elmer.
+OSLO Optics Software for Layout and Optimization software from Lambda Research was used for the optical models and simulations allowing the computation of optical performance of the telescopes.
+MODTRAN MODerate resolution atmospheric TRANsmission software from Spectral Sciences was used as the standard tool to retrieve atmospheric transmission and sky radiance in order to compute received noise in simulations at different scenarios.
+Matlab from MathWorks was used for the rest of computations.
+Lastly the recommendations from Optical Link Study Group OLSG subcommittee of the Interagency Operations Advisory Group IOAG co chaired by ESA and NASA and in charge of the international standardization of FSOC were followed in the simulations.
+ESULTS AND ISCUSSION In order to fulfill the requirements of FSOC some IACTs items must be carefully studied.
+The reflectivity of the mirrors at the desired wavelength the different position of the image plane and the focal plane the pointing and tracking of the telescope gimbal and brief discussion of the optimization of the detector size were already made in .
+Hereafter updates on the reflectivity and focusing with new CTA solutions as well as FoV limitations for the SNR Signal to Noise Ratio in this kind of telescopes will be explored.
+After that number of telescope simulations will be performed to validate their proper operation for FSOC.
+With these results summary of the link budgets that can be achieved for different scenarios will be made concluding with brief analysis of the costs.
+Mirrors of CTA telescopes The first item to be explored is the performance of the mirrors at FSOC wavelength.
+Several techniques are being proposed for manufacturing CTA segments of primary mirrors.
+Due to the foreseen massive production the spherical mirror profiles and the moderate optical quality required most techniques are based on replica to minimize costs where glass is conformed using molding based on honeycomb structure but the curvature radius that this technique can achieve is too low for most SST and probably so for MST as well.
+Thus more traditional polishing techniques with diamond in aluminum will be also examined.
+Finally to avoid degradation in aluminum layers and increase reflectivity interference dielectric multilayer designs are also under study .
+In these mirrors the reflectivity can be adjusted in narrow spectral bands.
+The main question to be solved is whether the mirrors can be directly used in FSOC wavelength nm provided that they are designed for Cherenkov radiation band visible light.
+Measured reflectance of the mirrors types considered for CTA.
+Reflectance measurements have been carried out over different mirrors currently intended to be used in CTA .
+These measurements showed that the reflectance at FSOC wavelengths is even higher than in the Cherenkov region for current IACT mirrors reaching over at nm.
+shows the measured reflectance of several replica based samples supplied by the CTA consortium AR is made up of an aluminum layer and quartz coating AlSiO DH is based on an aluminum layer with dielectric multilayer coating SiOHfOSiO and DD is pure dielectric multilayer mirror.
+AR reaches at nm around for Cherenkov range and DH reaches at Cherenkov range.
+The remarkable interference effect of DD reaches at Cherenkov wavelengths although poor at nm.
+In principle this could be problem since this technique is only starting to be spread.
+However pure dielectric mirrors can be tuned to maximize their reflectance in different wavelength during the manufacture process with no additional cost .
+Furthermore mirrors of this kind were installed in Hess telescope IACT located in Namibia in showing nearly reflectance at nm although for reasons not related to communications.
+Focusing an IACT In the required detector position displacement in order to focus at infinity as FSOC receiver instead of at point km high in the atmosphere as IACTs are designed to operate in order to detect the Cherenkov radiation was studied for the MAGIC Major Atmospheric Gamma Imaging Cherenkov Telescope.
+The same equations of applied to CTA give values ranging from cm SST to cm LST see table .
+In the case of MAGIC II the camera can be shifted as far as cm in real operations for focusing and maintenance so this is normal feature in IACTs.
+Furthermore when adapting an IACT as FSOC receiver the big and heavy cameras should be replaced by simpler system based on single photodetector leaving enough space to allocate any optical setup with no significant constraints.
+Field of View and Background Noise In discussion about the relation between the FoV and the SNR was made for MAGIC II telescope.
+deeper discussion needs to be made regarding the concepts of SNR FoV and their relation with the optical resolution of the CTA telescopes.
+the radiation coming from space probe received at the focal plane of the telescope.
+The FoV is the angular spread in the object plane projected on the image plane of the telescope.
+It is also function of the detector size in this work circular shape is assumed given by eq.
+FOV arctan being the diameter of the detector and the focal length of the telescope.
+The multi pixel camera made up by up to photomultiplier tubes in the case of LST designed for CTA telescopes should be replaced by simpler system based on single photodetector with an important reduction in the detector size and therefore in the FOV.
+Cherenkov telescopes operate during dark nights only.
+However FSOC telescopes must support also daylight operation.
+In this case the sunlight which is the main source of background radiation due to the scattering caused by atmospheric gases Rayleigh and particles Mie reaches the detector as noisy signal hence with decrease in the SNR.
+In this work worst case for each link scenario will be studied and this spurious light will lead to detected noise power .
+According to eq.
+this power depends on the sky radiance which in turn depends on wavelength zenith angle and the angle between the telescope the target and the Sun the receiver aperture area the two dimensional FoV angle FOV and the spectral bandwidth of the signal .
+FOV In terms of two dimensional space one dimensional angle eq.
+can be translated to eq.
+with being the aperture diameter of the telescope.
+FOV The parameter that allows more control in this kind of link design using an already built telescope is the detector area which has strong relation with the optical resolution of the telescope.
+If is bigger than the PSF then too much noise will reach the detector decaying the SNR.
+If is smaller than the PSF then many signal photons will be lost which must be avoided in links as strongly limited by the received signal power as deep space ones.
+Therefore the detector size will determine the performance of the link and ideally it should match the size of the PSF which in turn should be as small as possible to minimize the FoV thus the background noise maximizing the SNR.
+In IACTs the PSF is mainly limited by telescope aberrations which prevail over turbulence and diffraction effects.
+The PSF of MAGIC II was simulated by the authors to have diameter of mm which agrees well with experimental measurements .
+As this IACT has an aperture diameter of its diffraction limit is in the order of tens of nm five orders of magnitude below that value.
+The PSF affected by turbulence has been computed to be around rad for the worst case of zenith angle at nm over orders of magnitude below the PSF.
+The MAGIC FoV for single pixel is around mrad two orders of magnitude over usual values in FSOC receiver.
+CTA telescopes need to be characterized with their optical resolution to quantify this limitation when applied to communication link as well as to analyze possible PSF improvements to optimize their operation to FSOC.
+Next section will be devoted to this characterization.
+CTA telescopes simulations Telescopes with lower focal ratios have stronger geometrical aberrations which is the case for CTA telescopes.
+Furthermore the use of spherical optics to reduce costs in the mirror manufacture worsen the aberration behavior.
+For these reasons ray tracing simulations of CTA telescopes have been carried out to obtain their performance in terms of optical resolution.
+IACTs are designed to have wide FoV as they need to observe wide sections of the sky.
+Conversely in FSOC once the telescope is pointed towards the spacecraft the radiation of interest will be received only in axis hence FoV can be greatly reduced to maximize the SNR.
+Model in OSLO of the CTA LST telescope.
+CTA telescopes have been simulated in OSLO see example of fig.
+modelling their respective geometries and hexagonal spherical segments each with its curvature radius according to its position in the primary mirror profile.
+In this study aperture profiles are taken as they were designed for CTA LST parabolic MST and SST Davies Cotton MST DC and SST DC and MST and SST Schwarzschild Couder MST SC and SST SC .
+The latter one has two variations the British French GATE GAmma ray Telescope Elements SST SC GATE and the Italian ASTRI Astrofisica con Specchi Tecnologia Replicante Italiana SST SC ASTRI .
+Spot diagram for non optimized LST using ideal mirrors.
+Spot diagram of the optimized telescope model with realistic mirrors.
+As first step after computing the OSLO simulation assuming ideal mirrors the following spot diagram radii were obtained for the segments of each telescope for SSTDC for MST DC and for LST close to their diffraction limits being and respectively.
+Then the final profiles were created by assembling all the segments according to the shape of each telescope.
+LST is made up by different segments it is necessary to compute its position its curvature radii and its tip tilt angles the position of each mirror can be calculated according to each telescope profile indicated in the previous paragraph the curvature radii are calculated as an average value of the maximum and minimum values of the telescope profile in each segment and as for the tip tilt angles initial values were calculated as first approach using simple trigonometry.
+The obtained spot diagrams were asymmetrical and needed to be optimized fig.
+An iterative method for all the tip tilt angles was applied to get an optimized and symmetrical spot diagram fig.
+damped least squares method applied to an error function defined by the diameter of the PSF was applied in OSLO using its optimization capabilities.
+This is as realistic as using the actual tip tilt actuators currently used in each IACTs to locally correct the alignment of each segment.
+The movements needed to perform this optimization were all below the actual capabilities of the Active Mirror Control AMC systems projected for CTA telescopes.
+Wavefront of LST mirror computed with an ideal model.
+Wavefront computed with realistic distorted model.
+When using real mirrors the wavefront will be distorted beyond the ideal behavior.
+The performed OSLO models also took this effect into account simulating realistic prototypes of CTA mirrors from Japanese Sanko and Italian ASTRI .
+series of random surface profiles were generated and superimposed over each ideal mirror to simulate this behavior see the realistic model in fig.
+compared to the ideal model in fig.
+Following similar statistical parameters as the experimental measurements from real samples different random surface was generated for each mirror.
+After this more realistic spot diagrams were obtained.
+The PSF size obtained with these OSLO simulations were as follows cm for LST cm for MST DC and cm for SST DC.
+Using their respective focal lengths the FoV can be calculated as and mrad respectively for LST MST DC and SST DC.
+For the SC configurations of MST and SST telescopes not enough information was available to perform the OSLO simulations therefore nominal design data were used instead with FoV under mrad .
+These profiles allow achieving better PSF due to the use of aspheric optics in order to reduce the pixel size and hence the cost and size of the cameras which can be built using smaller photodetectors APDs instead of PMTs.
+This design constraint will be also an advantage for adapting the telescope to FSOC.
+Background noise To characterize the link in terms of SNR the background noise power needs to be calculated.
+must be solved for the worst scenario.
+The sky radiance has been computed using MODTRAN the usual reference for background noise computation in FSOC link budgets .
+Following the suggestions from OLSG the simulations used minimum Sun Earth probe angle of and maximum observation zenith angle of .
+The aerosol model applied was maritime one with km visibility taking into account site like La Palma Spain for CTA North.
+Desert aerosol from Sahara also reaches Canary Islands but the altitude of the observatory is usually beyond the influence of such an air mass.
+MODTRAN Sky radiance for maritime aerosol at La Palma Spain observatory.
+SZA azimuth observation zenith angles from to .
+As an example fig.
+shows the MODTRAN simulated sky radiance for solar zenith angle SZA of azimuthal angle of and observation zenith angles from to .
+The highest curve is the one with equal observation and solar zenith angles.
+Sweeping the SZA for wavelength of nm the results in fig.
+are obtained after limiting the observation zenith angle to and SEP angle to .
+The average of all the maximum sky radiance values has been considered in this work as worst case for daylight operation giving result of cm sradm.
+Next step is computing eq.
+using the previous result.
+For noise power calculations spectral band of nm has been considered although new filtering techniques can improve this figure in one order of magnitude .
+For receivers quantum efficiency has been taken as although values have been achieved recently .
+Background noise is therefore estimated as nW for the LST as the worst case nW for MST DC and nW for SST DC.
+SC configurations improve these values several orders of magnitude thanks to their better optical resolution which makes it possible to reduce the FoV the for SST SC ASTRI is nW being nW for SST SC GATE and nW for MST SC.
+Sky radiance as function of zenith angle for different SZA angles at nm limited to observation zenith angle of and SEP of .
+Night operation is also affected by background noise.
+In link with another planet its albedo is the highest contribution.
+For example background noise power from Mars is computed with eq.
+but using Mars irradiance in cm instead of the radiance due to the fact that Mars will be always included in the receiver FoV.
+was used to compute .
+where is the Mars albedo mW cm is the solar irradiance at astronomical unit for nm is the astronomical units Mars Sun distance is the km Mars radius and is km Mars Earth distance in Mars opposition scenario which is the case during nighttime.
+The background power by Mars albedo is then calculated with the eq.
+resulting in pW for LST pW for MST DC and pW for SST DC.
+Link budgets The link budget equation applied to downlink as the one simulated here is given by eq.
+being dBm the power at the receiver dBm the average transmitted power dB the transmitter gain dB the internal transmitter losses tp dB the transmitter pointing losses fs dB the free space propagation losses atm dB the losses by atmospheric propagation dB the receiver gain dB the internal losses of the receiver and rp dB the receiver pointing losses.
+tp fs atm rp TABLE II.
+ARAMETERS USED IN THE LINK BUDGET CALCULATION .
+has been used for each telescope and for several realistic scenarios LEO Low Earth Orbit Lagrange points and Moon and Mars in conjunction and opposition fig.
+For the transmitter and other general parameters the data from the scenario study suggested by the OLSG was used see table II.
+The rest of the link budget parameters were calculated from the simulations presented in the previous sections.
+Downlink scenarios simulated in this work.
+As an example of operation scenario is shown in fig.
+is as worst case scenario regarding background noise.
+FoV and detection areas have been superimposed to the SNR in the plot for each CTA telescope.
+As can be seen SNR is not dependent on the collection area but on the FoV the higher the FoV the lower the SNR.
+It can be concluded that under high background as it is the case of LEO Moon and Mars conjunction it is the FoV rather than the aperture what determines the SNR.
+This can be used to compare the performance of CTA telescopes when applied to FSOC.
+According to this in the fig.
+CTA telescopes are shown in order of preference from right to left being MST SC the most advantageous CTA telescope for deep space communications.
+Field of view FoV and aperture area compared with signal to noise ratio SNR for each CTA telescope in scenario.
+To check the ability of CTA telescopes to sustain FSOC links in Table III an overview of link budgets and worst case SNR for each scenario is shown.
+dB was selected as the link margin to overcome.
+Additionally the condition of at least one photon per pulse per telescope was imposed assuming the use of single photon detectors commonly used in quantum communications and also recently demonstrated for deep space lasercom links .
+For each scenario smaller or DC telescopes were first selected over SC to obtain the minimum SNR for being the simplest solutions.
+In nighttime and daytime scenarios the worst case daytime sky radiance values were used and in night only scenarios the Mars albedo background noise was used.
+Very occasional moon crossings in FoV have not been considered.
+Moon scenario is based on NASA LLCD on ESA NASA SOHO mission and on ESA Euclid mission.
+Receiver gain is very important and it is the reason of higher SNR even for the smallest CTA telescopes in favorable scenarios especially LEO and where smaller telescopes would be enough.
+For example difference in LEO between OLSG projected telescope and SST DC is dB.
+As the Moon scenario is based on NASA LLCD the bitrate is variable between Mbit depending on the background and atmospheric conditions.
+Here both the maximum bitrate and the worst case background were used simultaneously as SST DC the simplest CTA solution TABLE III.
+INK BUDGET AND SNR FOR EACH SCENARIO ASSUMING WORST CASE BACKGROUND NOISE LEVELS .
+EACH CASE THE SIMPLEST TELESCOPE ALTERNATIVES WERE PREFERRED INDICATED IN BETWEEN BRACKETS AS WELL AS THE NUMBER OF ELEMENTS WHEN USING AN ARRAY OPERATION .
+provides enough margin to close the link.
+The scenario is the most favorable one regarding background conditions although the Mars opposition background were applied as worst case and using only one SST would allow improving the link.
+For example instead of the Mbit assumed by OLSG Mbit link would still provide SNR of dB.
+is based on the same transmitter as .
+Hence in order to adapt the link to the worse background conditions the bitrate was reduced and the PPM order increased.
+This scenario suffers from lot of background noise from the Sun but one MST DC could still have link margin of dB.
+If using SST DC an array of five telescopes would be necessary as each one adds dB being mandatory at least one photon per pulse per telescope.
+Mars opposition shows similar difficulties as regarding background noise adding dB of losses because of the longer distance.
+Increasing the aperture diameter in this case is not useful as Mars albedo is the only background source and it enters totally in the FoV being in this case an irrelevant parameter.
+SST DC cannot be used in spite of SNR dB because photons per pulse would be received.
+MST DC is the alternative with dB link margin.
+Mars in conjunction is the worst case scenario the number of background photons per pulse is three orders of magnitude above signal photons.
+The only way to achieve correct detection is using thousands of SST DC hundreds of MST DC or tens of SST SC.
+Only MST SC in an array of elements could fulfill the dB link requirement.
+all the scenarios except Mars in conjunction where an array of elements would be required.
+Cost Regarding costs Table shows summary of the comparative costs between different ground stations.
+It can be seen that the cost of SST SC is the lowest one having an excellent performance compared with the DC configurations and making it possible to close the simulated links in every scenario except Mars conjunction.
+In general CTA telescopes are cost effective options when compared to FSOC telescopes and especially with astronomical telescopes.
+However the FSOC telescopes include the adaptations for daylight operation and CTA telescopes should be also adapted.
+class telescope is estimated to need adaptation .
+Scaling the costs for bigger apertures CTA telescopes still would have lower cost than previously projected FSOC telescopes.
+PPROXIMATED GROUND STATIONS COSTS ACCORDING TO THEIR TYPE IACT ASTRONOMICAL OR FSOC.
+TABLE IV.
+OF TELESCOPES PER ARRAY TO OVERCOME dB.
+OLSG Mars FSOC Table IV shows summary of the worst case SNR for each scenario and each CTA telescope when used as FSOC receiver.
+SNR is computed using the above described link budget and background noise simulations.
+Between brackets the number of telescopes in an array configuration to close the link when single telescope is not enough is indicated.
+Only with SST DC and Mars in conjunction links are not fulfilled using single telescopes.
+The rest of the cases are feasible with any CTA telescope proving that all the CTA telescopes could be used in FSOC links.
+In this study the MST SC was identified as the optimum solution and could serve as ground station for .
+Additional proposed PSF improvements There is still an improvement margin for optical resolution in CTA telescopes PSF size can be reduced by using certain techniques in order to employ just one single telescope dedicated to FSOC at each CTA site.
+As exposed previously FoV in CTA telescopes ranges from mrad MST SC to mrad SST DC being mrad the one assumed at OLSG proposals .
+brief list of possible adaptations is presented here in order to enhance optical performance in CTA primary focus telescopes New mirrors to prevent aberrations all the CTA primary focus telescopes use spherical optics to reduce costs since huge number of mirrors need to be built.
+shaping parabola in LST to approximate to the original structure profile.
+This would be very appropriate for FSOC as parabolic mirrors ideally lack spherical aberration and the coma would not be very harmful when using the narrow FoV needed in FSOC.
+Field corrector based on group of lenses or mirrors near the focal plane they are also made by using aspheric optics as in the case of COSTAR for Hubble telescope or the solution of Hobby Eberly telescope in which spherical aberration was corrected by using group of aspherical mirrors reducing the PSF in three orders of magnitude .
+FSOC case is also studied in or where segmented spherical reflector is covering the central area of NASA Deep Space Network RF antenna and group of four cm mirrors is used as field corrector.
+Adaptive optics as in the case of or where additional dB could be gained when correcting atmospheric turbulence in deep space link.
+However this solution should be studied to assess whether it is applicable or not for correcting the big aberrations of CTA telescopes.
+ONCLUSIONS Free space lasercom holds the promise to alleviate the need of faster communications from deep space.
+key step for achieving this goal will be the development of network of optical ground stations with very large apertures.
+However such facilities will require big investments and new ideas are needed to minimize costs while maximizing the receiving apertures.
+The reutilization of astronomical facilities has been pointed out as strategic action in this endeavor.
+big number of Cherenkov telescopes will be built for CTA project in the next years.
+In this work the feasibility of using CTA telescopes for deep space FSOC has been explored.
+deep analysis based on all the types of the projected CTA telescopes has been carried out.
+The reflectance of the CTA mirrors has been validated at nm by experimental spectral measurements and study of the limitations of FoV has been made concluding that the geometrical aberrations are the limiting factor in CTA telescopes performance when applied to FSOC.
+series of OSLO simulations have been carried out to retrieve the PSF of each telescope.
+Other simulations with MODTRAN and Matlab were made to obtain the optical link budget for realistic scenarios considering worst cases.
+With the only adaptation of replacing the Cherenkov camera by the lasercom equipment and its suitable refocusing by few centimeters towards the focal plane the possibility of using MST SC telescope for deep space FSOC has been suggested.
+This telescope is able to reach over dB SNR for every scenario except Mars in conjunction where an array of elements would be necessary to close the link.
+Three possible strategies have been suggested to enhance the optical performance of CTA primary focus telescopes in order to improve their optical resolution to minimize their field of view and the received background noise using aspherical mirrors field correctors and adaptive optics.
+brief discussion of the costs of Cherenkov telescopes compared with astronomical and communication telescopes was made.
+The conclusion is that the cost of optical ground stations based on Cherenkov telescopes would be lower than other dedicated FSOC telescope currently projected.
+CKNOWLEDGMENT Authors would like to thank Juan Cabrero from INTA ISDEFE Spain for performing some of the reflectance measurements Purificacin Munuera as the leader of the project at INSA Spain that was the basis for this study MAGIC team at La Palma Spain for allowing access to the telescope facilities CSIC Department of Metrology Spain for the reflectance measurements assistance and Andreas Frster responsible of mirrors testing at CTA for the supplied samples.
+Layland and .
+Rauch The evolution of technology in the Deep Space Network history of the advanced systems program in The Telecommunications and Data Acquisition Progress Report pp.
+Feasibility of utilizing the CTA gammaray telescopes as freespace optical communication ground stations Appl.
+The Cherenkov Telescope Array CTA website.
+The Cherenkov Telescope Array CTA news website https portal.
+org Pages News.
+Mirror facet technologies for the telescopes of the CTA observatory in th International Cosmic Ray Conference Poland .
+Developments for coating testing and aligning Cherenkov Telescope Array mirrors in Tbingen presented at th International Cosmic Ray Conference Rio de Janeiro Brasil .
+Urban Distribution General Manager at Bte Bedampfungstechnik GmbH personal communication .
+Mirzoyan Project Leader of CTA at Department of Experimental Astro Physics Max Planck Institute Munchen Germany personal communication .
+The major upgrade of the MAGIC telescopes Part The hardware improvements and the commissioning of the system Astroparticle Physics .
+BenMenahem Historical encyclopedia of natural and mathematical sciences volume Springer .
+Cortina and .
+Teshima Status of the Cherenkov Telescope Array Large Size Telescopes in th International Cosmic Ray Conference The Hague The Netherlands .
+Status of the Medium Sized Telescope for the Cherenkov Telescope Array in th International Cosmic Ray Conference The Hague The Netherlands .
+The small size telescope projects for the Cherenkov Telescope Array in th International Cosmic Ray Conference The Hague The Netherlands .
+Davies and .
+Cotton Design of the quartermaster solar furnance .
+Construction of Schwarzschild Couder telescope as candidate for the Cherenkov Telescope Array status of the optical system in th International Cosmic Ray Conference The Hague The Netherlands .
+SSTGATE dual mirror telescope for the Cherenkov Telescope Array in th International Cosmic Ray Conference Rio de Janeiro Brasil .
+The SSTGATE prototype presented at CTA SST Science Meeting Meudon Nov.
+The ASTRI SSTM prototype for the next generation of Cherenkov telescopes structure and mirrors Proc.
+The ASTRI SST prototype for the Cherenkov Telescope Array opto mechanical test results Proc.
+Schulz Optical Link Study Group OLSG presentation to Interagency Operations Advisory Group IOAG.
+Available http cwe.
+org sls docs Work completed Closed WGs Optical Channel Coding and Modulations Birds of Feather Meeting Materials Cleveland OLSG presentation to IOAG bFINAL.
+Hemmati Deep space optical communications WileyInterscience .
+Cs Faraday optical filter with single transmission peak resonant with the atomic transition at nm Opt.
+Ultranarrow bandpass filters based on volume Bragg grating Proc.
+The Rb nanometer Faraday anomalous dispersion optical filter theory and experiment in The Interplanetary Network Progress Report .
+Detecting single infrared photons with system efficiency Nature Photonics .
+Link analysis of Mars Earth optical communications system Proc.
+Hadfield Single photon detectors for optical quantum information applications Nature Photonics .
+Nanowire superconducting single photon detectors progress and promise in Conference on Lasers and ElectroOptics San Jose United States .
+The dualmirror Small Size Telescope for the Cherenkov Telescope Array in th International Cosmic Ray Conference Rio de Janeiro Brasil .
+Hofmann Status of CTA presented at Workshop on Air Shower Detection at High Altitude Paris .
+Meinel Optical phased array configuration for an extremely large telescope Appl.
+Bottema Reflective correctors for the Hubble Space Telescope axial instruments App.
+Optics pp.
+Jungquist Optical design of the HobbyEberly Telescope four mirror spherical aberration corrector Proc.
+tenmeter groundstation telescope for deep space optical communications The Interplanetary Network Progress Report .
+Hybrid RF optical communication terminal with spherical primary optics for optical reception in International Conference on Space Optical Systems and Applications Santa Monica USA .
+Chen Active optical compensation of lowquality optical system aberrations Opt.
+Adaptive optics for daytime deep space laser communications from Mars in Digest of the IEEE LEOS Summer Topical Meetings Piscataway USA .

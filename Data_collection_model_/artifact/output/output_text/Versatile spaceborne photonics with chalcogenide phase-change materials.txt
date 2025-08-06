@@ -1,0 +1,222 @@
+Versatile spaceborne photonics with chalcogenide phase change materials Hyun Jung Kim Matthew Julian Calum Williams David Bombara Juejun Hu Tian Gu Kiumars Aryana Godfrey Sauti and William Humphreys NASA Langley Research Center Hampton Virginia USA Booz Allen Hamilton Arlington Virginia USA Department of Physics University of Cambridge CB HE UK John .
+Paulson School of Engineering and Applied Sciences Harvard University Cambridge Massachusetts USA Department of Materials Science Engineering Massachusetts Institute of Technology Cambridge Massachusetts USA Materials Research Laboratory Massachusetts Institute of Technology Cambridge Massachusetts USA Corresponding author hyunjung.
+gov Abstract Recent growth in space systems has seen increasing capabilities packed into smaller and lighter Earth observation and deep space mission spacecraft.
+Phase change materials PCMs are nonvolatile reconfigurable fast switching and have recently shown high degree of space radiation tolerance thereby making them an attractive materials platform for spaceborne photonics applications.
+They promise robust lightweight and energy efficient reconfigurable optical systems whose functions can be dynamically defined on demand and on orbit to deliver enhanced science or mission support in harsh environments on lean power budgets.
+This comment aims to discuss the recent advances in rapidly growing PCM research and its potential to transition from conventional terrestrial optoelectronics materials platforms to versatile spaceborne photonic materials platforms for current and next generation space and science missions.
+Materials International Space Station Experiment MISSE mission flown PCMs outside of the International Space Station ISS and key results and NASA examples are highlighted to provide strong evidence of the applicability of spaceborne photonics.
+he space sector has witnessed tremendous growth within the past decade from not only government agencies but also entrants from the private sector.
+This is attributed to the increased availability and cost reduction of launch platforms expanded utilization of Low Earth Orbit LEO for crewed and uncrewed missions and the development of plans for lunar missions and ones further into the solar system.
+As result sector growth is expected to accelerate in the coming decades .
+host of complementary technological innovations and capabilities are underpinning this growth from reusable rockets to miniaturized satellites.
+These are enabling applications including planetary exploration missions remote sensing studies and high speed satellite broadband.
+Spaceborne sensing imaging and communications capabilities are provided through electronic and photonics subsystems.
+Terrestrially photonic components are rapidly displacing electronic counterparts to enable next generation power efficient high speed and highly versatile technologies from reconfigurable photonic integrated circuits to tunable optical filters .
+The technological demands of next generation space systems are yet more demanding and require operation in harsh environments while constrained by lean SWaP Size Weight Power and Cost budgets.
+To realize subsystems that meet such performance demands requires novel photonic material platforms and innovative multifunctional design schemes.
+Chalcogenide phase change materials PCMs have been proposed for spaceborne solid state memory modules because of their nonvolatile reconfigurable fast switching and space radiation tolerant capabilities .
+In recent years developments in PCM based reconfigurable and tunable photonic technology have given rise to the notion of PCMs as material platform enabling versatile compact spaceborne photonics .
+Such multifunctional photonic devices are expected to find LEO applications such as optical modulators in integrated photonic modules aboard miniaturized satellites SmallSats CubeSats reconfigurable optical devices in remote sensing missions multifunctional lab on chip astronaut health monitoring systems and rapid environmental sensors on the NASA Orion crew transport vehicle .
+Especially reconfigurable photonics based on PCMs allow dynamic tuning of optical functionalities postfabrication and thus have opened up exciting opportunities for unexpected new discoveries in space from agile manipulation of light .
+The function and properties of traditional optical devices are set once fabricated .
+This comment discusses the recent advances in rapidly growing PCM research and its potential to transition from conventional terrestrial optoelectronics materials platform to versatile spaceborne photonic materials platform Fig.
+for current and next generation missions.
+Based on the underlying physical characteristics of PCMs harsh space environment effect on PCMs through the Materials International Space Station Experiment MISSE mission following experimental demonstrations in novel optical sub systems and associated space performance metrics we argue for the technology potential for widespread integration in space systems.
+Discussions on space material definitions are presented via NASA space science mission driven examples.
+Due to remaining unknowns such as material long term reliability and maximum cycling we intend for the arguments presented herein to help direct future PCM research towards the expanding field of extraterrestrial applications as well as to help inform and guide future funding of space technology research more optimally.
+Phase change materials From terrestrial to space applications PCMs are solid state materials that can change between amorphous and crystalline phases as result of thermal stimulus .
+This is accompanied by large shift in the material electronic and optical properties Fig.
+and systematic trends in properties and performance of PCMs have recently been discussed .
+The amorphous phase boasts higher electrical resistance lower refractive index and less optical absorption lower extinction coefficient while the crystalline state shows the exact opposite.
+The magnitude of these changes can also be quite dramatic.
+Typical PCMs have wavelength dependent refractive index shift much greater than unity typically accompanied by small increase in extinction coefficient and resistivity shifts of orders of magnitude .
+It is also possible to exploit near continuum of partiallycrystalline states with properties that lie more or less linearly between those of the amorphous and crystalline states .
+set it and forget it if you will.
+The different compositions of germanium Ge antimonySb tellurideTe alloys Fig.
+present the most widely utilized PCMs .
+In GeSbTe GST the crystallization temperature is function of composition Fig.
+with different applications suiting different GST alloys .
+These phase changes occur on very short timescale between tens of milliseconds and few picoseconds depending on the material type or composition.
+The concept of applying different non chalcogenide PCMs to space applications is not entirely unheard of.
+Since the gallium and paraffin materials with solid liquid phase changes have been proposed and tested for spacecraft thermal control in LEO or lunar orbit .
+However to date the application of all solid state and particularly chalcogenide PCMs for space applications has been largely non existent.
+Prototypical phase change materials and their characteristics application driven interest of PCMs since .
+Application driven interest of PCMs since from terrestrial to spaceborne applications.
+Switching the crystalline phase into the amorphous phase involves heating above melt melting point and then rapidly quenching the PCM.
+Switching the amorphous phase into crystalline phase involves heating above crys crystallization temperature for sufficient time to crystallize the PCM.
+PCM devices are programmable via the SET state akin to writing logic and RESET state writing logic .
+Ge Sb Te ternary phase diagram showing popular GeSbTe GST based PCMs include Ge Sb Te Ge Sb Te and Ge Sb Te .
+Crystallization temperature as function of composition in the GeSbTe ternary phase diagram.
+The optimal compositional region for high performance embedded phase change memories is highlighted in green.
+Adapted from Liang Sun et al.
+MISSE mission flown PCMs outside of the ISS and the results provide strong evidence of the applicability of spaceborne photonics using PCMs Key advances have also been made in material survivability qualification through the Materials International Space Station Experiment MISSE mission .
+Although PCMs have previously been noted for their resilience to various forms of radiation they had not been long term exposed in realistic space environment until .
+Twenty four samples of various PCM thin films along with optical filters comprised of these PCMs were delivered to the International Space Station ISS via Northrup Grumman NG Cygnus spacecraft.
+These were then installed on the MISSE Flight Facility MISSE FF in LEO about km to km above the Earth surface and the MISSE Science Carriers MSCs opened to start exposure of the specimens to the space environment.
+The samples were flown outside of the ISS and then returned on SpaceX CRS capsule also known as SpX in January as shown in Figure .
+The total open exposure time for the specimens was days hours minutes in the Wake direction and days hours minutes in the Zenith direction.
+The samples were returned to NASA Langley Research Center in March for post flight characterization.
+Space materials and photonics on the exterior of spacecraft will be subjected to many environmental effects and threats that can cause degradation.
+In LEO these threats include visible light photon radiation ultraviolet UV radiation vacuum ultraviolet VUV radiation rays solar wind particle radiation electrons protons cosmic rays temperature extremes thermal cycling impacts from micrometeoroids and orbital debris on orbit contamination hard vacuum and atomic oxygen AO .
+tuning range speed switching cycles threatening spacecraft performance and durability.
+The PCMs were exposed in space along the two different orientations of Zenith deep space view away from earth and grazing AO and highest solar most UV exposure and Wake general space exposure away from the direction of ISS travel and moderate solar UV exposure.
+In space monitoring data included the ionizing radiation dose Fig.
+UV irradiance Fig.
+were included.
+Ionizing radiation dose and total AO fluence data were provided at the conclusion of the mission.
+docking undocking thruster tests relocation reboost deboost and prop purge.
+The estimated total surface contamination during the MISSE flight was Wake and Zenith bonding thicknesses at .
+AO which is the most prevalent atomic species encountered in LEO is highly reactive with plastics and some metals causing severe erosion.
+There is also extreme ultraviolet UV radiation due to the lack of an atmospheric filter.
+This radiation deteriorates and darkens many plastics and coatings.
+The vacuum in space also alters the physical properties of many materials.
+Impacts of meteoroids and orbiting man made debris can damage all materials exposed in space.
+The combined effects of all of these environments on specimens and photonic devices can only be investigated in space.
+On Earth material can only be subjected to one environment at time.
+Samples on the Zenith and Wake carriers experienced total AO fluence of .
+atoms cm and .
+atoms cm exposed area respectively.
+The AO fluence was determined using mass loss technique using Kapton witness samples with an exposed area of cm .
+AO can induce PCM degradation and erosion by producing surface recession and mass loss which have the most severe impact on optic characteristics such as transmittance.
+An AO resistant SiO coating can be applied to address this issue.
+The monthly measured ionizing dose from the sensor Teledyne uDOS radiation detector shielded by inch thickness aluminum located on the Zenith MSC was rads with the measurement started on June rads July rads August rads September rads October rads November and rads measurement ending on December .
+All of these values are within the recorded average .
+Even with radiation hardness considered an issue for materials in LEO no crystallization peaks were produced on the MISSE flight PCMs Ge Sb Te Ge Sb Se Te Sb based on ray diffraction measurements except for two peaks on the CaF substrate for and for .
+Moreover PCMs in particular GST are reported to be tolerant to ionizing radiation effects from the appreciable void volume present in the amorphous state as elucidated by ab initio molecular dynamics simulations .
+It is suspected that extreme temperature cycling of to with sixteen cycles per day for the ISS imparts the most impact since this can lead to degradation of data retention periods related to the thermal stability of the amorphous state of PCM.
+However the actual measured temperature using ktype thermocouple Nanmac AB model and attached to the underdeck of the deck on both the swing and mount sides of the MSC was in to range not matching the extreme temperature ranges in the literature.
+The temperature is impacted by the ISS flight orientation and the Sun Beta Angle which provides insight into the temperature flux during the mission.
+These lower temperature fluctuations contributed to high amorphous phase stability of the PCM.
+The vacuum environment of LEO with typical pressures less than Torr is similar to the base pressure of solid state PCM film deposition and would not lead to outgassing following mass change of materials or system contamination.
+Along with the science data high resolution cameras scanned and captured photographs of the samples about once month to detect changes as function of time on orbit.
+Figure shows the pre launch and post flight characterized transmission spectra results of four Ge Sb Te based Fabry Perot GST FP bandpass filters with different center wavelengths CWLs and across the Mid Wavelength Infrared MWIR and broadband dielectric mirror and CaF substrate references.
+The measurements indicate slight reduction in performance of the bandpass filters at after months of LEO exposure.
+The average peak transmission decreased highlighted in detail in Figure right with minor broadening of the passband FWHM and minor blue shift of the CWL both approximately several nanometers in scale.
+Space environment induced degradation of multi layer optical filters and optical coatings has been previously reported .
+Using these studies which include detailed analyses of failure mechanisms the transmission decrease and passband broadening observed in PCM filters may be associated with small reductions in reflectance between the multi layer thin film interfaces due to layer interdiffusion or mechanical stresses arising from extended thermal vacuum cycling contamination from water molecules and outgassing which increases off axis scattering or reactive AO .
+The small CWL wavelength shift in space based filters may be linked to compaction of thin films due to large thermal cycling .
+MWIR wavelengths is discounted as an explanation for the MWIR transmittance results.
+However visual inspection of one of the bandpass filters CWL filter in Figure shows color variation across its surface indicative of AO bombardment but yields negligible transmittance variation in the MWIR.
+It can be concluded that the PCM based filters have performance degradation in keeping with similar hard coating optical filters that is minimal changes in transmittance and passband FWHM for LEO exposure.
+Significant changes in performance due to PCM integration has not been observed and filter functionclosely resembling prelaunch performanceremains across all filters.
+We further show real world applicability by performing CO gas sensing Fig.
+and multispectral thermal imaging Fig.
+with space exposed and CWL filters respectively.
+GST with GST with final GST with CWL operation was realized.
+In addition the filter designed to have its initial CWL amorphous GST sate matched to molecular vibrational absorption mode of CO successfully demonstrates the gas sensing image of externally added CO gas.
+Two separate filters and have been used for demonstration purpose here but clearly single switchable GST FP tunable bandpass filter of this originally design has the CO gas detection ability even after six months in space.
+Materials International Space Station Experiment MISSE PCM and PCM based Tunable MWIR Filters Experiment.
+Overview of MISSE mission operation cycle with on orbit images Credit NASA.
+MISSE environment flight data highlighting ionizing radiation ultraviolet radiation UV temperature and on orbit photographic images at the center wavelength CWL filter from June to December on Zenith.
+Characterized transmission spectra of Ge Sb Te GST Fabry Perot GST FP bandpass filters with different CWLs and before pre flight and after post flight the LEO exposure.
+MWIR broadband dielectric mirror and CaF substrate optical window is also included for reference.
+LEO exposed GST FP bandpass filters imaging CO gas sensing with GST FP filters and MWIR imaging results at fixed blackbody spectral irradiance as function of varying GST FP bandpass filter states from thermal annealing with varying passband CWLs.
+The emerging applications of PCM based photonics for space science missions The emerging PCM enabled spaceborne applications is summarized in Figure whereby notable advancements in terrestrial applications can be exploited for the space sector.
+Broadly speaking PCMdevices enable low SWaP and high performance for number of capabilities with relevance to space missions listed alongside the capabilities in parenthesis such as photonic integrated circuits high speed communications and sensing LIDAR and imaging spectroscopy spatial light modulators beam steerers tunable filters deep space imaging autofocus real time phase corrective lenses planar adaptive optics and satellite temperature management thermal homeostasis tunable dynamic thermal emission control .
+Mission requirements such as operating waveband and modulation speed restricts PCM selection.
+Figure collates the wavelength dependent change in refractive index and extinction coefficient for different PCMs and Figure shows the modulation switching speed for reduced selection .
+Operation at shorter wavelengths VISnecessary for conventional optical imagingmean most PCMs are unattractive due to their high extinction loss apart from niche applications such as color coatings or ink.
+In near infrared NIR applicationssuch as astronaut health monitoring and telecommunicationsSbS and GSST alloys become more attractive.
+Further into the IR lies regions for atmospheric gas monitoring and vehicle thermal imaging where GST becomes more suitable.
+PCM based photonics for spaceborne applications Hierarchical illustration of the applications technologies and sub systems radially outward respectively enabled by PCM integrated optical devices.
+Three application areas are visually highlighted left to right from miniaturized spectroscopic analysis of lunar soil local diagnostics tunable photonic integrated circuit elements data communications and scientifically calibrated in flight thermal imaging of heat shields remote sensing.
+Property comparison for different phase change materials as function of operating wavelength with major application specific wavebands highlighted above with change in refractive index crys amor extinction coefficient crys amor modulation speed and maximum switching cycle experimental .
+Visual representation of the importance of PCM performance metrics for different applications adapted from Mikhail .
+The first viable technology for space applications may be solid state tunable filters.
+The PCM based tunable optical filter is an all encompassing acronymtechnically it includes any filter design which incorporates PCM as the tunable constituent to effectively tune the transmission passband.
+Such filters have recently been shown for variety of device architectures operating across the NIR to MWIR wavebands.
+Thermography and imaging spectroscopy IS are critical measurement techniques for variety of NASA missions including vehicle ascent and vehicle Entry Descent and Landing EDL projects.
+The PCM based tunable filter offers significant advantages over the current IS state of the art via the ability to remove the traditional bulky motorized filter wheel used in current IS systems and replace it with single low powerconsumption filter with no moving parts.
+Apart from the orders of magnitude reduction in total SWaP it also offers significant advantages in terms of data collection as PCM tuning speeds allow for much higher temporal resolution than rotating filter wheel mounts.
+Additionally the PCM based tunable filter technology can support human exploration and operational missions in space through astronaut health monitoring including detection of specific blood based or tissue based molecular markers for in situ discovery and monitoring of abnormal conditions diseases or ex situ analysis .
+Beyond filters PCM based reconfigurable optical wavefront lenses are attractive for exoplanet imaging.
+Exoplanet imaging in space requires real time wavefront corrections to mitigate the effects of thermal gradients optical imperfections and diffraction issues .
+Current methods of performing these corrections involve deformable mirrors requiring many actuators to provide the necessary authority to the mirror.
+Recent demonstrations suggest that PCM optics could be used to simplify the correction system and introduce transmissive correction element versus reflective one .
+The PCM based optical wavefront lens would be beneficial for the application since the wavefront correction system has to exhibit the control authority to compensate for very small aberrations at high speed .
+The fast tuning capability of PCM based optics is by far the most important feature since exoplanet imaging requires control of high frequency spatial and temporal aberrations.
+Free space optical FSO communication is another application area for PCM based photonics where high fidelity laser beam steering is critical.
+Recent demonstrations in reconfigurable PCM based optics suggest that such devices could be utilized at both the transmission and receiving ends of FSO system to remove the effects of vibration and thermal gradients as replacements for deformable mirrors.
+This would permit higher bandwidth optical communications through space.
+Additionally PCM beam steerers with broad angular ranges can be used to maintain optical links across satellite constellations without the need to maneuver satellites into direct line of sight configuration reducing fuel usage and coordination complexity across the constellation.
+Moreover the small volume of the PCM based photonics is important for operation in CubeSat platforms in space.
+Application Tunable bandpass filter for remote sensing Spaceborne LIDAR IR imaging Because of their rapid tuning speeds and broadband transparency in the Short Wavelength Infrared SWIR to Long Wavelength Infrared LWIR PCM based optics are strong contender to make an impact on space based LIDAR and IR imaging telescopes.
+The reduced SWaP of PCM based metasurfaces compared to traditional optical components like filter wheels and spectral splitters allows for significantly reduced SWaP that is amenable to small satellite form factors.
+As an example consider the Stratospheric Aerosol and Gas Experiment SAGE missions series of remote sensing instruments that measure key atmospheric constituents with specific aerosols and molecules of interest .
+Unlike previous SAGE instruments which were mounted on free flying spacecraft of different sizes SAGE IV is CubeSat platform concept for observing key atmospheric constituents at the same quality as previous SAGE instruments that furnishes both benefits and challenges.
+The CubeSat platform Fig allows high vertical resolution measurements with semiglobal coverage of key trace gas constituents in the stratosphere and upper troposphere.
+However the form factor requires significant size weight power and cost SWaP reduction on the order of th .
+SAGE uses filter wheel Fig .
+to switch between different chemical absorption channels such as CO and CH .
+This requires tuning to discrete wavelengths from nm to nm.
+For the SAGE IV scenario arguably one of the strictest science requirements to which they can be applied mainly materials science challenges of identifying PCM that can operate efficiently across visible and near infrared wavelengths and good cyclability for electronic PCMs levelsthey must meet or exceed these specifications.
+Careful design of the PCM metasurface filterfor example via deep neural networks along with proper choice of the PCM material can likely satisfy the requirements for tuning range and transmission passband width.
+The switching requirement seems likely to be trivial for PCM devices as they are currently used in PRAM electronics.
+However switching stability and failure analysis for photonic PCMs has yet to be fully characterized and is key research element required to transition PCMs from the lab and into scientific instruments.
+SAGE switches between filters at rate that translates to .
+switching cycles per year the science observation events are maximum length of minutes and the filter specification of high speed motorized filter wheels ms per filter will be switching five times per second during the event.
+LEOs are approximately minutes long and one science observation event will take place per orbit.
+Approximately cycles are performed per year on orbit based on this estimation.
+There is potential interest in using the SAGE IV chassis for future missions optimizing its IR measurement capability.
+CH CO and CO .
+Moreover the reduced SWaP benefits from using PCM based filters as replacement for filter wheels reduce volume requirements thereby allowing the addition of spectrometer.
+The SAGE IV IR is applicable for Mars CO NO and or Venus CO atmospheric monitoring.
+Application Reconfigurable planar optics for wavefront correction and beam steering Spaceborne LIDAR Free Space Optical Communications second area of interest is within applications that require adaptive optics for wavefront correction or beam steering.
+The use of MEMS based micromirror arrays and or fine steering mirrors FSMs is common in various imaging LIDAR and FSO communications systems Fig.
+in order to capture highspatial resolution data within given field of regard correct for wavefront aberrations caused by scatter turbulence or maintain optical linksboth between satellites and ground links Fig.
+dwithout having to maneuver satellite constellations to maintain direct line of sight.
+Recent work in the development of FSO communications has concentrated on adapting this technology for use in SmallSat and CubeSat platforms since FSO communication systems can potentially increase signal to noise ratios significantly within the communication channel .
+However the actuator response times and pointing requirements for these applications can be strict.
+PCM based tunable metasurfaces such as beam steerers and tunable metalenses have recently been demonstrated as proof of concept devices and have significant potential to address both of these applications .
+Although these devices have only recently been demonstrated in the lab targeted research into high resolution control of intermediate PCM phases and highly pixelated metasurfaces could soon play transformative role in space based adaptive optics such as the aforementioned applications.
+Spaceborne application examples PCM integrated active devices for technology sub systems in CubeSats.
+constellation of CubeSats providing time resolved spectroscopic imaging.
+Image credit MIT LL NASA .
+CubeSat Laser Infrared CrosslinK CLICK payloads for space toground and crosslink communications.
+The fine steering mirror FSM steers the beams nm Beacon laser nm transmitter laser to dichroic mirrors in the respective optical systems .
+SAGE IV Stratospheric Aerosol and Gas Experiment IV pathfinder multispectral LIDAR instrument with filter wheel consisting of eight bandpass filters and one opaque element.
+Each designed to observe target species such as aerosols and ozone .
+NASA LCOT Low Cost Optical Terminal FSOS FreeSpace Optical Subsystem ground terminal for space optical communications .
+This terminal consists of two sets of filter wheels and FSM.
+Reconfigurable planar optics for free space optical communications PCM based beam steerers and highly pixelated meta correctors can achieve broad range of optical phase coverage translating to large angular scanning and phase correction ranges left .
+Packaged device consisting of the reconfigurable PCM metasurface middle right which deflects an incoming IR beam with output angle dependent on index of the PCM.
+different chemical absorption channels.
+Through an optical or electrical stimuli on the filter active area PCM crystallinity is modified and the resultant transmission response is spectrally shifted as demonstrated right by CO gas sensing with GSTFabry Perot tunable bandpass filters .
+Outlook challenges and opportunities toward space applications The definition and qualification of space materials is challenging.
+Understanding the performance of materials under extreme conditions sets bounds to where and how they can be used and informs the range of system engineering that may be needed to enable their use in applications.
+Similarly space missions come with extremely challenging and wholly inflexible performance metrics to ensure mission success and understanding the capabilities of devices comprised of such materials with respect to inflexible mission metrics is equally important.
+The most mature PCM demonstrations have been carried out as proof of concept or low fidelity breadboard prototypes in controlled lab environment placing PCM devices at TRL in the highest cases.
+In order to cross the so called Valley of Death to TRL and truly make an impact on photonic applications in space PCMs must address number of hurdles spanning fundamental science to sub system implementation.
+TRL Photonic components deployed in space require additional performance evaluations for their ability to withstand the harsh space environment as complete system.
+PCMs are materials platform for sub system technology.
+This can enable particular part and or small active part of photonic application like photonic integrated circuits for beam steering applications in CubeSat platforms.
+Pragmatically this means that it is predicted that PCMs will find use in space qualified materials optics housing and platforms that can withstand both the launch and space environments.
+TRL The cycle lifetime or endurance of PCMs in photonic devices remains to be validated or improved .
+In electronic memory PCM endurance and failure mechanisms have been extensively characterized and have indicated an endurance value of over cycles.
+However these studies have been solely focused on electronic PCMs and related properties.
+GeSbTe and GeSbSeTe the applications for which can require similar endurance values as electronic applications depending on the duration of the space mission.
+This limitation is primarily material issue as the fundamental physics related to optical PCM switching longevity and how they are affected by the space environment are not yet fully understood.
+Reproducible PCM optical device properties are important throughout the mission period and need to be evaluated as part of the endurance.
+Understanding of failure modes specific to photonic devices the fundamental thermal transport properties of PCMs to control the repeatability of the PCM switching and implementation of the presently used design rules to boost device lifetime will be imperative to facilitating adoption of PCMs in practical applications and is arguably the greatest challenge currently faced by the technology.
+Despite these material issues system level considerations like tight control of the electronic pulse scheme and thermal design of the PCM structure as whole are also paramount.
+Minimizing the switching voltage and current of PCMs is another important direction for space applications in lean power budgets.
+TRL For applications intending to perform imaging in the MWIR LWIR range design work is required to ensure that the thermal emission from the PCM incurred when the PCM is heated to switch states does not interfere with the desired signal.
+the camera frame rate.
+TRL To successfully move from prototype to true subsystem proper electrical integration of the PCM device must be achieved.
+While breadboard demonstrations may use hand soldered contacts and bulk leads and power supplies full integration requires contacting the device in package similar to traditional microelectronics complete with power supply consistent with the volume and power constraints of an intended application.
+In layman terms PCM devices need to go from bulky lab demonstrations to looking like something you might find inside of your cell phone or laptop.
+For certain applications such as aberration correction and beam steering this will also require significant pixelation of the device on the order of tens of thousands of pixels or more.
+While the present state of that particular PCM implementation sits at much lower TRL it must be considered nonetheless and will likely require the involvement of proper foundry partners to achieve as well as better understanding of PCM thermal transport to achieve thermal isolation and minimize pixel crosstalk.
+Finally although not required to reach higher TRLs another key materials science challenge is identifying PCM that can operate efficiently across visible and near infrared wavelengths.
+This is important for number of spectroscopic applications particularly aerosol remote sensing.
+Optical loss non negligible extinction is the bane of optical PCMs.
+Hence another material challenge is development of new class of PCMs where the phase transition only triggers refractive index realpart modulation with minimal loss penalty related through the KramersKronig relations .
+This would be game changer for optical engineers that would open up numerous applications.
+The space sector has witnessed tremendous growth within the past decadenot only from government agencies but also entrants from the private sector.
+This industry along with societal interest in space exploration is expected to grow even faster during this decade.
+The introduction of PCM technology and associated optical devices will help to accelerate the adoption of new architectures for reduced SWaP platforms in space.
+Even though there are currently no clear answers for What is space material and Who has the responsibility for space evaluation we foresee that the arguments put forth in this comment along with the MISSE sample evaluation and data sharing within the science community will significantly expedite PCM integration into spaceborne platforms and open emerging applications.
+Acknowledgments The authors are grateful to Mr.
+Stephen Borg at NASA Langley Research Center LaRC for his helpful technical discussions.
+Author contributions All authors contributed to writing the paper.
+Competing financial interests The authors declare no competing financial interests.

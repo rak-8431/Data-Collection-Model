@@ -1,0 +1,371 @@
+Key drivers of EU budget allocation Does power matter Vera Zaporozhets Mara Garca Valinas Sascha Kurz Abstract We examine the determinants of the EU budget expenditures allocation among different countries.
+In line with earlier literature we consider two alter native explanations for the EU budget distribution political power vs.
+Extending the original data set from Kauppi and Widgren we analyze the robustness of their predictions when applying different measure of power and more sophisticated econometric techniques.
+We conclude that the nucleolus is good alternative to the Shapley Shubik index in distributive situations such as the case of EU budget allocation.
+Our results also show that when explaining budget shares the relative weight of political power based on the nucleolus is lower than the predictions of previous studies based on the Shapley Shubik index.
+Keywords EU policies budget allocation political power nucleolus Shapley Shubik index.
+JEL codes Corresponding Author.
+Toulouse School of Economics LERNA INRA mail vza poroztoulouse.
+fr University of Oviedo University of Bayreuth Introduction In the European Union EU expenditure budget was around billion with cohesion and agricultural and environmental resources being the primary EU policies with shares of and respectively.
+Due to the magnitude of these figures the distribution of the EU budget among different countries is crucial issue to analyze.
+In particular we focus on the relative weights of different factors when explaining the budget shares corresponding to each EU member.
+Anderson and Tyers Tangermann Kandogan Kauppi and Widgren has tested two alternative explanations of the EU budget distribution across the members states.
+The first is needs view which states that the budget allocation is determined by the principles of solidarity.
+According to this hypothesis the countries with high agriculture sector weighting and or relatively worse economic situation emerge as the major recipi ents of the EU budget.
+In fact some of the previous studies have focused exclusively on this explanation Courchene et al.
+The second explanation is that budget allocation across the members is re flected by the distribution of their political power.
+Thus those countries with more power in the allocation process could receive larger shares of the budget.
+Some studies combine both needs and the power views Kandogan Kauppi and Widgren Aksoy .
+Thus empirical analysis by Kauppi and Widgren shows the strong prevalence of political power motives.
+Their results indicate that political power has much higher weight than needs when determining the allocation of budget expenditures among EU member states.
+The overall purpose of this paper is to reconsider the analysis of Kauppi and Widgren and to challenge their conclusions.
+To do so we extend the original data set up to and introduce alternative model specifications.
+In contrast to the existing studies which have used the Shapley Shubik index as measure of polit ical power we employ different measure the nucleolus.
+It has been argued that the nucleolus is an appropriate power measure in distributive situations as well as good alternative to traditional measures such as the Shapley Shubik index.
+Moreover we apply sophisticated econometric techniques which are more suitable for the analysis.
+The paper is structured as follows.
+Section provides brief introduction on the EU budget including the processes of designing and allocating EU expenditures and revenues.
+In Section we discuss the theoretical properties of two different power indices.
+Specifically we highlight the advantages of the nucleolus over other indices in distributive situations such as the EU budget allocation.
+Finally in Section we specify simple empirical model in order to determine the key drivers for EU budget allocation.
+Section concludes with summary of the main findings in addition to some policy implications.
+EU budget procedure and evolution As mentioned in the Introduction the EU expenditure budget represents significant amount of resources.
+In total expenditures were million.
+Although this is not substantial amount in relative terms just of the EU Gross National Income GNI some crucial policies were developed using EU funding.
+Examples are the Common Agricultural Policy now part of more extensive section on the preser vation and management of natural resources or several policies oriented towards the economic development of some target regions cohesion and competitiveness policies.
+Each EU member also has to contribute to the EU budget by means of GNI based resources VAT based own resources and traditional own resources TOR .
+In the EU expenditure budget amounted to million.
+In the last decades the EU budget has been growing.
+This increasing path can be interpreted as snap For example Montero and Le Breton et al.
+among others.
+Figures on the EU budget are available at http ec.
+that simultaneously captures the history of EU integration and several budgetary reforms.
+Regarding the enlargement process there are some significant facts which could have an impact on the evolution of the EU expenditures.
+In the EU grew from to countries through the integration of Portugal and Spain as new members.
+Similarly Austria Finland and Sweden joined the EU EC in .
+Fur thermore one of the largest phases of expansion occurred in when the EU grew from to member countries.
+Successive EU reforms have changed the structure of the budget.
+In this respect there are some facts that are worth mentioning.
+At the Brussels European Council in February political agreement on doubling in real terms the budget of the Structural Funds between and was reached.
+Subsequently Member States agreed at the Edinburgh European Council in December that the budget for structural operations would be further increased specifically for the cohesion countries Greece Ireland Portugal and Spain.
+Also in Edinburgh Member States decided to strengthen some particular policies such as research and development external actions and financial aid to Central and Eastern European countries.
+Although there were several agreements on setting budgetary limits to the growth rate of expenditure the basis of stringent budgetary discipline was established in the Agenda agreements.
+These reforms have all had an impact on the level and the structure of budget expenditures and have led to some changes in the accounting system.
+The budget has therefore undergone some structural reforms the most significant being those of and .
+Regarding the procedure for elaboration and approval of the EU budget there are several institutions involved.
+The European Commission the Council and the Parliament participate in the process of elaborating the EU budget.
+However over the past decades the role of each institution as well as the voting rules have undergone The new members were the Czech Republic Cyprus Slovak Republic Slovenia Estonia Hun gary Latvia Lithuania Malta and Poland.
+number of changes Kauppi and Widgren .
+The relationship between the Council and the Parliament was controversial until the Edinburgh meeting where an Interinstitutional Agreement between both institutions was established in order to facilitate the process of making budgetary decisions.
+The budget elaboration process involves the following steps.
+First based on the multi annual financial framework in force and the budgetary guidelines for the coming year the European Commission prepares preliminary draft budget.
+Within this stage spending priorities are established plus caps or ceilings to limit the maximum growth rate of different budgetary sections and the total budget.
+Once preliminary draft is drawn up the European Commission submits it to the Council and the Parliament.
+The budgetary authority comprising both institutions amends and subsequently adopts the draft budget.
+The Council is then expected to adopt its position on the preliminary draft budget proposed by the Commission elaborate and approve definitive draft budget.
+Next the Parliament can modify the draft by adopting amendments to the Council position or by proposing some amendments to particular expenses.
+The final proposed document is then approved by simple majority by the Parliament.
+Following this the Council has second reading of the document adopting it by larger majority than that required at the Parliament.
+second reading by the Parliament and the definitive adoption marks the end of the process.
+In this paper we consider the voting decisions of the Council Bindseil and Hantke Kauppi and Widgren .
+Although the Parliament has recently increased their weight in the EU decision process some EU institutional features have sup Usually at least qualified majority is required to adopt budgetary decisions at the Council.
+The Treaty of Lisbon extended the role of the Parliament.
+It was signed by the EU member states on December and entered into force on December .
+From that moment European Parliament could decide on both compulsory and non compulsory expenses extending its power and responsibilities with regard to the budget making process.
+With the entry into force of the Treaty of Lisbon new system known as double majority was introduced.
+It entered into ported the approach based on the voting framework at the Council.
+Power indices the nucleolus versus the Shapley Shubik index In recent decades there has been growing literature both theoretical and applied on power measures.
+However as yet there is no consensus as to the best way to measure power.
+While analyzing the distribution of the EU budget among different countries previous studies have applied the Shapley Shubik index SSI Kauppi and Widgren one of the mostly commonly used power measures in this context.
+By contrast in this study we propose an alternative measure the nucleolus Schmeidler .
+In the following we provide strong arguments to support our choice.
+In the subsequent section we compare how the two indices perform in practice and analyze whether the conclusions reached by Kauppi and Widgren are robust with regard to their choice of power index.
+The general discussion on which power measure is best and which properties it should possess remains open.
+Napel and Widgren therefore divide existing force on November .
+The Nice system remained applicable during the transition period up to October .
+For an interesting discussion on the Treaty of Nice see Heinemann .
+Among others the approval procedure applied during the period analyzed in this research and the qualified majority required at the Council to approve the final EU budget.
+Thus Felsenthal and Machover argue that the SSI is measure of power where stands for purse and it evaluates voter expected relative share of fixed budget.
+As we argue in the paper see also Le Breton et al.
+the nucleolus can also be considered power measure in the distributive setting and can be good alternative to the SSI.
+Consequently in this paper we focus on these two measures.
+At the same time the SSI can also be considered measure of power Felsenthal and Machover which assesses the probability of player casting decisive vote.
+Other measures of power include the Banzhaf index the Johnston index and the Deegan Packel index.
+studies on power indices into two disjoint methodological camps and propose unified framework to link them On the one hand such framework should allow for predictions and ex post analysis of decisions based on knowledge of procedures and preferences.
+On the other hand it must be open to ex ante and even completely priori analysis of power when detailed information may either not be available or should be ignored for normative reasons.
+We address the discussion in specific distributional setting that is the allocation of fixed budget across the members of an organization with the key preference assumption being that each member cares only about their own share.
+Following Napel and Widgren let us consider two requirements in turn.
+First the power measure should be based on the explicit decision making procedures and the knowledge of the preferences.
+To this end it is important that the political analysis takes into account game forms.
+In this respect both the SSI and the nucleolus are suitable measures to analyze bargaining situations such as the distribution of the EU budget.
+Each of the two measures are founded on non cooperative framework in that either of them arises as payoff from well specified bargaining game.
+According to the second requirement one would not want the power analysis to be extremely sensitive to the details of the game form used to describe the non cooperative decision process.
+In the following we show that only the nucleolus passes For instance Gul constructs non cooperative game mimicking bargaining process in the markets.
+One of the main results state that the payoffs associated with efficient equilibria converge to the agents Shapley values as the time between periods of the dynamic game goes to zero.
+Even though Gul bargaining procedure is very natural his results are not relevant for majority games.
+Some examples of less natural bargaining procedure but more general results are Hart and Mas Colell and Vidal Puga .
+As for the nucleolus it has been proved to correspond to the vector of expected payoffs in the legislative bargaining game with random proposers according to Baron and Ferejohn where voters directly put forward proposals and vote over the division of budget.
+If proposal probabilities coincide with the nucleolus then the nucleolus is the unique vector of expected payoffs Montero .
+The equality of the expected payoffs to the nucleolus also holds for other proposal probabilities depending on the voting game.
+this test.
+In order to encompass the idea of robust power measure in our specific distri butional framework we address the bargaining set solution concept for coalitional games Maschler et al.
+The idea behind the bargaining set is that when the players decide how to divide the worth of the coalition the player who is not satis fied with the proposed share may object to it.
+The objection goes against another player calling for this player to share their part with the objecting one.
+The player against whom the objection is made may or may not have counter objection.
+An objection which does not have counter objection is called justified.
+The bargaining set consists of all imputations in which no player has justified objection against any other player.
+It seems that the bargaining set properly describes the decision making procedure within EU institutions see Section .
+Additionally one of the properties of the bargaining set is that contrary to the core it is never empty.
+However the bargaining set is often large in which case there is the problem of choosing unique outcome.
+In such cases the nucleolus is good candidate since it always exists it is unique and it belongs to the bargaining set.
+On the contrary in general the Shapley value is not in the bargaining set.
+The following example supports this argument.
+Let us consider three individuals with individual one being vetoer.
+This means that decision is passed only when player one is present in group voting for the decision however if they are on their own they cannot get the decision passed.
+In such situation the core the nucleolus and the bargaining set coincide and attribute the whole surplus to player one.
+On the contrary the Shapley Shubik index is .
+One may check that under the distribution according to the Shapley Shubik index player one has an objection.
+For example player one can offer player two to share the part of player three.
+In this setting player one has lot of power and only one extra vote is needed to validate the decision.
+The nucleolus models the process of Bertrand competition between players two and three.
+To summarize both the SSI and the nucleolus have foundations in non cooperative bargaining games which make them suitable for ex post political analysis.
+However only the nucleolus satisfies the requirement of being measure that is open to an ex ante analysis of the distributive situations as stated in Napel and Widgren .
+Given our specific framework these arguments allow us to favour the nucleolus versus the SSI in the empirical analysis of the EU budget distribution.
+In the Appendix we provide the formal definitions for the SSI and the nucleolus as well as the figures for both power measures for the period .
+Example In this subsection we provide computations of the SSI and the nucleolus for the first EU Council of Ministers .
+During that period the Council consisted of representatives from six countries.
+The three big countries Germany Italy and France held four votes each the two medium countries Belgium and the Netherlands held two votes each and the little country Luxembourg held one vote.
+passing decision required at least votes in favour of the decision.
+As has been highlighted in number of studies Luxembourg was powerless in such situation.
+Since other member states held an even number of votes Luxembourg was never formally able to make any difference in the voting process.
+The results are summarized in Table .
+According to the nucleolus medium country receives half as much weight as big country.
+This is quite intuitive since in minimal winning coalition big For example Felsenthal and Machover among others.
+minimal winning coalition is group of countries whereby if they all vote in favour of decision it is passed.
+if one of the countries change the vote from yes to no the decision can no longer be passed.
+In this scenario there are two types of the minimal winning coalitions three big countries or two big countries and two medium countries.
+Table The Council of Ministers .
+Country Weight SSI Nucl Germany Italy France Belgium Netherlands Luxembourg Quota Total votes Quota country can be replaced by two medium ones.
+Such substitutability often holds for the nucleolus in contrast to other power indices but it does not hold in all cases.
+As consequence in this case the nucleolus treats all minimal winning coalitions equally.
+It prescribes the total wealth for both types of coalitions as being equal to .
+In contrast according to the SSI the minimal winning coalitions of the first and the second type get different values and respectively.
+We now highlight another interesting feature of the nucleolus.
+In when compared to the big countries get the same power according to the nucleolus.
+However other countries even though they are not dummies get zero.
+This is impossible for the SSI or other power indices but it is not unusual for the nucleolus.
+As result the nucleolus is very different from the SSI and other indices in this example.
+For more detailed discussion see for example Montero .
+See for example Montero .
+Empirical Application Data and empirical model As explained in the Introduction this paper aims to identify significant key drivers and trends for EU budget allocation.
+In order to discuss the findings of Kauppi and Widgren we extend their data set to include observations for the period .
+In terestingly this period covers different phases of EU integration from to EU from to EU from to EU from to EU from to EU and from to EU.
+In this respect general model will be proposed where the budget share on the whole EU budget of each country depends on an index of political power and set of variables representative of budgetary needs.
+The empirical model is presented as follows it where it is the percentage of the total EU expenditure budget allocated to country in the year it is an index of political power for country and period and it is vector of factors representative of country needs in period .
+Finally it represents the error term.
+We have proposed two alternative specifications of the dependent variable follow ing the procedure suggested by Kauppi and Widgren .
+On the one hand we consider the total expenditure budget share that each country gets in the negotiation process exp.
+On the other hand an alternative variable is defined introducing an adjustment to take into account the UK budget rebate and other similar compen Although data for are available this last year was removed from the dataset.
+This is the first year with EU with Croatia as new EU member so in the context of unbalanced panel data methods this observation would need to be dropped since there is only one period for that observation Bluhm Wooldridge .
+We also use some of the original variables proposed by Kauppi and Widgren as independent variables.
+First two different alternatives to measure political power discussed in the previous section are included in the analysis namely the SSI and the nucleolus nucl .
+The latter power index was not originally included by Kauppi and Widgren but has been considered for comparison to be made with the SSI.
+Additionally needs are shown using set of variables each country share of the total agricultural production agri and the ratio of each country GDP per capita and the EU wide GDP per capita income.
+Table shows some descriptive statistics of the main variables This rebate was compensatory payment made to the UK government in .
+The main argument in the rebate negotiations was that high proportion of the EU budget was spent on the Common Agricultural Policy or CAP which benefits the UK much less than other countries as it has relatively small farming sector as percentage of GDP.
+The compensation consists of reallocating some of the original UK monetary contributions to be paid by the remaining member states.
+Sweden and the Netherlands are also included in the calculations.
+Several alternative political power indices have been considered in the estimations such as Banzhaf Johnston Public Good and Deegan Packel indices see Kurz for recent overview on power indices.
+However none of these power indices improved the explanatory power shown by the Shapley Shubik or the nucleolus.
+The Banzhaf and the Johnston indices show similar levels of the adjusted while there are plenty of independent variables that are not significant.
+The Public Good and the Deegan Packel indices seem to be more sensitive to changes in the model specification.
+Budget shares have been calculated using the information taken from the European Commission financial reports.
+The remaining data were taken from the Eurostat statistics website.
+Political power indices have been calculated as described in Appendix .
+Table Summary statistics Variable Mean Std.
+exp adj ssi nucl agri income One may observe that the SSI shows higher dispersion levels as compared to the nucleolus.
+The average expenditure budget percentage received is around .
+It is also worth mentioning that the variables representing budget needs present high levels of dispersion.
+Thus country members are heterogeneous in terms of their economic structure.
+Results In order to carry out sensitivity analysis we have proposed four different speci fications.
+Estimates appear in Tables .
+The four specifications are the result of combining two different dependent variables exp in Tables and exp adj in Tables and with the two political power indices described earlier ssi in Tables and nucl in Tables and .
+Finally Table provides the basis for comparison of the four specifications as marginal effects are reported.
+Regarding the econometric techniques we have considered several models.
+First we keep the pooled baseline Ordinary Least Squares specification OLS originally proposed by Kauppi and Widgren in order for it to be compared with more sophisticated techniques.
+The analysis presented in the current paper suggests un observable heterogeneity due to the strong differences among country members from different perspectives.
+Moreover since the dependent variable is share economet ric methods should be adapted to take this into account.
+Thus OLS seems to be non robust econometric technique in this context.
+In order to resolve any issues associated with the OLS method two fractional methodologies have been proposed.
+First Generalized Linear Model GLM based on probit distribution has been applied.
+Second since our panel data is clearly un balanced an alternative fractional model based on probit distribution has been con sidered FHETPROB.
+Note that the nature of unbalancedness could require models that explicitly allow for heteroskedasticity Wooldridge .
+In both cases clustered option has been used to estimate the variancecovariance matrix.
+Additionally Equation has been extended to include set of variables that consider the effect of the EU enlargement EU.
+In this respect set of dummy variables has been defined EU.
+Those variables take the value of when the number of country members is and respectively and otherwise.
+Furthermore some interactions of these dummy variables with the political power indices have been considered since there could be different impacts of power depending on the number of countries integrated into the EU.
+The dummy variables have been included in OLS denoted by OLS GLM and FHETPROB models.
+Moreover additional dummy variables have been generated Wooldridge in order to capture the panel unbalancedness structure in the context of the FHET PROB specification.
+Assuming that the global panel data set is composed of different subpanels both the outcome and variance equation are allowed to depend on the number of observations in each subpanel.
+The new dummy variables are denoted by tobs tob tobs and take the value when the country is observed for and years respectively and otherwise.
+The results show some general facts that are observed in the majority of cases.
+Both power and needs are significant key drivers of budget allocation.
+Thus the higher the political power the higher the expenditure share.
+Additionally those countries with more intensive agricultural activity and lower relative income emerge as the beneficiaries of EU policies as they receive higher shares of the overall budget.
+Regarding the econometric models and comparing both fractional techniques it seems that FHETPROB enables an encreased significance of the three main variables related to power and needs.
+The inclusion of variance equation based on the unbal ancedness structure helps to refine the results.
+In all the specifications the majority of variables explaining the variance are highly significant.
+When comparing the performance of different models and when focusing on alter native power indices there are also interesting findings.
+In terms of OLS regressions the adjusted values show that models based on ssi have higher explanatory power than those based on nucl .
+However the differences are considerably smaller when dummy variables representative of EU enlargement process are included in the analysis.
+Thus both power indices seem to perform similarly.
+Differences in terms of information criteria aic bic show that fractional models using different power indices are also very close to each other.
+Comparing Tables and the highest lag in information criteria between both power indices is registered for the specification where adjusted budget shares are explained and heteroskedascitity is modelled.
+In this particular case the nucleolus performs better.
+Regarding enlargement two interesting effects are noted.
+First the EU dummy variables show that budget shares decrease with the EU size.
+Thus the larger the number of country members the lower the average budget share.
+Second power interactions with temporal dummies show that there are different impacts of power in different subperiods especially when the nucleolus is included in the specifications.
+In general the period EU is one where country members achieve higher relative returns from their political power.
+When the number of country members experience substantial increase those countries with higher power levels obtain higher relative gains.
+As mentioned earlier Table provides marginal effects allowing the compari Table Total budget shares exp and the SSI OLS GLM FHETPROB ssi agri income ssiEU EU tobs cons lnsigma tobs cluster no yes adj chi aic bic Table Total budget shares exp and nucleolus nucl OLS GLM FHETPROB nucl agri income nuclEU EU tobs cons lnsigma tobs cluster no yes adj chi aic bic Table Adjusted budget shares exp adj and the SSI OLS GLM FHETPROB ssi agri income ssiEU EU tobs cons lnsigma tobs cluster no yes adj chi aic bic Table Adjusted budget shares exp adj and nucleolus nucl OLS GLM FHETPROB nucl agri income nuclEU EU tobs cons lnsigma tobs cluster no yes adj chi aic bic sion of all models and specifications in terms of impact of power and needs.
+OLS techniques tend to overestimate the value of the coefficients while fractional models smooth the estimates since they are more appropriate when modelling shares.
+An other interesting idea emerges where power indices have higher impact on adjusted budget share specifications.
+According to our expectations once the budget shares are adjusted to take the UK rebate and other compensation payments into consider ation the explanatory weight of power increases.
+Nevertheless the relative weight of political power is lower when considering the nucleolus while needs factors become more important.
+There is no doubt that political power matters but not as much as the models with the SSI as power index have shown.
+Thus the specifications based on the nucleolus show more balanced situation between power and needs.
+The result reinforces the idea that the impact of political power on budget share is not as important as Kauppi and Widgren predicted.
+In this respect the original estimates of the SSI by Kauppi and Widgren for the period considering annual data ranged between and between and for the total budget shares and adjusted budget shares respectively.
+The impact of agriculture was estimated in range between and between and for the total budget shares and adjusted budget shares respectively.
+Finally estimated income coefficient registered values between and between and for the total budget shares and adjusted budget shares respectively.
+Table Power versus needs marginal effects OLS GLM FHETPROB Total budget share SSI agri income Total budget share nucleolus nucl agri income Adjusted budget share SSI agri income Adjusted budget share nucleolus nucl agri income Discussion and future research The main contribution of this paper is to highlight the role of political power on the EU budget decisions.
+Various key drivers of budget shares allocated to each EU member country have been identified.
+Both power and needs are significant factors in explaining expenditure budget allocation among EU member states.
+Some previous empirical analysis Kauppi and Widgren show strong prevalence of political power motives.
+Their results indicate that large percentage of budget expenditures can be attributed to selfish power politics leaving small contribution to the so called benevolent EU need based budget policies.
+We have carried out an empirical analysis to revisit the findings of Kauppi and Widgren .
+To this end we have updated their data set originally from to the range has been extended to .
+Additionally we have compared alternative political power measures and have applied more sophisticated and rigorous econo metric techniques.
+We have argued that the nucleolus Schmeidler is good alternative to the SSI when explaining the budget share of EU member states from both theoretical and an empirical perspective.
+Our findings show that under simple econometric specifications both power in dices behave in similar way although the SSI is slightly superior in terms of ex planatory power.
+However when using more sophisticated and adequate econometric techniques the nucleolus seems to perform better than the SSI.
+In particular the nucleolus performs better when considering adjusted budget shares by compensa tions such as the UK rebate and when we adjust for the unbalancedness of the panel data.
+Moreover the higher the number of countries competing for EU budget the higher the impact of political power on budget shares.
+Additionally we find that the relative weight of political power based on the nu cleolus when explaining budget shares is lower than predictions of other models.
+partial explanation may be the fact that the nucleolus can assign zero power to non dummy players which is not the case for the Shapley Shubik and the Banzhaf indices.
+Indeed this occurs for all voting systems until see Appendix .
+Needs also matter and countries with lower relative income levels and broader irrigation sector are recipients of significant amount of EU resources.
+These findings are consistent with the idea that the EU budget is allocated to develop key policies such as the common agricultural policy and the structural funds.
+Although political power has an impact on the EU budgetary decisions this impact seems to be more moderate than estimated in previous literature.
+Definitively the solidarity principle emerges as In general the voting power need not be proportional to the voting weights Felsenthal and Machover .
+However following nave approach we have also performed estimations using the voting weights instead of the power indices.
+The results imply that the spec ifications based on the power indices perform better.
+significant key driver of the EU budgetary allocation.
+Finally we would like to pursue this line of research further through more focused analysis of specific sections of the EU budget.
+When modelling bargaining schemes interactions among different sections of the EU budget will be considered.
+Addition ally further empirical analysis will aim to detect factors that increase the probability of receiving higher budget shares for specific policies.
+Acknowledgements We are grateful to professor Heikki Kauppi who shared the original data set with us.
+We would also like to thank Michel Le Breton Mara Montero Francois Salani and Roberto Martnez Espineira for their input during insightful discussions at the early stages of our work and the Editor and two anonymous referees for their comments and suggestions.
+References Aksoy .
+Who gets what when and how revisited Voting and proposal powers in the allocation of the EU budget European Union Politics .
+Anderson and Tyers .
+Implications of EC expansion for European agri cultural policies trade and welfare in Baldwin ed.
+Expanding the Membership of the European Union Cambridge University Press.
+Bargaining in legislatures American Political Science Review .
+The power distribution in decision making among EU member states European Journal of Political Economy .
+fhetprob fast QMLE Stata routine for fractional probit models with multiplicative heteroskedasticity Technical report.
+Stable money sounds finances Community public finance in the perspective of EMU European Economy .
+Felsenthal and Machover .
+The Weighted Voting Rule in the EU Council of Ministers Intentions and Outcome Electoral Studies .
+Felsenthal and Machover .
+The Measurement of Voting Power.
+Theory and Practice Problems and Paradoxes Edward Elgar Cheltenham.
+Bargaining Foundations of Shapley Value American Journal of Political Science .
+Hart and Mas Colell .
+Bargaining and Value Econometrica .
+The political economy of EU enlargement and the Treaty of Nice European Journal of Political Economy .
+Political economy of eastern enlargement of the European Union Budgetary costs and reforms in voting rules European Journal of Political Economy .
+What determines EU decision making Needs power or both Economic Policy .
+Voting rules and budget allocation in the enlarged EU European Journal of Political Economy .
+The inverse problem for power distributions in committees .
+org abs submitted.
+Le Breton Montero and Zaporozhets .
+Voting Power in the EU Council of Ministers and Fair Decision Making in Distributive Politics Mathematical Social Sciences .
+Maschler Peleg and Shapley .
+Geometric properties of the kernel nucle olus and related solution concepts Mathematics of Operations Research .
+Game Theory Cambridge University Press.
+On the Nucleolus as Power Index Homo Oeconomicus XXII .
+Noncooperative bargaining foundations of the nucleolus in ma jority games and Economic Behavior .
+On the Nucleolus as Power Index in Power Voting and Voting Power Years After edited by .
+Power measurement as sensitivity analysis Journal of Theoretical Politics .
+The nucleolus of characteristic function game SIAM Journal on Applied Mathematics .
+Shapley and Shubik .
+method for evaluating the distribution of power in committee system American Political Science Review .
+Reforming the CAP prerequisite for eastern enlargement in Siebert ed.
+Forming coalitions and the Shapley NTU value European Journal of Operational Research .
+Correlated Random Effects Models with Unbalanced Panels Technical report Michigan State University.
+Econometric Analysis of Cross Section and Panel Data MIT Press.
+Appendix The SSI and the nucleolus in the Council of Ministers Country SSI Nucl SSI Nucl SSI Nucl SSI Nucl SSI Nucl France Germany Italy United Kingdom Belgium Netherlands Luxembourg Denmark Ireland Greece Spain Portugal Austria Sweden Finland ource Adapted from Le Breton et al.
+The SSI and the nucleolus in the Council of Ministers under the Treaty of Nice Country SSI Nucl SSI Nucl SSI Nucl France Germany Italy United Kingdom Belgium Netherlands Denmark Ireland Luxembourg Greece Portugal Spain Austria Finland Sweden Cyprus Slovakia Slovenia Estonia Hungary Latvia Lithuania Malta Poland Czech Republic Bulgaria Romania ource Own elaboration.
+Appendix Technical preliminaries In this section we introduce basic notions commonly used to model voting situations and then briefly discuss the nucleolus and the Shapley Shubik index.
+of players or voters which is often referred to as an assembly.
+The power set contains all the subsets of .
+non empty subset is called coalition.
+The coalition is said to be the grand coalition.
+cooperative game with transferable utility in characteristic function form is pair with the set of players and which is map that satisfies .
+The map is called the characteristic function.
+The value is said to be the value or the worth of coalition .
+For simplicity we refer to these games as games in TU form.
+The game is said to be simple if the value of coalition is either or for all the value of grand coalition is .
+coalition with value equal to is said to be winning and coalition with value equal to is said to be losing.
+winning coalition is minimal if it does not contain any other winning coalition and for all .
+Furthermore the set of winning coalitions is denoted by and the set of minimal winning coalitions is denoted by .
+The simple game is fully determined through the pair .
+if and then .
+monotonic simple game is also called simple voting game.
+where monotonicity Voting situations are often described by weighted majority games for example the one in the EU Council of Ministers.
+if and only if .
+The pair is called representation of the game .
+and player is the dictator.
+measure of power is map from the set of simple voting games to the set of tuples of real numbers.
+The value is the power of player in the game and it satisfies .
+Shapley Shubik Index One of the most famous power measures used in the literature is the Shapley Shubik index.
+Several approaches are used in the literature to present and interpret the Shapley Shubik index.
+Shapley and Shubik apply the following scheme to introduce their index.
+The players vote in order and as majority is reached the bill is passed.
+The critical voter is assumed to be given credit for having passed the bill.
+is assumed.
+For the definitions and properties see Felsenthal and Machover .
+is critical in if and .
+If is not critical in any then is dummy.
+The index is then determined through the assumption of random voting order.
+Definition Let be simple voting game.
+The Shapley Shubik index SSI of player is defined by is critical in for all .
+The advantage of this approach is that it is simple and non technical.
+However the authors emphasize that this scheme is just convenient conceptual device.
+The main shortcoming of this scheme is that this voting model cannot be considered realistic there is no reason why the pivot voter should get all the credit or why the order of the grand coalition formation should matter.
+more advanced methods involving generating functions were not needed.
+The Nucleolus The nucleolus is solution concept for cooperative games which was first formulated by Schmeidler .
+In order to introduce it let us consider characteristic function game .
+For convenience for some vector we define for any .
+with and is called an imputation.
+We denote by the set of all imputations of the game .
+Let be an imputation then for any coalition the excess of is defined as .
+One might interpret this number as measure of dissatisfaction for coalition at imputation .
+be an ordering of the For more detailed discussion see Felsenthal and Machover .
+We say that is lexicographically less than if for the smallest for which .
+We denote this relation by lex min .
+Definition The nucleolus is the set of imputations for which the vector is lexicographically minimal lex min .
+The following recursive procedure is used to characterize the nucleolus.
+By defini tion is the largest excess of any coalition relative to .
+At the first step of the procedure we find the set of all imputations that minimizes for all and .
+The set is called the least core of .
+If it is not unique point we find the set of all in that minimizes the second largest excess and so on.
+This process eventually leads to an consisting of single imputation called the nucleolus Schmeidler Maschler et al.
+The nucleolus recursively minimizes the dissatisfaction of the worst treated coalitions.
+It has been proved that the nucleolus of game in coalitional form exists and it is unique.
+Moreover if the core is not empty the nucleolus is in the core Maschler et al.
+single linear program has to be solved.
+The uniqueness of the solution was verified using the complementary slackness condition.

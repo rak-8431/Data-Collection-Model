@@ -1,0 +1,206 @@
+cellSTORM Cost effective Super Resolution on Cellphone using dSTORM Benedict Diederich Patrick Then Alexander ugler Ronny orster Rainer Heintzmann Leibniz Institute of Photonic Technology Albert Einstein Str.
+Jena Germany Institute of Physical Chemistry and Abbe Center of Photonics Friedrich Schiller University Jena Helmholtzweg Jena Germany benedict.
+de Abstract Expensive scientific camera hardware is amongst the main cost factors in modern high performance microscopes.
+On the other hand cheap consumer grade camera devices can provide surprisingly good performance.
+Widely available smartphones include cameras providing good opportunity for imaging on budget.
+Yet SingleMolecule Localization Microscopy SMLM techniques like Photoactivated Localization Microscopy PALM or direct Stochastic Optical Reconstruction Microscopy STORM are demanding in terms of photon sensitivity and readout noise seemingly requiring scientific grade camera.
+Here we show that super resolution imaging by STORM is possible using consumer grade cellphone camera.
+Trained image to image generative adversarial network GAN successfully improves the signal to noise ratio SNR by compensating noise and compression artifacts in the acquired video stream at poor imaging conditions.
+We believe that cellSTORM paves the way for affordable super resolution microscopy suitable for research and education.
+Our low cost setup achieves optical resolution below nm yielding wide access to cutting edge research to big community.
+Introduction Super resolution by Single Molecule Localization Microscopy SMLM techniques like PALM Photoactivated Localization Microscopy or STORM is well established in biology and medical research.
+Together with other modalities like STED and SIM SMLM revolutionized optical far field microscopy beyond the Abbe limit .
+Typically these methods are connected with costly hardware for excitation and detection .
+Scientific grade sCMOS or emCCD cameras are major cost factor as high photon efficiency and low noise are paramount.
+However the development of mobile phones created surprisingly powerful cameras and sensors worth considering.
+Almost Billion smartphones are actively in use .
+The effect is the availability of high quality cameras with big computational power.
+All that at very low price where each development iteration aims to further optimize not only the image quality but also the general performance of the handheld devices .
+This gave rise to the development of mobile microscopy in hand held devices capable of quantitative phase imaging of biological material by combining the cellphone with customized hardware adapters waterborne parasites .
+Successful attempts to image single molecules using low cost CMOS cameras to build cost for educational environments demonstrate that the imaging quality of such sensors suffices for SMLM.
+The small footprint and availability makes the technology suitable for educational or high bio safety level lab environments as well as rapid prototyping applications where the processing can be done on the cellphone itself to keep size and costs small.
+Commonly smartphone camera sensors are equipped with bayer patterned filters significantly lowering the detetion efficiency compared to monochromatic imaging.
+Recently some new camera modules as in the HUAWEI possess sensitive monochromatic CMOS camera chips.
+However acquiring high quality RAW data using cellphone is still very challenging.
+Simplified hardware abstraction layers embedded into the firmware of the camera module prevent accessing the raw pixel values.
+Compression and noise artifacts are therefore potential problem of imaging with smartphone cameras.
+Nevertheless simple adaption of the mobile phone device common brightfield microscope equipped with an excitation laser combination with tailored image processing algorithms should allow to gain super resolution information well below the diffraction limit.
+First we investigate the image formation process of the smartphone camera and calibrate its noise performance.
+We then investigate the recovery of lost information based on machine learning approaches before we compare superresolved localization images acquired with professional emCCD camera and smartphone.
+Materials and Methods Optical setup The basic STORM system is realized with standard inverted microscope stand AxioVert TV Zeiss Germany equipped with nosepiece stage IX NPS Olympus Japan to keep drift low.
+nm diode laser mW OBIS Coherent USA is focused to the back focal plane of the microscope objective lens ZEISS NA to realize homogenous illumination in the sample plane.
+Using an adjustable mirror it is also possible to change the laser position in the back focal plane.
+This enables background free total internal reflection TIRF illumination.
+An emCCD camera iXon DU Andor UK Table can be used to image the sample in widefield and STORM mode during normal operation.
+For imaging via the cellphone the beam path is switched from the camera port to the eyepiece where common monocular eyepiece is equipped with custom made printed cellphone adapter .
+The cellphone EVA HUAWEI China Table is placed with its camera lens in the Ramsden disk of the eyepiece see Fig in Supplement since an eyepiece images the intermediate image produced by the tube lens of the Axiovert body to infinity.
+Correct imaging is assured when the exit pupil of the microscope is sharply imaged on the cellphone sensor.
+To keep distortions like field curvature or vignetting as low as possible we cropped the video frames to an active area of pixels around the center of the frame.
+Additionally the focus of the photo lens was fixed to infinity to minimize any extra aberrations.
+We use the Bit monochromatic sensor chip Sony IMX Japan Table of the dual camera module.
+Comparison of scientific grade with low cost cell phone camera Image acquisition and reconstruction The aim of the camera manufacturers is to ensure optimal image quality in everyday environments.
+by the small pixels and lens dimensions .
+In contrast to industry standard CMOS cameras which mostly rely on the same sensor types the entire post processing of the acquired images is done by proprietary firmware on dedicated circuit called image signal processor ISP .
+This allows real time optimization of the image quality.
+It is mainly responsible for demosaicing the Bayer pattern to generate RGB images but also reduces the effect of lens aberrations and removes hot pixels or thermal noise .
+autofocus optical image stabilization and encoding of the video stream into less memory consuming formats .
+The smartphone camera is optimized for beautiful rather than accurate images thus the scientific relevant information for SMLM of the position dependent quantity of the photons is partially lost by the on chip processing.
+JPEG MPEG algorithms.
+Recording the unprocessed raw data snap mode makes the use of cellphones even more attractive for science .
+However STORM requires continuous to keep the molecules in the dark state and fast acquisition over several minutes which is incompatible with snap mode acquisition.
+The computational effort to save time series of raw frames makes it impracticable for these measurements.
+Hence we were forced to use the standard time series acquisition mode videomode where the compression of the raw data was unavoidable.
+Acquiring monochromatic video sequences is not part of the cellphone software by default.
+To circumvent this issue we wrote customized APP application based on the Google Android Camera API and an open sourced camera library FreeDcam which enables the full control over the camera parameter like sensitivity ISO focus position exposure time and frame rate as well as the access to the monochromatic chip.
+Following the Camera API the camera acts as server which receives capture requests.
+These encompass hardware settings of an individual frame or sequences of images.
+To capture monochromatic images the vendor specific settings have to be accessed hidden in the JAVA reflection classes.
+Once camera request is processed the camera yields capture result which has to be drawn on surface object and can later be processed by media recorder.
+In case of an Android device the latter can be either JPEG or DNG writer both of which rely on hardware accelerated processing using java native interface JNI.
+using the video codec is also implemented on the ISP.
+To reduce the amount of memory it relies on the exact match integer transform which uses reference images and calculates residual difference images to reduce the amount of redundant information.
+The lossy compression incorporates accurate information of the actual pixel values necessary for precise localization of the fluorophores according to our experiments.
+Neuronal networks for image enhancement In order to reduce imaging artifacts resulting from high pixel noise or strong compression see Supplement we made an implicit black box model an artificial neural network of the camera describing the image degradation process with the aim to recover the image information prior to compression from the measured data.
+Machine learning can learn an implicit model which maps set of input variables onto set of outputs .
+large variety of different network architectures have shown that resulting from prior knowledge single image super resolution interpolation or recovering the optical phase from an intensity image is possible.
+Compared to former approaches based on encoder decoder networks the cost function for the training process is not directly defined but trained alongside the generator.
+This enables customized cost function which fits the model better and avoids issues of blurring the generated results for example in case of the norm .
+Previous approaches trained noise model using adversarial network architectures GAN or directly localized STORM events using an auto encoder or Baysian statistics .
+Here we aimed to enhance the image quality after the raw frames of point emitters were altered by the unknown image preprocessing and compression of the HUAWEI cellphone.
+Following modified version of the pixpix network architecture see Supplement .
+high SNR images reffered to from degraded video frames of real STORM measurements referred to .
+To produce training datasets we developed three different methods to generate to data pairs.
+The first approach is based on purely simulated data where blinking events are degraded based on our camera model described in Supplement .
+second approach holds simulated STORM events with known positions displayed on secondary screen and their recorded frames from the cellphone camera.
+The third method takes localized result from real STORM measurement from cellphone and produces perfect PSFs for each frame and combines it with the noisy video frames.
+It turned out that mixing data based on the first and third method gives the best results.
+Further details on the generation of the dataset can be found in Supplement .
+dSTORM imaging samples Cell samples have been prepared from HeLa cells using the PFA fixation protocol outlined in .
+Microtubuli have been stained using Monoclonal mouse anti tubulin Sigma Aldrich and Goat anti Mouse IgG secondary antibody ThermoFisher Scientific labeled with Alexa Fluor at and dilution respectively.
+All imaging experiments have been conducted in imaging buffer prepared freshly from mM MEA Mercapto ethylamine hydrochloride in PBS and pH adjusted to using NaOH.
+The oxygen scavenging effect from MEA has been proven efficient enough to refrain from additional enzyme based oxygen scavenger systems.
+Results We divide the results into two parts.
+First we show our localized SMLM data using smartphone under optimal imaging conditions which are directly suitable for standard STORM image processing and then we present second less optimal dataset where preprocessing by NN was required to yield results of good quality.
+The less optimal data set should simulate the use of cameras with less quality of not optimal chosen parameters for the acquisition process.
+Localization with Compressed Smartphone Data The reduced SNR signal to noise ratio and additional artifacts from video compression are directly apparent in the image sequences acquired by cellphone camera.
+Nevertheless the robust nature of the reconstruction algorithms enables successful localization of blinking events even under non ideal conditions.
+Here we used the freely available rapidSTORM and ThunderSTORM software which yielded comparable results when reconstructing the final image from recorded data.
+Figure shows the results obtained with cellSTORM from HeLa cells stained for tubulin using AlexaFluor labeled primary secondary antibodies.
+After applying thunderSTORM directly to the thousand acquired video images at fps the structure of microtubuli is clearly resolved at resolution of nm measured using the Fourier ring correlation .
+To compare to conventional STORM data we recorded another series of similar cell using the emCCD camera of our setup.
+Due to the already low photon yield at the cellphone camera we opted against using an beamsplitter to simultaneously record the same area with cellphone and emCCD camera and instead imaged separate cells of the same sample.
+Microtubuli in HeLa cells stained using AlexaFluor labeled antibodies and recorded with the cellphone camera after reconstruction with rapidSTORM and picture obtained through summing all recorded frames equivalent to widefield image.
+No drift correction was applied to the time series.
+Scalebar The images acquired using the professional emCCD camera under identical buffer and illumination conditions yielded final resolution of nm.
+While this number is smaller than for cellSTORM the relative difference is nonetheless surprisingly small.
+Microtubuli in HeLa cells stained using AlexaFluor labeled antibodies and recorded with the Andor emCCD camera after reconstruction with rapidSTORM and picture obtained through summing all recorded frames equivalent to widefield image.
+No drift correction was applied to the time series.
+Scalebar Localization with post processing Especially in poor imaging condition applying our learned black box model described in section turned out to be beneficial.
+Each frame using the trained network before the processed image stack is fed into the localization software.
+Comparison between unprocessed data and processed data.
+The neural network successfully got rid of the pattern effect which is due to the compression of the video stream.
+Scalebar Particularly at low light conditions SNR decreased dramatically.
+The low signal does not only suffer reduced dynamic range but even is clipped to zero below minimum intensity by the sensor and preprocessing hardware.
+Furthermore the video compression algorithm encodes specific block structure into the data where the hard edges are interpreted as blinking fluorophores by the localization software Fig.
+Applying our learned forward model reduces such artifacts significantly Fig.
+The NN was trained on dataset consisting of frames from previously localized emitters from noisy video stream see Supplement .
+In cases where the imaging conditions are good the NN is not necessarily optimizing the result.
+This method is thus especially useful for the wide variety of cameras whose SNR is much worse or the sample preparation leads to low intensity in the STORM experiment.
+next neighbor analysis of the ground truth data of simulated STORM datastack with non processed and preprocessed simulated data stacks with compression artefacts are showing the strength of our NN approach.
+Especially out of focus or by the compression artifact artificially created localization events were successfully eliminated.
+Discussion We have demonstrated the suitability of using modern smartphone camera for imaging beyond the diffraction limit.
+low light performance and artifacts caused by compression and image enhancement algorithms currently unavoidably being introduced by the camera chips we have been able to resolve sub diffraction detail in cytoskeletal structures on level similar to conventional STORM setups.
+Preprocessing by trained neural network albeit being useful in some cases has to be used with care because one can hardly judge what the network really learned.
+The localization uncertainty learned by misaligned data pairs produces blurred results whose resolution is less then unprocessed data.
+Yet it allowed proof of concept recovery of the STORM forward model for the smartphone sensor at poor imaging conditions.
+At the same time it may introduce additional localization uncertainties.
+Conclusions We showed that widely available cellphone cameras can be used for SMLM yielding image quality comparable to much more expensive professional cameras.
+This is milestone in the development of an overall very cost effective SMLM system.
+It also paves the way of making super resolution microscopy widely available which has the potential to accelerate scientific work.
+Specific neuronal processing units inside new cellphones makes it also very interesting to integrate the localization done by NN inside the acquisition device reducing the footprint of this technique significantly.
+Education also benefits from this approach directly where ordinary cellphones are readily available.
+This removes barriers for future research of all levels of society and could bring new contributions to the field of biological and medical research.
+Acknowledgments We thank especially Ingo Fuchs who helped lot in understanding the principles of the acquisition process of cellphone cameras.
+We also thank im for the support of the software design.
+Our project was funded by the DFG Transregio Project TRR TP.
+Supplementary Material Hardware Setup Figure .
+The custom made printed cellphone adaptor in place on the Zeiss Axiovert microscope body Camera Characterisitics characteristic mean variance plot is generated for the HUAWEI camera from set of unprocessed raw images aquired in snap mode Bit DNG of an intentionally defocussed but stationary object see Fig.
+by using the Dip Image cal eadnoise routine.
+It can be seen that the variance does not increase linearly with the mean intensity as it should for shot noise limited sensor .
+The noise parameters extracted from the lowintensity range of the curve are offset ADU gain ADU readnoiseBg RMS at an ISO which was also used during our measurements.
+Especially noteworthy is the low readnoise in Fig.
+However it cannot be guaranteed that the hardware based preprocessing especially in the video mode does not alter this value.
+series of images of dark background acquired in the video mode with the HUAWEI automatically compressed with encoder shows another problematic property.
+The mean of each dark frame over time is shown in Fig.
+It can be seen that the overall intensity is reduced over time.
+This might be thermal problem although the Figure .
+Mean variance plot generated using series ISO of unprocessed raw images snap mode acquired by HUAWEI camera blue points.
+The variance does not increase linear with the mean intensity best fit in red so that there must be additional noise sources in the images.
+Measured values for offset ADU gain ADU readnoiseBg RMS fixed pattern noise BG RMS.
+signal is expected to rise rather than drop.
+This effect however might also be caused by the compression of the incoming signal.
+Unfortunatley the HUAWEI has neither temperature sensor on the chip nor reproducible data compression so that it stays unclear what the reason is.
+In addition the signal drops periodically every at fps which seems to be compression artifact.
+homogeneous although slightly noisy line would have been expected.
+The acquisition of video shows already the drawback and limitations of the compression.
+Mean of dark image acquired with HUAWEI camera and compressed with encoder as function over time.
+The overall decay of the signal and the periodic drop of the signal demonstrates the disadvantages of compressed video signal.
+Equidistant gray lines vertical with spacing show the periodicity of the drop in the intensity signal.
+Looking at Fig it can be seen that the HUAWEI sensor and video compression codec add remarkable amount of noise to an image.
+Imaging techniques that require extensive image processing will have problems using such data.
+However wide field microscopy of bright specimens will be less affected.
+The localization accuracy of SMLM will be impaired the more noise each raw image contains.
+However noise allone will not create artifacts.
+The occurring drop of the overall intensity is no problem either because each image is processed individually and offset variations are automatically accounted for by rapidSTORM and ThunderSTORM.
+Neural Network Architecture and Training Generation of the training dataset Here we describe the generation of the dataset to feed the modified version of the pixpix generative adversary neuronal network detailed described in Supplement .
+adjusted for the effects of compression or noise from captured video frame by applying the trained network.
+We propose three different methods to produce suitable training sets.
+Dataset from camera model simulation We first created data stack of simulated STORM frames using the software testSTORM .
+Parameters of line as well as randomly oriented vesicles structures were chosen according to our experimental conditions.
+In later step we estimated camera model based on the properties determined in Supplement to introduce noise into the data before they were compressed by the .
+The compression ratio was tuned so that the compression artifacts looked similar to the one from the original acquisition Video Quality .
+Combining the decompressed simulated video frames with the position of the ground truth events convolved with the system PSF represent the dataset for training the NN.
+Following this procedure gives only an estimated forward model of the unknown camera black box and therefore most probably does not account for all properties of the data acquired by the cell phone camera.
+The timeseries was played as movie on secondary LCD from another cellphone Sony Xperia IPS LCD Japan and is recorded in the video mode by the HUAWEI at about mm distance.
+Experimental parameters like exposure time and sensitivity ISO as well as the expected PSF point spread function are chosen to correspond to the STORM experiments.
+To avoid moir effect due to the pixelated structure of the ground truth display we slightly defocused the image on the HUAWEI .
+Inhomogeneities in the illumination were compensated by flat fielding the images before they were fed to the NN for training.
+To produce matching dataset where each camera frame corresponds to its equivalent ground truth GT frame displayed on the secondary screen we encoded barcode representing the actual frame number of the ground truth data into the displayed video.
+In post processing step first the barcode is readout and assigned to the equivalent ground truth frame number.
+To avoid any ambiguous overlap exposures between any two frames we took only every rd frame after detecting barcode.
+To account for misalignment between the two frames in the registration procedure we first estimated the affine transformation parameters and later transformed the GT frames using the Dip Image toolbox for MATLAB to have sub pixel accurate registered images.
+Dataset from localized dSTORM data Due to barrel like lens distortions the frames in the previous method section .
+did not match over the entire field of view.
+Thus the NN learned location invariant localization uncertainty.
+The NET based generator of the GAN recovers the PSF at randomly shifted positions based on the misaligned dataset in the range of about quarter of pixel.
+When localizing the processed image series using ThunderSTORM the randomly varying shift of the PSF produces blurry results.
+Therefore we created third way to generate dataset by taking captured STORM time series using the video mode from real biological cells labelled microtubules under optimal conditions.
+After localizing the blinking events using ThunderSTORM for each frame we extract the detected emitters and draw gaussian PSFs according to the fluorophore position on bitmap image.
+To not only learn the forward model from the ThunderSTORM PSF fitting algorithm This enhanced the quality after processing the frames and increases the number of correctly detected blinking events.
+It also successfully accounted for variations in sample background as well as in the camera parameters.
+Network Architecture The registered time location data pairs feed our modified version of the image to image GAN network which was implemented in the open source ML library PyTorch .
+The code is based on the open sourced version described in .
+To circumvent checkerboard like artifact in the reconstruction process we replaced the deconvolution operation in the decoding step of the NET generator by resizeconvolution layer as suggested in based on the nearest neighborhood interpolation method.
+This immediately eliminates the high frequency patterns due to the low coverage of the convolutions in the deconvolution process.
+The neural network NN was trained on Nvidia Titan GPU over frames with equal acquisition parameters like the one in the real STORM experiment taken from method one Supplement .
+and three Supplement .
+We use minibatch SGD and relied on the ADAM optimization scheme with learning rate of and momentum of beta .
+The number of first layer filters in the PatchGANdiscriminator and NET generator was chosen to be each.
+Compared to approaches like the recent published Deep STORM by Nehme et al.
+the here presented GAN does not require particular cost function which tries to produce optimal result with the generator.
+Instead the discriminator tries to distinguish whether the results are coming from the generator or provided by the GT data.
+Hence the GAN should come up with learned forward model which successfully includes all unknown effects to map the acquired camera frames to images which then follow the forward model of the STORM technique much better.
+This facilitates parameter free optimization technique.
+Training and Evaluating the Network Our experiment showed that the training converged to equilibrium after epochs at batchsize of frames which follows in about time effort on an ordinary desktop machine with Gb RAM Intel Xeon octacore and Nvidia TitanX graphics card with GB memory.
+It is worth noting that precise alignment of the data is crucial otherwise the recovered events will be shifted by an unknown amount and the localization fails due to smeared out blinking events.
+Applying the trained network takes about Minutes for stack of fifteen thousand frames of pixels.
+Due to the convolutional following random Markovian fields which is the case for STORM measurements.
+Our approach does not rely on any specific class of imaged objects nor does it need any parameters other than dataset which mimics the experimental data in the sense of acquisition parameters.
+Quantitative Analysis of results using NN To give quantitative measure of how well the NN recovers data suffering from noise and compression artifacts we again simulate STORM dataset from the Lebniz Institute logo Fig.
+using testSTORM based on our camera model proposed in .
+We localize the events using ThunderSTORM and measure the distance between recovered blinking and ground truth positions using MATLAB function knnsearch.
+Histogram in where we compare the distance between the ground truth positions and the detected localization from unprocessed and NN processed data.
+From this and the reconstructed SMLM images in unprocessed data and NN processed data it is clearly visible that the NN successfully distinguish between true blinking events and detected events coming from noise or compression artifacts.
+Number of detected events compared to ground truth unprocssed video NN processed video Especially for experiments where noise is dominant the NN is capable to differentiate between false positive and true blinking events.
+From the histogram in Fig.
+giving the distances between nearest neighbors in GT and unprocessed as well as GT and NN processed events for each frame it is clearly visible that the NN enhances the localization accuracy.

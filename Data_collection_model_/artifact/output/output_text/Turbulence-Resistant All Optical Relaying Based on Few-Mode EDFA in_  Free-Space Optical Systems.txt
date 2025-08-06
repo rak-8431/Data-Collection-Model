@@ -1,0 +1,274 @@
+JOURNAL OF TEX CLASS FILES VOL.
+XX XXX XXXX Turbulence Resistant All Optical Relaying Based on Few Mode EDFA in Free Space Optical Systems Shanyong Cai Member OSA Zhiguo Zhang and Xue Chen Abstract We investigate the communication performance of few mode EDFA based all optical relaying system for atmo spheric channels in this paper.
+dual hop free space optical communication model based on the relay with two mode EDFA is derived.
+The BER performance is numerically calculated.
+Compared with all optical relaying system with single mode EDFA the power budget is increased by dB and dB at BER under the refractive index structure constant and respectively when few mode fiber supporting modes is utilized as the receiving fiber at the destination.
+The optimal relay location is slightly backward from the middle of the link.
+The BER performance is the best when mode dependent gain of FM EDFA is zero.
+Index Terms free space optical communication relay few mode fiber EDFA.
+NTRODUCTION ECENTLY free space optical FSO communicationsystems have attracted lot of attention for its high bandwidth unlicensed spectrum and high security .
+However in FSO system atmospheric turbulence results in reduced transmission distance and degraded bit error rate BER.
+variety of techniques have been proposed to mitigate atmospheric turbulence fading including spatial diversity wavefront correction and relay assisted optical communication system .
+Relay assisted transmission system relays the data signal from the source to destination through intermediate nodes relays.
+It exploits the fact that the turbulence induced fading variance is distance dependent and yields improved transmission distance and BER by taking advantage of the shorter hop distances .
+Moreover relaying systems support optical connection between source and destination which do not have line of sight.
+The current literature on relaying system including serial and parallel electrical relaying and all optical relaying .
+Compared with electrical relaying where the relays employ optical to electrical OE and electrical to optical EO convertors all optical relaying avoids the requirement for highspeed electronics and electro optics.
+The state of art all optical relaying system is based on single mode SM erbium doped fiber amplification EDFA which only receives and amplifies the power of spatial fundamental mode Gaussian .
+Shanyong Cai Zhiguo Zhang and Xue Chen are with State Key Laboratory of Information Photonics and Optical Communications Beijing University of Posts and Telecommunications Beijing China.
+This work is supported by National Natural Science Foundation of China No.
+and No.
+and the Fundamental Research Funds for the Central Universities.
+Thus the turbulence induced fading variance at the relay is high which limits the hop distance.
+If multiple spatial modes are received and amplified the turbulence induced fading at the relay will be improved.
+Recently spatial division multiplexing SDM optical fiber communication system has attracted lot of attention for its ability to increase system capacity.
+Few mode fiber FMF components like FMFs and fewmode erbium doped fiber amplifications FM EDFAs have been fabricated and implemented in SDM optical fiber communication system.
+FMF components have also been paid attention to in FSO systems .
+For example experimental results show that the relative standard deviation RSD of turbulence fading can be significantly improved by using FMF receiver compared with single mode fiber SMF receiver .
+Moreover FM EDFAs which could receive and amplify several spatial modes simultaneously have been used in preamplified receiver in FSO system at ECOC to resist turbulence .
+In this paper scheme of FM EDFA based all optical relaying system to resist turbulence for atmospheric channels is proposed which is the extension of our earlier work on CLEO .
+The relay is composed of two mode EDFA with two mode fiber TMF pigtails.
+At the relay the TMF pigtail is utilized as receiver leading to the improvement of the turbulence induced fading.
+After FM EDFA the mixed spatial modes field is equally amplified and forward to the destination.
+Compared with previous SM EDFA based relaying system the simulation resuls show that system BER is optimized for both fixed and variable gain amplification under atmospheric turbulence.
+DUAL HOP FSO MODEL BASED ON FM EDFA In this section we develop model for dual hop FSO system based on FM EDFA.
+Firstly the scheme is given.
+Secondly the signals and noises at the destination terminal for dual hop FSO communication systems are obtained according to the general approach introduced in .
+Scheme The scheme of FM EDFA based dual hop transmission system is shown in Fig.
+The relay is composed of receiving lens FM EDFA and transmitting lens Fig.
+At the input end of relay the signal and background light is coupled into FMF pigtail of FM EDFA.
+In the remainder JOURNAL OF TEX CLASS FILES VOL.
+XX XXX XXXX rb db SMF TMF FMF TMF FMF Source Relay Destination Relay Structure Parameters Relay Fig.
+The schematic of dual hop all optical relaying system based on FM EDFA the relay with SM EDFA and the relay with FM EDFA.
+SMF FMF specifications.
+Structure parameters for all optical relaying system with SM EDFA FM EDFA.
+of this paper assuming FM EDFA only supports two modes LP mode and degenerate LP modes.
+Assuming the mode dependent gain of FM EDFA is zero the noisy spatial mode fields are equally amplified by FM EDFA and forwarded to the destination.
+FMF which supports modes or is placed on the destination to collect light field.
+The optical links between source and relay and between relay and destination are atmospheric turbulence channels.
+The light field is distorted by atmospheric turbulence in the links.
+The fiber specifications and link parameters are shown in Fig.
+The source destination link length is .
+The relay is placed in the middle of the link .
+SMF at Source Relay or FMF at Relay Destination is placed on the focal point of transmiting receiving lens.
+SMF is commercially available SMF fiber.
+The mode field diameter of SMF is .
+FMF is taken to be graded index fiber with profile parameter thus the spatial distribution of core mode in the FMF is given by exp cos sin At this time the coupling efficiencies from free space to LP mode in SMF FMF are the same and all equal to without atmospheric turbulence.
+Compared with SM EDFA based all optical relay Fig.
+FM EDFA based relay characterizes lower turbulence fading RSD.
+In analogy with aperture averaging the reason can be attributed to mode averaging where multiple spatial modes contained in the turbulence induced distorted light field are received simultaneously.
+In addition the average receiving power at the relay with FM EDFA is higher than that with SMEDFA.
+In moderate to strong turbulence the average receiving power can be increased by dB for TMF compared with SMF .
+After SM EDFA or FM EDFA the fixed amplification gain of EDFA keeps the average relay output power constant at .
+Model Channel Model The considered system operates at wavelength nm with on off keying OOK and direct detection DD.
+The temporal random atmospheric channel impairments are denoted by for the th hop.
+The channel impairments usually can be formulated as .
+attn denotes the atmospheric attenuation caused by absorption and scattering effects where attn and represent the attenuation coefficient and hop distance respectively.
+It can be considered constant since the weather changes slowly over long time.
+denotes impair ment caused by the spatial spread of the optical beam and also can be considered constant for given transmitting beam diameter and link distance.
+denotes turbulence induced fading factor and is random coefficients.
+In this paper to obtain when FMF is utilized as receiving fiber in the two hops atmospheric turbulence is simulated by phase plates with appropriate randomness.
+Turbulence phase plates are generated via Fourier Transform method .
+The basic idea is using atmospheric phase where is the amplitude constant are the associated Laguerre polynomials and is constant relating modal diameter.
+is set so the mode field diameter of LP mode is which is equal to that of OFS FMFs Fig.
+For relaying system with FM EDFA the transmitting lens focal lengths of the first and second hop are cm and .
+cm respectively Fig.
+to ensure that the diameter of the output beams are the same.
+The receiving lens focal lengths of the first and second hop are equal to cm Fig.
+In addition in relaying system with SM EDFA the receiving lens focal lengths of the first hop is set to cm for fair comparison with relaying system with FM EDFA Fig.
+JOURNAL OF TEX CLASS FILES VOL.
+XX XXX XXXX spectrum according to atmospheric turbulence theory to filter Gaussian random noises.
+The phase screen in space is calculated by IFFT .
+where is the variance of phase spectrum and is matrix of complex Gaussian random numbers.
+is the atmospheric coherence length which denotes the turbulence strength and is function of refractive index structure constant link distance and optical beam.
+For Gaussian beam can be approximated by the simple expression .
+where is the refractive index structure constant is the wave number is link distance and are the parameters related to the beam waist divergence angle of transmitting Gaussian beam and transmission distance .
+The detailed derivation of and can be referred to reference .
+In this paper is used to characterize the effect of turbulence on FSO beams where mm is the transmitting beam diameter in our scheme.
+Source destination length sd is used to calculate .
+denotes the background radiation power spectral density where and are the background radiation power of single mode and the optical bandwidth of the system respectively.
+The background radiation noise is modeled as white Gaussian noise in space thus values of corresponding to three spatial modes are the same.
+Following the approach in the electric field corresponding to the background radiation in is written as sum of cosine terms at frequencies with center frequency optical center frequency where denotes the spacing of the considered frequencies.
+denotes random phase corresponding to the th mode.
+is the spatial complex amplitude of the th fiber mode.
+FM EDFA is followed to amplify the received electric field.
+ASE noise is introduced after FM EDFA.
+For amplification fixed gain or variable gain can be employed.
+The fixed amplification gain keeps the average output power of the relay limited at and is expressed as fixed sp where is the average channel impairment of first hop with .
+represents the total background radiation power of three modes.
+sp is the amplifier spontaneous emission factor.
+The variable amplification gain keeps the output power of relay stabilized at constant value at all times and is given by sp var .
+sp Channel impairment required in the above equation can be estimated at the relay based on pilot symbols emitted by the source.
+For the sake of brevity in the remainder of this paper EDF represents both fixed and var of the relay and supposing .
+The total electric field at the destination is given by mn Destination Relay FM EDFA Channel model HH EDFA Fig.
+Channel model of the dual hop relaying system with FM EDFA.
+Dual Hop Transmission Model Based on FM EDFA diagram of dual hop model with FM EDFA is shown in Fig.
+For relay at the input port of FM EDFA the total received electric field is composed of three spatial modes including two degenerate modes and is the sum of the signal electric field and the background radiation electric field which is the superposition of multiple spatial mode fields supported by the receiving FMF in the destination.
+The time dependent component is given by ASE xP HH cos mn cos mn EDF xP mn cos ASEmn where and denote the transmit power of the source and the transmitted OOK symbol.
+represent fading coefficients from transmitting LP mode to the th fiber mode of FM EDFA in the first hop which is the add of signal light electric field background radiation electric field at the cos JOURNAL OF TEX CLASS FILES VOL.
+XX XXX XXXX relay ASE noise after FM EDFA ASE and background radiation electric field at the destination .
+and HH EDF mn where mn denote the fading coefficients from the th spatial mode at relay to the th spatial mode at the destination for the second hop Fig.
+sp EDF is the spectral density of the ASE noise.
+mn ASEmn and in are mutual independent random phase.
+At the destination after photodetector PD the optical signal is converted into electrical signal.
+The expression of the photocurrent is as follows photo where denotes the responsivity of the PD and .
+denote the efficiency of PD and the charge of an electron respectively.
+The useful signal terms and unwanted noise terms can be obtained by inserting into .
+Following the approach in reference the expressions of these terms are as follows.
+Signal Direct Current term RxP HH .
+Background Direct Current terms ASE xP HH ASE Direct Current term ASEASE mn .
+mn Signal Background Beat Noise mn xP HH EDF xP HH where and denote the variance of beat noise between signal and relay background radiation and that of beat noise between signal and destination background radiation respectively.
+Signal ASE Beat Noise mn .
+RN EDF mn Background ASE Beat Noise mn RN ASE where and denote the background direct current at relay and destination respectively.
+Background Beat Noise EDF mn EDF which is composed of relay background ASE beat noise and destination background ASE beat noise.
+Shot Noise shotoff ASEASE shoton shotoff qI where shotoff and shoton denote the shot noise variances for transmit symbol and respectively.
+In addition to the noise terms discussed above the impact of thermal noise of PD at the destination is also important.
+Finally the total noise variance of relaying system is off th shotoff ASE for transmit symbol and on off qI ASE for transmit symbol with thermal noise variance th KTB .
+is the Boltzmann constant is the temperature in Kelvin and is the photodetector load resistance.
+In general the model for dual hop transmission mn in jn mn EDF where and denote the variance of the relay background radiation beat noise the destination background radiation beat noise and the relay destination background beat noise respectively.
+is the electronic bandwidth of the system.
+The total backgroundbackground radiation beat noise variance is given by .
+JOURNAL OF TEX CLASS FILES VOL.
+XX XXX XXXX system based on FM EDFA is composed of signal current in and the noise variances in and .
+In the remainder of this paper the performance comparison between dual hop transmission system with FM EDFA and dual hop transmission system with SM EDFA will be given where the model for dual hop transmission system based on SM EDFA can be obtained when only LP mode is considered at the relay.
+NUMERICAL RESULTS To evaluate the system performance we present simulation results for BER of dual hop all optical relaying system with FM EDFA.
+At first the system parameters of the relaying system is given in Table .
+The system operates at bit rates BR Gpbs.
+The BER is averaged over different fading states with bits transmitted per fading state.
+TABLE YSTEM ARAMETERS In the presence of atmospheric turbulence atmospheric fad ing coefficients are time varying.
+With the aid of the turbulence screens generated by Fourier Transform method the values of are calculated over fading states.
+Considering the refractive index structure constant and no atmospheric attenuation the statistical distribution of values of denotes the atmospheric fading at the relay is displayed in Fig.
+Obviously the average value of fading at the relay with FMEDFA .
+dB is smaller than that of the relay with SM EDFA SM .
+The atmospheric fading at the relay with FM EDFA shows narrower distribution RSD is restrained by which is expected to bring improved BER for all optical relaying system.
+FMF which supports modes or is placed on the destination.
+For the BER for dual hop relaying system with SM EDFA or with FM EDFA is given in Fig.
+shows the BER vs transmitting power under fixed and variable gain with .
+With the increase of transmitting power the BER of fixed gain relaying system with FM EDFA decreases faster than that of relaying system with SM EDFA.
+The power budget is increased by .
+dB at BER compared with fixed gain relaying system with SM EDFA.
+The reason is mainly due to the increase of signal dependent noise.
+When signal dependent noise is the major noise the SNR of two relaying system is optimized.
+At this time for the turbulence resistant effect of FM EDFA BER performance of fixed gain relaying system with FM EDFA is better.
+BER vs transmitting power under atmospheric turbulence and clear air attn .
+dB km with SM EDFA or with FM EDFA when FMF supporting one mode is utilized as receiver at the destination.
+With the increase of turbulence level the growth of power budget for fixed gain relaying system with FM EDFA is more obvious compared to the fixed gain relaying system with SMEDFA.
+shows the BER performance considering the refractive index structure constant .
+and attenuation coefficient attn .
+Obviously the BER of relaying system with FM EDFA is always better.
+The power budget is increased by .
+Furthermore the power budget is increased by dB at BER under .
+to Fig.
+with the increasing intensity of turbulence the turbulence compensation effect of FM EDFA is becoming more and more obviously.
+In general the stronger the turbulence is the better the performance of FM EDFA based relaying system is than the relaying system with SM EDFA.
+also depict the BER of variable gain relaying system with SM EDFA or with FM EDFA as function of Fig.
+The statistical number of values of atmospheric fading of the first hop in the range of dB .
+BER vs transmitting power under turbulence and haze attn .
+dB km with SM EDFA or with FM EDFA when FMF supporting one mode is utilized as receiver at the destination.
+The performance of both fixed amplification gain and variable amplification gain is considered.
+BER vs transmitting power for FM EDFA with different modedependent gain MDG under weak turbulence and haze attn .
+dB km in fixed gain amplification system.
+BER vs transmitting power under the parameters and attn .
+dB km for the fixed amplification gain and variable amplification gain relaying system with SM EDFA or with FM EDFA when FMF supporting one mode is utilized as receiver at the destination.
+transmitting power.
+The BER performance of the variable amplification gain is always outperform that of the fixed amplification gain.
+Different from the fixed gain system the BER of variable gain relaying system with SM EDFA is superior to that of variable gain relaying system with FMEDFA under weak to moderate turbulence .
+and .
+To comment on whether the mode dependent gain MDG of FM EDFA have an impact on the system performance MDG of FM EDFA is taken into account for fixed gain amplification relaying system in Fig.
+The performance is the best when MDG and little bit worse when MDG dB the gain coefficient of LP mode is twice that of LP mode.
+To analyze the optimal relay placement of dual hop relaying Fig.
+BER vs transmitting power for FM EDFA based relaying system with different relay locations km .
+km and km respectively under weak turbulence and haze attn .
+system with FM EDFA.
+shows the BER performance corresponding to different relay locations km .
+is the link lengths of the first hop.
+The total source destination length is km .
+The best BER performance occurs at km under atmospheric turbulence and haze attn .
+For fair comparison the focal lengths of receiving lenses of relaying system with different relay locations are optimized to achieve the maximum coupling efficiency.
+Using FMF supporting multiple spatial modes at the destination can further increase the system performance.
+give the BER for dual hop relaying system for and respectively.
+Similar to the relaying system with the BER performance of the fixed gain relaying system with FM EDFA is superior to that of the fixed gain relaying system with SM EDFA.
+For the power budget is increased by .
+dB and dB at BER under the refractive index structure constant JOURNAL OF TEX CLASS FILES VOL.
+BER vs transmitting power under left weak turbulence and clear air attn .
+dB km centre weak turbulence and haze attn .
+dB km and right moderate turbulence and clear air and attn .
+dB km for the fixed and variable gain amplification relaying system with SM EDFA or with FM EDFA.
+TMF is placed on the destination to collect light.
+BER vs transmitting power under left weak turbulence and clear air attn .
+dB km centre weak turbulence and haze attn .
+dB km and right moderate turbulence and clear air and attn .
+dB km with SM EDFA or with FM EDFA.
+four mode fiber is placed on the destination.
+and respectively.
+For the power budget is increased by dB .
+dB and .
+dB at BER under the refractive index structure constant and respectively.
+Under the same at BER the increase of power budget for FM EDFA based relaying systems with or are larger than that with .
+Moreover when four mode fiber is placed on the destination the BER of the variable gain system with FM EDFA is also always better than that of the variable gain system with SM EDFA Fig.
+which is different from the relaying system with Fig.
+In addition under the same turbulence level the bigger the value the smaller the transmitting power required for the same BER.
+ONCLUSION FM EDFA based all optical relaying system is proposed in this paper to resist atmospheric turbulence.
+Atmospheric turbulence is modeled with turbulence phase screen.
+At the relay using FM EDFA as the receiver leads to the improvement of the turbulence induced fading which is expected to bring improved BER for all optical relaying system.
+model for dual hop FSO system with FM EDFA is derived and the BER performance of FM EDFA based relaying system is given.
+Compared with relaying system based on SM EDFA the BER of FM EDFA based relaying system is always superior to that of SM EDFA based relaying system for the fixed gain amplification.
+When FMF supporting or spatial modes is placed at the destination the BER performance of relaying system will be further improved.
+at BER the power budget of the fixed gain relaying system with FM EDFA is increased more than dB than that of the fixed gain relaying system with SM EDFA.
+In general the proposed FM EDFA based all optical relaying systems have better communication capacity for its turbulence suppression ability and have potential to be used in future last mile FSO systems.
+Khalighi and .
+Uysal Survey on free space optical communication theory perspective IEEE Commun.
+Kahn Free space optical communication through atmospheric turbulence channels IEEE Trans.
+JOURNAL OF TEX CLASS FILES VOL.
+Uysal and .
+Kavehrad BER performance of freespace optical transmission with spatial diversity IEEE Trans.
+Love Wave front correction and production of Zernike modes with liquid crystal spatial light modulator App.
+Uysal Relay assisted free space optical communication IEEE Trans.
+Nasiri Kenari BER analysis of cooperative systems in free space optical networks .
+Lightwave Technol.
+Abou Rjeily and .
+Slim Cooperative Diversity for Free Space Optical Communications Transceiver Design and Performance Analysis IEEE Trans.
+Nasiri Kenari Free space optical communications via optical amplify and forward relaying .
+Lightwave Technol.
+Kumar All optical multihop freespace optical communication systems .
+Lightwave Technol.
+Michalopoulos and .
+Schober EDFA based alloptical relaying in free space optical systems IEEE Trans.
+Uysal All optical amplify and forward relaying system for atmospheric channels IEEE Commun.
+Experimental investigation of all optical relay assisted Gb FSO link over the atmospheric turbulence channel .
+Lightwave Technol.
+Uysal Optimal relay placement and diversity analysis of relay assisted free space optical communication systems .
+Netw.
+Hranilovic Amplify and forward strategy using MRC reception over FSO channels with pointing errors .
+Netw.
+Richardson .
+Fini and .
+Nelson Space division multiplexing in optical fibres Nat.
+Photonics vol.
+Xia Space division multiplexing the next frontier in optical communication Adv.
+Photonics vol.
+Sillard Few mode fibers for space division multiplexing in Optical Fiber Communication Conference Anaheim California .
+Modedivision multiplexed transmission with inline few mode fiber amplifier Opt.
+Woodward Free space to single mode collection efficiency enhancement using photonic lanterns Opt.
+Ono and .
+Ito Mitigation of fading caused by atmospheric turbulence with FMF coupling and maximum ratio combining used in free space optical transmission of Gb BPSK in ECOC pp.
+Free space to few mode fiber coupling under atmospheric turbulence Opt.
+Turbulence resistant free space optical communication using few mode preamplified receivers in ECOC .
+Experimental comparison of mode and single mode coupling over km free space link in Proc.
+SPIE Free Space Laser Communication and Atmospheric Propagation Vol.
+Performance enhancement of free space optical communications under atmospheric turbulence using modes diversity coherent receipt Opt.
+Shanyong Cai Zhiguo Zhang Xue Chen Few mode EDFA based alloptical relaying system for atmospheric channels in CLEO San Jose California .
+Simulating atmospheric turbulence using spatial light modulator based on fourier transform in CLEO San Jose California .
+Andrews and .
+Phillips Laser Beam Propagation Through Random Media nd ed.
+Olsson Lightwave systems with optical amplifiers .
+Lightwave Technol.
+degree in information and communication engineering from Beijing University of Posts and Telecommunications BUPT Beijing China degree in optics from South China Normal University Guangzhou China in .
+He currently holds postdoctoral position with the Institute of Information Photonics and Optical Communications BUPT.
+His research interests include space division multiplexing SDM free space optical communication FSO and orthogonal frequency division multiple access OFDMA PON.
+degree from Shandong University Shandong China degree from Beijing University of Posts and Telecommunications BUPT Beijing China in .
+He is now an associate professor of Institute of Information Photonics and Optical Communications BUPT.
+His main research interests include free space optical communication optical fiber sensor and optical access networks.
+degree from Dalian University of Technology Dalian China degree from Beijing University of Posts and Telecommunications BUPT Beijing China in .
+She is now professor of Institute of Information Photonics and Optical Communications BUPT.
+Her main research interests focus on backbone optical transmission and optical access networks.

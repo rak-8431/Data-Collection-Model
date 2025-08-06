@@ -1,0 +1,341 @@
+Article Theoretical Limits of Star Sensor Accuracy Marcio .
+Fialho and Daniele Mortari INPE National Institute for Space Research Av.
+br Texas University College Station TX USA mortaritamu.
+This paper is revised version of the work previously published in as doctorate thesis chapter.
+Received date Accepted date Published date Abstract To achieve mass power and cost reduction there is trend to reduce the volume of many instruments aboard spacecraft especially for small spacecraft cubesats or nanosats with very limited mass volume and power budgets.
+With the current trend of miniaturizing spacecraft instruments one could naturally ask if is there physical limit to this process for star sensors.
+This paper shows that there is fundamental limit on star sensor accuracy which depends on stellar distribution star sensor dimensions and exposure time.
+An estimate of such limit is given for our location in the galaxy.
+Keywords star sensors star trackers attitude sensors stellar distribution photometry astrometry star catalogs fundamental limits .
+Introduction Many progresses in variety of fields in science and technology could be accomplished thanks to the miniaturization obtained in microelectronics in the recent decades.
+One of the most remarkable examples is the prediction by Gordon Moore that the computational power would increase exponentially an empirical observation that became known as Moore law .
+Yet this rate of improvement is not expected to last forever.
+Eventually fundamental limit will be reached when the size of transistors reaches atomic scales.
+Likewise in other fields of science and technology fundamental limits to miniaturization and performance improvements are often found.
+For instance in the field of telecommunications there is theoretical minimum amount of energy that must be spent to transmit bit in digital message from one point to another within given time interval being this quantity closely related to Planck constant .
+Hence it is natural to ponder whether there is fundamental limit to the accuracy attainable by star sensors given constraints such as the volume in space it occupies the length of time available for observations and the distribution and brightness of stars around it.
+An attitude sensor is any instrument used aboard spacecraft to provide data to estimate its orientation in space attitude.
+In order to do so they use variety of attitude sensors such as sun and horizon sensors magnetometers and star sensors specifically star scanners for spinning spacecraft and star trackers for three axis stabilized spacecraft .
+Star trackers STRs are among the most accurate attitude sensors available for spacecraft use by providing absolute triaxial attitude measurements with errors typically in the order of few arc seconds or less .
+These sensors are in essence computerized optical cameras with the appropriate software for star extraction star identification and attitude determination.
+Reference provides good explanation on how star trackers work.
+limits that cannot be overcome by technology of improvements for our location in our galaxy.
+These estimates are useful as basis for assessing real star sensors as to their potential for improvements through technology advancements.
+We will not discuss in this work practical limitations faced by existing real world star sensors such as readout noise non ideal point spread function PSF in centroiding and distortions introduced by the optics since these limitations have already been well covered by existing literature .
+Even though our discussion will focus on an idealized star tracker the limits derived here are also applicable to star scanners and any other possible future type of star sensor regardless of the technology employed.
+This work is organized as follows Section describes the methodology used Section presents and discusses the results Section describes how the model adopted here could be improved and Section concludes this paper.
+Methodology and Model Description The star sensor model analyzed in this work is an ideal spherical star tracker capable of measuring the direction and energy of every photon incident on its surface.
+This ideal STR is able to observe stars from any direction that is it has field of view of sr.
+The knowledge on the incoming direction of photons in this model is limited only by diffraction at the star tracker aperture assumed to be circular with the same radius of the STR itself.
+In other words it is assumed that the STR aperture is given by the projection of the STR body on plane perpendicular to the direction of incoming photons.
+provides sketch of the STR model adopted in this work.
+In this model the accuracy of the centroids of each star is limited only by diffraction and shot noise.
+These effects depend only on the STR aperture stellar spectra and integration time exposure time.
+This ideal STR is completely black as it absorbs every photon impinging on it.
+Sections and provide more details on the assumptions adopted in this model.
+Ideal star tracker STR model with stars on the background.
+To aid visualization unrealistically represented by gray sphere here.
+Basic assumptions The following basic assumptions were made the star tracker has spherical shape with diameter it is able to detect every photon of stellar origin impinging on its surface it is capable of registering the incoming direction and energy of every detected photon with an accuracy limited only by Heisenberg Uncertainty Principle only photons detected during period of length the exposure or integration time are considered for attitude determination of it is at absolute zero temperature the coordinates of the stars in an inertial reference frame with origin in the star tracker are known with absolute precision an unbiased optimal estimator is used to determine the star sensor attitude and computations are performed with infinite precision measurements obtained with this ideal STR are not merged with external measurements Assumption implies that the STR field of view is sr in other words it is capable of observing the whole celestial sphere simultaneously fact that coupled to its spherical shape implies that the accuracy of this ideal STR does not depend on its attitude .
+Assumption and the fact that every photon is detected implies that the optics are ideal transmission with no defocusing and blurring except for the blurring dictated by diffraction.
+Assumption means there is no noise of thermal origin within the star tracker.
+Assumptions and limit the number of photons that will be observed by the ideal STR.
+If exposure time were not constrained it would be possible to get attitude measurement uncertainty as low as desired just by increasing the exposure time.
+In addition this model does not consider the possibility of combining current observations with previous observations to improve accuracy.
+Assumption also implies that the STR is able to measure just photons and no other particles .
+Assumption implies that the star catalog is perfect and that all corrections needed to bring the coordinates brightness and colors from the star catalog reference frame origin to the STR location corrections for stellar aberration parallax and redshift blueshift are performed with no errors.
+Assumption expresses the goal of obtaining lower bound on attitude error for single star tracker used in isolation.
+If measurements from multiple sensors were permitted to be merged significant improvement in attitude measurement accuracy would become possible.
+For example by interferometrically combining measurements from small number of STRs mounted in rigid structure and separated by distance much greater than their diameters it would be possible to improve attitude determination by many orders of magnitude in comparison to the theoretical estimate presented in this work with attitude uncertainty being roughly inversely proportional to the distance between them .
+Simplifying assumptions In addition to the previous assumptions to make this study feasible the following additional assumptions were also made the whole Universe is assumed to be composed only by stars are considered as polychromatic point sources of light stellar spectra are approximated by the spectra of black bodies that best match the cataloged star intensity given by star catalogs adopted here all Solar System bodies including the Sun are disregarded stellar proper motion is disregarded the star tracker is not rotating it is assumed that each detected photon can be univocally associated with the star from where it originated The only other particle known to science that could perhaps convey better the positions of stars are neutrinos emitted at their core.
+However these particles interact so weakly with ordinary matter that their detection in star sensors is currently impossible and may never become reality.
+Ideally the actual spectra of stars should be used at least for the brightest stars something to be attempted in future works.
+Section discusses the adequacy of this approximation.
+of stars are considered to be at an infinite distance.
+Simplifying assumption means that we are not considering as additional sources of attitude information extended bodies such as interstellar clouds given that these sources are difficult to precisely model and would hardly significantly increase our attitude knowledge.
+However it does not necessarily mean that all non stellar pointlike sources will be excluded from analysis.
+This means simply that any non stellar pointlike source present in star catalogs such as some quasars and some distant galaxies will be treated as if they were stars.
+Regarding assumption had the star sensor be rotating but with knowledge of the precise instant each photon were detected and very accurate knowledge of its own angular velocity vector it would be possible to compute the incoming direction of every photon in non rotating reference frame attached to the star sensor thus reducing the problem of attitude determination of spinning star sensor to the problem of attitude determination of non rotating star sensor.
+This makes the limits derived in this work also applicable to star scanners and other possible future types of star sensors.
+Our computations disregard the Sun and other Solar System objects as additional references for attitude determination since these sources are difficult to model accurately.
+Also being the Sun many orders of magnitude closer and brighter than the other stars from our vantage point in the Universe it is too bright to be directly observed by most if not all star sensors.
+However an attitude sensor in distant future which is able to use and model very accurately the Sun and neighboring planetary body as additional attitude references could perhaps overcome the estimates on the lower bound of attitude uncertainty computed in this work.
+This is topic to be better investigated in the future.
+Model description Figure presents flowchart for the model used in this work.
+Basically for each star in the selected star catalog an estimate for the lower bound on centroiding uncertainty is computed and these estimates are used together with the unit vectors that represent the stars in the star catalog reference frame to determine the lower bound on attitude determination uncertainty box at the lower right corner.
+Unfortunately no star catalog is complete.
+Therefore any estimate obtained from an existing star catalog will be incomplete since the missing stars in that star catalog still can contribute to attitude knowledge if they are observed by the star tracker no matter how far or dim they are.
+To work around this limitation we plot the relation of attitude knowledge upper bound with star catalog size for number of publicly available star catalogs and extrapolate that to the estimated number of stars in our galaxy plus some margin to account for extragalactic sources as described in Section .
+In the following sections more detailed description of the model used is given.
+Black body model for stars In the model adopted in this work the spectrum of each star is considered to be the spectrum of an equivalent spherical black body diluted by non dimensional geometric factor arising from its distance to the STR.
+Given that the spectral exitance of black body is uniquely determined by its temperature only two parameters are needed in this model to determine the spectral distribution and intensity of the electromagnetic radiation received by the STR from each star the temperature and the dilution factor .
+Mathematically where of star catalog dec declination black body model temperature black body model dilution factor unit vector representing star Estimate of expected attitude error for ideal star tracker lower bound on attitude determination uncertainty Figure .
+Model for estimating the theoretical lower bound on attitude uncertainty for star sensors.
+is the spectral irradiance received from star by surface located at the same place of the star tracker and perpendicular to incoming rays evaluated at wavelength is the geometric dilution factor for star is the temperature of the black body that represents star is the spectral exitance of the surface of the equivalent black body at wavelength .
+To uniquely determine these two parameters and for each star at least two samples of their flux taken at different wavelengths or at different spectral bands are needed.
+The following sections describe how and are derived for each star from Hipparcos catalog data using the cataloged magnitudes and color indexes.
+similar procedure is performed with data from Hipparcos using the color indexes and data from other star catalogs.
+Black body temperatures from color indexes Taking as an example data from the Hipparcos catalog the spectra of stars is taken as the spectra of black bodies with intensities adjusted so that the integrated spectra over the Johnson and bands match simultaneously the flux at these bands derived from catalog data.
+To determine equivalent black bodies temperatures for stars in the Hipparcos catalog an empirical relation is established in this section linking the color indexes given in the Hipparcos catalog with black body temperatures.
+https www.
+int web hipparcos catalogues of The spectral exitance at wavelength of black body at temperature can be computed as follows hc kT hc where is the Planck constant is the speed of light in vacuum and is the Boltzmann constant.
+The spectral exitance will have units of power per unit area per unit wavelength in SI units.
+Numerical values of and used in computations were those adopted in the redefinition of the SI base units.
+By integrating the product of the spectral exitance of black body with the Johnson and bands energy responses it is possible to obtain the black body fluxes in the and bands at its surface.
+This procedure is described in detail by Bessell in section Synthetic Photometry BB where BB flux at the surface of black body at temperature in the Johnson band and spectral energy response function of the Johnson band.
+Analogously BB and are quantities related to the Johnson band.
+The and response functions were obtained by converting the tabulated values recommended by Bessell Table on page of from normalized photonic responses to normalized energy responses and interpolating the resulting values.
+The energy response functions adopted in this work are shown in Fig.
+and passbands wavelength nm Figure .
+Spectral energy response of the blue and visual bands.
+The band is the blue dashed curve to the left.
+The conversion from normalized photonic response to normalized energy response was done by multiplying the photonic response by the wavelength and renormalizing the results Eq.
+The explanation for this procedure is given in section in the appendix of on page .
+The method of interpolation used was shape preserving piecewise cubic interpolation provided by the MATLAB of function interp with method pchip.
+Computations were performed in MATLAB Rb with the script plotBVBBscript.
+from the .
+zip archive which supplements this work .
+From the fluxes in the and bands the magnitudes in these bands can be computed BB log BB REF BB log BB REF These equations give the apparent magnitudes in the and spectral bands of spherical black body for an observer situated just above its surface looking down towards its center.
+REF and REF are the reference fluxes that define the zero points of the magnitude scales in these bands having being obtained by numerically integrating the spectrum of Vega Lyr multiplied by the band responses and adjusting their values such that the computed and magnitudes of Vega matches those in the star catalog Vega and Vega in Hipparcos.
+Mathematically REF Vega REF Vega where Vega is the spectral irradiance from Vega measured at the top of Earth atmosphere.
+The spectrum of Vega used in equations and was obtained from file alphalyrstis.
+fits from the CALSPEC database .
+Figure shows the apparent magnitudes of black bodies versus temperature in the Johnson and bands for an observer located at their surface.
+In this plot brighter sources more negative magnitudes are at the top.
+Note that the magnitude scale used in astronomy is reversed with smaller magnitudes meaning brighter sources.
+The magnitudes are said to be apparent because they depend on the observer location contrasting to stellar absolute magnitudes which are magnitudes of star as seen from standardized distance .
+The difference between the and magnitudes of celestial body is its color index.
+Figure presents the relation between the color index and temperature for black bodies.
+The plot to the right relates the color index with the multiplicative inverse of its temperature.
+Note that this curve is much more linear than the direct relation between temperature and color index.
+Therefore to get equivalent black body temperatures for stars in the catalog we use the versus curve for interpolation.
+To avoid temperature estimates with large errors from appearing the color indexes in the Hipparcos catalog are clamped into the interval before conversion.
+These limits correspond to black body temperatures of and respectively.
+Most stars have effective temperatures in that range.
+It should be noted that for many stars the temperature used in our model will not be equal to the effective temperature of the star but will usually be smaller.
+This is caused by interstellar reddening selective absorption by dust in the intervening light path from that star to the star tracker.
+Likewise the constant will also have different value.
+See Supplementary Materials on page .
+edu hst instrumentation reference data for calibration and tools astronomical catalogs calspec.
+Effective temperature is the temperature that black body with the same physical size of star should have to irradiate the same amount of electromagnetic radiation as the star.
+of Temperature Figure .
+Apparent magnitudes of black body for an observer lying on its surface and looking down towards its center versus black body temperature in the Johnson Morgan and bands.
+Note that the vertical axis of this plot is reversed with more negative magnitudes brighter black bodies at the top.
+Determination of the geometric dilution factor from Hipparcos data From temperature the equivalent black body visual magnitude at its surface BB sur ace is determined by interpolating the solid black curve in Fig.
+The dilution factor is then obtained by comparing this magnitude with the cataloged visual magnitude in the Hipparcos catalog using the following equation BB sur ace The geometric dilution factor will typically be between and for stars in the Hipparcos catalog.
+In this equation the subscript indicates that the values refer to star .
+Number of photons detected per unit wavelength This section derives equations for the number of photons that will be detected per wavelength by the idealized star tracker used in this model for given exposure time and given STR diameter also assumed to be equal to its aperture diameter.
+The energy of each photon is related to its frequency by the following equation ph hc Dividing the spectral irradiance at the location of the star tracker due to the black body equivalent of star equations and by the energy of photon of wavelength the following expression for the spectral photon flux density received by the STR from the equivalent of star is obtained hc ph hc kTi This flux density has units of photons per unit of time per unit of area per unit of wavelength.
+Multiplying this by the star tracker cross section area and by the integration time we obtain of Temperature MK Figure .
+Relation between temperature or its reciprocal with color index for black bodies.
+ph hc kTi hc which is the number of photons from star equivalent being collected by the STR per unit wavelength.
+Diffraction and shot noise Diffraction and optics blurring set the format of the point spread function PSF of stellar image.
+In an ideal star tracker there no optical blurring except for that set by diffraction.
+Therefore for the STR model adopted in this work the PSF function will be the diffraction pattern given by circular aperture of diameter contained in plane perpendicular to the incoming direction of photons.
+This diffraction pattern consists of disk Airy disk with series of concentric rings being first derived by Airy in .
+If the description of Nature given by Classical Mechanics were correct it would be possible at least in theory to measure the intensity of the electromagnetic fields at the detector plane with no error from where the true error free direction of the incoming light rays would be obtained.
+However the fact that light is discretized in photons leads to the situation where the number of detected photons will be finite even with an ideal detector.
+Therefore instead of precisely defining the intensity of the electromagnetic fields at each point in the detector as thought by th century physicists the PSF will define the probability density function that photon coming from point source at infinity will be detected on particular location at the detector.
+Since the number of photons detected will be finite even for the case of an ideal star tracker and these photons are detected at random positions with probabilities given by the PSF the centroid estimate for each observed star will have noise.
+The lower bound for this noise was determined by Lindegren being discussed in the next section.
+Lower bound on centroiding error for single stars According to Lindegren Heisenberg uncertainty principle sets fundamental limit for centroiding and this limit assumes the following form for monochromatic light of wavelength xc of where xc angular centroiding uncertainty along an axis perpendicular to the direction of incoming photons in radians is the root mean square extension of the star tracker aperture entrance pupil along the axis being the position in of the aperture geometric center and number of photons detected.
+For circular apertures of diameter .
+Substituting this into Eq.
+the following expression for the reciprocal of the lower bound of variance of centroiding error the Fisher information over circular aperture of diameter for monochromatic sources of light is obtained mono xc min Since stars are incoherent sources of light the detection of given photon is not correlated with the detection of another photon from the same star.
+This means that the number of detected photons from given star will follow Poisson distribution with parameter being the expected number of detected photons .
+This parameter can be obtained by integrating Eq.
+For large values of the Poisson distribution narrows down in comparison to the value of .
+This means that when the expected number of detected photons is significantly large the true value of the lower bound of centroiding accuracy will be very close to the value predicted by Eq.
+if we substitute by .
+Numerical tests have shown assuming that the centroiding error for exactly detected photons follows Gaussian distribution with standard deviation given by Eq.
+that the error between the actual centroiding error and the value estimated by Eq.
+using in place of will be smaller than for and for .
+It is true that the actual probability density function for centroiding error along one axis will not be exactly Gaussian specially for low number of detected photons but Gaussian distribution provides good approximation even when only one photon is detected.
+Another consequence of the fact that the detection of given photon is not correlated with the detection of another photon from the same star is that the centroiding error of centroid computed using photons in the wavelength interval is independent on the centroiding error using photons in the wavelength interval when these intervals do not overlap or .
+Therefore we can consider each wavelength interval individually and then merge the centroid estimates for each wavelength.
+the coordinate of star centroid each having variance the best estimate for that variable is obtained by summing these estimates using the reciprocal of their variances as weights procedure sometimes known as inverse variance weighting .
+In that case the variance of this optimal estimate will be given by We are using the Greek letter instead of the more common for the Poisson distribution parameter to avoid confusion with used for wavelength.
+of where total variance in the estimate of scalar physical variable obtained by merging independent measurements and variance of each individual measurement .
+Since the spectra of black bodies is continuous the following adaptation of Eq.
+is used to compute centroid estimates for black bodies xc The contribution from each wavelength to the knowledge of the centroid position can be obtained from Eq.
+by replacing with ph where ph is the derivative with wavelength of the number of photons from star entering the star tracker aperture within an integration time of as given by Eq.
+from section .
+Hence for each star the wavelength derivative of the maximum knowledge physically attainable of its centroid position derivative of its centroiding Fisher information is given by min ph min Here we have dropped the subscript to simplify notation.
+is the Riemann zeta function evaluated at .
+Since the aperture is symmetrical Eq.
+gives the minimum centroiding variance for star min along any axis perpendicular to the direction of incoming light rays.
+From this equation it can be noted that the lower bound of the standard deviation on centroiding error along any axis perpendicular to the true direction of the star is proportional to and when the number of detected photons is sufficiently large.
+This means that the star tracker diameter has much larger effect in the ultimate centroid accuracy and precision than the exposure time.
+Estimating the lower bound of attitude error from many stars This section follows the formulation given by Markley and Crassidis in Section .
+This formulation is valid when measurement errors are small uncorrelated and axially symmetric around the true direction of stars conditions fulfilled by our model except for ideal star trackers with very small diameters much less than mm.
+According to equations and in the covariance matrix of the rotation vector error for an optimal attitude estimator is the inverse of the Fisher information matrix with true of where is the measurement variance associated with star as defined in is identity matrix and true is the true direction of star represented by unit vector expressed as column matrix.
+true is given in some reference frame and is the number of identified stars used in attitude computation .
+In the ideal STR model adopted in this work the measurement variance is identical to the lower bound of centroiding error variance min given by Eq.
+This statement is proved in the Appendix.
+compact metric for the attitude error Even though the covariance matrix provides detailed information about the attitude uncertainty as it has six independent parameters it has the disadvantage of being hard to visualize.
+Therefore to perform comparisons we use more compact metric derived from it rms tr The trace of the covariance matrix gives the variance of the overall attitude error that is the sum of the variances of the attitude error around the three defining axes of the reference frame.
+It is also equal to the square of the limiting value of the root mean square rms of the angle theta of the Euler axis angle parameterization of the attitude error when the number of attitude determinations tends to infinity.
+When the STR diameter and exposure time are large enough so that most stars contributing to the Fisher information matrix have many detected photons the lower bound of the expected rms value of theta rms min can be computed by the Eqs.
+and .
+These equations can also be rearranged in the following manner which makes more explicit the dependence of rms min with and rms min with tr true is constant that depends only on stellar distribution around the star tracker stellar brightness and on attenuation of stellar light by the intervening medium.
+Discussion and Results .
+Star catalogs used The Hipparcos star catalog was initially selected because it was until very recently one of the most accurate star catalogs available for precise attitude work.
+Therefore we had already all the tools needed to process it.
+Unfortunately the Hipparcos star catalog having less than stars is too short to give an adequate basis for extrapolation.
+Therefore it was decided to include data from two larger catalogs the Tycho with around million stars and MASS with about million objects.
+Since the attitude error does not depend on the reference frame chosen any one can be chosen for analysis.
+For simplicity Markley and Crassidis have chosen the body frame as the reference frame in their analysis making the true direction of stars in the body frame true equal to true that the reason they use true instead of true in their formulation.
+of The Hipparcos and Tycho star catalogs give magnitudes in the optical regime near ultraviolet visible and near infrared whereas the MASS star catalog gives magnitudes in the near shortwave infrared bands and .
+Adequacy of the black body approximation In order to check the adequacy of the black body approximation used in Section we have performed numerical integration of Eq.
+for some selected stars using their actual spectra.
+It was observed that given the color index used the black body approximation provides good fit for some stars but the fitting is not so good for all of them.
+Figure compares the actual spectra of two stars with the spectra of their black body equivalents derived from their color indexes and magnitudes given in Table using the methods described in sections and .
+Spectral fluxes in Figure are given in power per unit area per frequency or wavelength decade.
+Sun wavelength Vega wavelength Figure .
+Comparison between the actual spectra for the Sun and Vega Lyr with the spectra of their black body equivalents derived from their color indexes and magnitudes with the methodology explained in sections and .
+Actual spectra represented by continuous line.
+Dashed lines represent the spectra of equivalent black bodies.
+Table also presents comparison between the lower bound of centroiding error obtained by numerical integration min num in the last row of the table and the lower bound of centroiding error min BB obtained from the black body approximation.
+To show how min BB can vary depending on the spectral bands used for estimating the equivalent black bodies results are presented for two photometric systems Johnson UBV and MASS JHK with the derived black body parameters and also shown.
+As can be seen the error in min BB is typically less than factor of but sometimes it can be much larger see for example star VB.
+The magnitudes and color indexes listed in Table were computed from spectra downloaded from the CALSPEC library .
+For the UBV system the zero points that define the origin of the magnitude scales were computed using the method described in section .
+For the MASS JHK system the zero points http www.
+edu hst instrumentation reference data for calibration and tools astronomical catalogs calspec of Not used in the results presented in this work due to its extreme proximity see explanation at the end of section .
+were considered to be the zero magnitude in band fluxes listed on the third column of Table from Cohen et al.
+Color index limiting values As explained in Section the color indexes were limited to the interval that corresponds to temperature range of to .
+It was observed that when the upper temperature limit was raised to more than the Fisher information matrix would be dominated by few very blue hot stars where the interpolation from the color index curve versus temperature would give very high temperature much higher than their actual temperatures leading to significant underestimate of rms min .
+In fact even the kelvins upper limit adopted in this work might be too high resulting that the rms min estimated here is probably lower than the actual lower bound of attitude error attainable by star trackers.
+in order to better accommodate interstellar absorption and the existence of brown dwarfs.
+However it was noted that this lower temperature limit has very little effect in the estimated value of rms min .
+The optimal selection of temperature limits to be adopted for the black body model will be subject of future work if this model is not abandoned in favor of more accurate stellar spectra model.
+Results from catalogs and extrapolation Some scripts were written to numerically evaluate the lower bound on star tracker attitude error for different star catalogs different spectral bands and limiting the number of stars used in the computations to the brightest cataloged stars with varying from two stars to the whole star catalog.
+Figure shows results obtained with the catalogs described in Section for and .
+The letter codes and indicate the spectral bands and catalog used for each curve.
+These curves form basis for extrapolation dashed lines from where we can obtain an interval that will very likely contain the true value of the parameter of Equation for our location in the galaxy.
+See section Supplementary Materials on page .
+of Number of stars Figure .
+Estimates of tr for an ideal star sensor with and obtained from the following star catalogs Hipparcos Tycho and MASS and their subsets of brightest stars.
+Extrapolation curves shown as dashed lines.
+tr is measure of the attitude uncertainty see equations .
+Performing rough extrapolation we obtain for billion stars the estimated number of stars in our galaxy tr min rad for the lower extrapolation curve and rad for the upper extrapolation curve.
+However there were many approximations made in the model mainly the assumption of black body spectra for stars.
+Therefore the tr min upper and lower estimates for and could still be wrong by factor of or .
+Hence additional safety factors represented by the red vertical arrows along the stars dashed dotted line in Figure were included.
+With these safety factors and considering that the contribution of extragalactic sources is negligible subsection it should be safe to assume that the true value of tr min lies between rad and rad for and .
+From this we conclude that the bounds for the constant of Eq.
+are rad with the upper bound of rad not being surpassed when and .
+Many sources give number between and stars in our galaxy with giving about stars.
+The word billion can be ambiguous meaning either or depending on the language date and culture .
+In this work we use it as synonym to .
+similar ambiguity also exists for the words trillion quadrillion and others that follow the same pattern .
+of .
+Explanation for the upper extrapolation curve in Fig.
+For and which gives value of for the combined metric used in Fig.
+it was found that the expected number of detected photons using values derived from color index in the MASS catalog is positively larger than only for the brightest stars.
+For the remaining stars may be less than meaning that these stars may have large probability of not being detected.
+Therefore conservatively we ignored these dim stars when building the upper extrapolation curve in Fig.
+making this curve flat starting at stars.
+This makes the attitude uncertainty lower bound rms min obtained from this curve being slightly overestimated.
+Contribution from extragalactic sources The contribution of all existing extragalactic sources in the known Universe for the attitude accuracy is probably very small probably less than of the overall Fisher information.
+The reason for that is the vast distances between galaxies in comparison to their dimensions.
+For example the nearest galaxy about the same size or larger than our galaxy is the Andromeda Galaxy.
+It center lies about at distance of kpc from us which is about times the diameter of their disks.
+Our galaxy the Milky Way Galaxy is orbited by many dwarf galaxies such as the Small and Large Magellanic Clouds but the total number of stars in these dwarf galaxies is less than of the number of stars in our galaxy therefore their contribution is also negligible.
+Considering that the light intensity and number of detected photons per unit time falls off with the square of the distance from the source and that the Fisher information contributed by star is proportional to the number of detected photons from that source it is easy to see that the contribution from extragalactic sources will be small.
+Need to consider some stars as extended sources The lower bound on attitude uncertainty is so low that future star trackers would probably need to consider some stars as extended bodies and correct the effects of stellar spots akin to sun spots but in other stars in their atmospheres to be able to come close to this theoretical lower bound something that is unthinkable for current generation star sensors.
+For example the star Doradus the star with largest apparent diameter after the Sun has an apparent diameter of mas rad .
+Comparison with commercial star trackers To give feeling on how much room for improvement there is for future technology developments Fig.
+compares the reported accuracy of some commercially available star trackers with the theoretical lower bounds of an equivalent spherical star tracker having approximately the same volume of sphere that circumscribes the optical head of the star tracker excluding its baffle .
+The comparison is performed in terms of the combined metric according to Eq.
+which makes it possible to compare many different star trackers in single plot.
+The solid line at the bottom left of this plot denotes the lower estimate of the lower bound of the attitude error rms min derived from the lower curve in Fig.
+The dashed line immediately above this solid line is the upper estimate of the lower bound of the attitude error rms min derived from the upper curve in Fig.
+For and the true lower bound of attitude error rms min true that can be obtained using solely the optical head is the box that houses the optics and image sensor.
+In some models it includes the whole star tracker with the exception of its baffle.
+In other models the processing electronics is in separate box.
+baffle is protective light shade used in star trackers to prevent blinding by the Sun or other bright sources.
+of electromagnetic radiation emitted by bodies outside the Solar System should lie between these two curves.
+No star sensor that satisfies the constraints and stated in Section should be able to surpass rms min true without making use of additional attitude reference sources such as the Sun and other Solar System objects excluded from analysis by the simplifying hypothesis in Section or artificial attitude references.
+Combined diameter exp.
+Comparison between some commercial star trackers with the upper and lower limits of the theoretical lower bound on attitude uncertainty.
+We have opted to exclude the baffle in the estimate of because the sole reason for including baffle in star trackers is to protect them from being temporarily blinded by stray light coming from the Sun and other bright sources Earth Moon and other spacecraft parts something that would not happen in the absence of Solar System objects.
+Also including the baffle would greatly inflate the diameter of the circumscribing sphere.
+Unfortunately star tracker product briefs and other publicly available information only provide their total dimension including the baffle.
+Therefore we had to estimate what would be their sizes without the baffle by measuring lengths in photos included in the product briefs from where could be estimated with an uncertainty probably around .
+It would be interesting as well to compute the metric considering only the optical head aperture typically much smaller than its dimensions.
+of Unfortunately this information is almost never provided in product briefs.
+The accuracy used in this plot was derived from the reported noise equivalent angle or attitude accuracy using the equation rms being the uncertainties around the cross boresight axes pitch and yaw angles and the uncertainty around the boresight axis roll angle.
+For single head star trackers the uncertainty in the roll angle is usually much larger than those in the yaw and pitch angles.
+It should be noted that the positions of the commercial star trackers listed in this plot have large errors being probably wrong by factor of or in the combined metric horizontal axis and also by factor of or in the overall attitude error vertical axis.
+The reason for that is the scarcity of information that is available in product briefs and websites.
+In many cases to obtain accurate information about star tracker dimensions exposure time and accuracy it would be necessary to perform lengthy negotiations with star tracker manufacturers.
+As can be seen there still lot of room for improvement in star sensors.
+The theoretical lower bound is around or orders of magnitude lower than what is currently attained by most star trackers.
+Future work Here are some ideas for future works that could improve the accuracy of the lower bound of attitude error estimates given in this work Use more complete star catalogs.
+more accurate estimate on the Cramr Rao bound on attitude accuracy obtainable from stars could be computed using more complete star catalog such as the USNO star catalog with over objects or the forthcoming final star catalog from the Gaia astrometric mission .
+Using more accurate model for the stellar spectra that takes into account the peculiarities of stellar spectral types and interstellar absorption is something that could be done in the future to improve the accuracy of the results obtained in this work.
+Use magnitudes and color index uncertainties provided in star catalogs.
+Due to operational limitations we have ignored the uncertainties in magnitude and color indexes provided in star catalogs.
+An overhaul of the software used to determine the estimates of the lower bound of attitude error is planned for the future.
+With it the propagation of uncertainties provided in star catalogs will be included.
+More rigorous statistical treatment.
+We plan in the future to reevaluate these estimates using more rigorous statistical treatment taking into consideration what happens when the expected number of detected photons from source is small less than one.
+In this scenario there exists high probability that no photon from that source will be detected.
+Include the Sun and other Solar System bodies in the computation.
+It would be interesting to know how much the lower bound on attitude determination uncertainty would be improved if the detected photons from the Sun and other bodies in the Solar System were fully exploited to improve attitude determination in system without any technical limitation.
+Compute estimates for other parts of the galaxy.
+The estimates derived in this work are valid only in the Solar System neighborhood since they are based on star coordinates color indexes and magnitudes as seen from the Solar System.
+It would be interesting in the future to expand this work for other regions of our galaxy.
+For example in star dense regions the ultimate accuracy attainable by star sensors should be better than the ultimate accuracy attainable in our part of the galaxy.
+mil USNO astrometry optical IR prod usno .
+int gaia towards the final gaia catalogue of .
+Conclusion To our best knowledge Chapter in the doctorate thesis of the first author was the first work which provided estimates on the lower bound of attitude uncertainty attainable by star sensors in the Solar System stellar neighborhood.
+These derived limits are valid in our stellar neighborhood regardless of the star sensor technology when no Solar System body can be used to significantly augment attitude determination .
+Being the first work to attempt to derive the numerical values of this limit it did not aim for much accuracy.
+This explains the large factor of about one order of magnitude between the upper and lower estimates of this lower bound on attitude uncertainty presented in that work and revised here.
+Nevertheless these results suffices for the purpose of obtaining an order of magnitude evaluation on how much room for improvement there exists for current state of the art star trackers.
+It is shown that the accuracy of current star trackers can still improve by about or orders of magnitude before reaching the ultimate limits imposed by laws of Physics and stellar distribution in our stellar neighborhood.
+To facilitate verification of the results presented in this work and to foster culture of open collaboration in the scientific community the authors make the source code of the routines used to generate results presented in this work available to anyone interested as free open source software see section Supplementary Materials below.
+Supplementary Materials The routines used to generate most of the figures and results presented in this work are made available inside STRLimitsr.
+zip under an OSI approved BSD clause copyright license https opensource.
+zip is bytes long and its MDSUM is EBAEDFAFBFAC.
+To assure long term preservation STRLimitsr.
+zip has been published in public data repository and also in an institutional repository http urlib.
+developed the software and wrote the bulk of this paper as part of his doctorate thesis.
+extensively revised the manuscript.
+Funding This research was funded by CNPq scholarship grant .
+Acknowledgments The authors would like to thank for the patient review and recommendations given by friends and anonymous reviewers.
+Special thanks for Dr.
+Leonel Perondi who has suggested many improvements to the manuscript.
+The first author would like also to thank CNPq for the research scholarship .
+Without their financial support it would be much more difficult to conclude this work.
+We also want to express our gratitude to the many people and institutions that in way or the other contributed and gave support for this research to become reality in special for many people from INPE CNPq CAPES AEB MCTIC and Texas University.
+Proof that min Being min the lower bound of centroiding error variance for star along any axis perpendicular to the true direction of that star given by Eq.
+and being the overall measurement variance associated with that star used in Eq.
+in the goal of this appendix is to prove they are the same for the STR model discussed in this work.
+Proof.
+Part Let true be unit vector representing the true position of star in the star tracker reference frame body frame and true the same unit vector in reference frame where the line joining the star tracker to star is the axis of that reference frame .
+The attitude matrix linking those two frames will satisfy For example for spacecraft few light years from home in distant future probably hundreds of years from now when interstellar travels should become as common as is interplanetary travel today.
+This article is thoroughly revised version of that chapter.
+For each star there are many different reference frames with this property but any one of them will suffice for our proof.
+of true Due to measurement errors the measured direction of star will differ from its true position true by true .
+Under the assumptions of Section and considering that min gives the lower bound on centroid error per axis the expected values of the variances of the and components in the reference frame of will be equal to min .
+In mathematical terms min with denoting the expected value of random variable .
+Since is unit vector very close to true and true the component of will be given by As we are retaining only first order terms like Markley and Crassidis did in first order approximation.
+Given that the star tracker aperture is circular and contained in plane perpendicular to the direction of incoming rays from star from symmetry considerations we also have that is the errors are axially symmetric about the true vectors true .
+Hence the measurement covariance matrix for star will be in first order approximation min Its trace will be Part two tr min Markley and Crassidis define the following measurement covariance matrix for the errors in the measured star direction vectors Eq.
+in Given the assumption that the vector errors are axially symmetric about the true vectors in our model this arises from the consideration that the star tracker has spherical shape and ignoring the components along the true star directions components along vectors true components since these are of higher order than the terms that we retain this measurement covariance matrix can be expressed as Eq.
+in true being the variance in the measured vector position for star and the identity matrix.
+of Considering that the inverse of an attitude matrix is its transpose from Eq.
+we have that true hence true Considering that the trace of matrix is linear operator tr true Using the matrix trace property tr DC tr CD with true and true and considering that the trace of identity matrix is tr true tr true tr true Since and true the trace of reduces to tr true tr Considering that both the expectation and matrix trace are linear operators and using the identity tr DC tr CD the following result is obtained from Eq.
+tr In the same manner that true we have .
+Using the matrix property BC we also have .
+Substituting these into the last equation tr But from Eq.
+is the measurement covariance matrix for star whose first order approximation is given by Eq.
+and trace by Eq.
+Therefore tr min From Eqs.
+and the following is obtained min Equation in gives as of where is the variance in the reference vector for star .
+In other words gives the uncertainty in the cataloged position of that star.
+Since it is being assumed that these cataloged position are known with no errors Item in Section implying that .
+Substituting this into Eq.
+the following is obtained min completing the proof.
